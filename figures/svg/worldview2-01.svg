@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
   <rect width="900" height="520" fill="#ffffff"/>
-  <text x="450" y="34" text-anchor="middle" font-size="10.1" font-weight="700" fill="#22313F">A sweep for emergence in the twin's world: L0 to L4</text>
+  <text x="450" y="34" text-anchor="middle" font-size="10.1" font-weight="700" fill="#22313F">A sweep for emergence in the twin's world: E0 to E4</text>
   <text x="450" y="58" text-anchor="middle" font-size="5.0" fill="#566573">Two tests: the macro cannot be read straight off the micro, and the behaviour vanishes when taken apart</text>
 
   <!-- 五层阶梯 -->
   <g font-size="12">
     <rect x="50" y="360" width="150" height="110" rx="10" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
-    <text x="125" y="388" text-anchor="middle" font-size="14.0" font-weight="700" fill="#5D6D7E">L0 Unit model</text>
+    <text x="125" y="388" text-anchor="middle" font-size="14.0" font-weight="700" fill="#5D6D7E">E0 Unit model</text>
     <text x="125" y="414" text-anchor="middle" fill="#909497" font-size="6.6">Everything explicitly coded</text>
     <text x="125" y="440" text-anchor="middle" font-weight="700" fill="#5D6D7E" font-size="6.6">No emergence</text>
 
     <rect x="215" y="310" width="150" height="160" rx="10" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
-    <text x="290" y="338" text-anchor="middle" font-size="9.4" font-weight="700" fill="#34618E">L1 Arrangement of units</text>
+    <text x="290" y="338" text-anchor="middle" font-size="9.4" font-weight="700" fill="#34618E">E1 Arrangement of units</text>
     <text x="290" y="362" text-anchor="middle" fill="#909497" font-size="6.6">Recycle oscillation, coupling instability</text>
     <text x="290" y="388" text-anchor="middle" font-weight="700" fill="#34618E" font-size="6.6">Weak emergence</text>
     <text x="290" y="412" text-anchor="middle" fill="#909497" font-size="6.6">Traceable to the equations</text>
     <text x="290" y="432" text-anchor="middle" fill="#909497" font-size="7.9">Only hard to compute</text>
 
     <rect x="380" y="260" width="150" height="210" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="455" y="288" text-anchor="middle" font-size="12.0" font-weight="700" fill="#2E8B6E">L2 Collective twin</text>
+    <text x="455" y="288" text-anchor="middle" font-size="12.0" font-weight="700" fill="#2E8B6E">E2 Collective twin</text>
     <text x="455" y="312" text-anchor="middle" fill="#909497" font-size="7.9">Bullwhip, structural behaviour</text>
     <text x="455" y="338" text-anchor="middle" font-weight="700" fill="#2E8B6E" font-size="6.6">Moderate emergence</text>
     <text x="455" y="362" text-anchor="middle" fill="#909497" font-size="8.8">No single model</text>
     <text x="455" y="380" text-anchor="middle" fill="#909497" font-size="7.3">has this behaviour</text>
 
     <rect x="545" y="200" width="150" height="270" rx="10" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
-    <text x="620" y="228" text-anchor="middle" font-size="9.7" font-weight="700" fill="#D35400">L3 Reflexivity loop</text>
+    <text x="620" y="228" text-anchor="middle" font-size="9.7" font-weight="700" fill="#D35400">E3 Reflexivity loop</text>
     <text x="620" y="252" text-anchor="middle" fill="#909497" font-size="8.2">Plant plus twin plus operator</text>
     <text x="620" y="278" text-anchor="middle" font-weight="700" fill="#D35400" font-size="6.6">Strong emergence</text>
     <text x="620" y="302" text-anchor="middle" fill="#909497" font-size="6.8">The model learns its own shadow</text>
@@ -33,7 +33,7 @@
     <text x="620" y="346" text-anchor="middle" fill="#909497" font-size="6.6">Nobody designed it; take it apart and it is gone</text>
 
     <rect x="710" y="130" width="150" height="340" rx="10" fill="#22313F"/>
-    <text x="785" y="160" text-anchor="middle" font-size="9.9" font-weight="700" fill="#ffffff">L4 An ecosystem of agents</text>
+    <text x="785" y="160" text-anchor="middle" font-size="9.9" font-weight="700" fill="#ffffff">E4 An ecosystem of agents</text>
     <text x="785" y="186" text-anchor="middle" font-size="8.1" fill="#D5DBDB">Several agents dividing, negotiating, scheduling</text>
     <text x="785" y="214" text-anchor="middle" font-size="9.3" font-weight="700" fill="#F0B27A">The closest to LLM-style emergence</text>
     <text x="785" y="242" text-anchor="middle" font-size="6.1" fill="#D5DBDB">The collective behaviour has no chief designer</text>
@@ -48,5 +48,5 @@
     <marker id="e" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#D35400"/></marker>
   </defs>
 
-  <text x="450" y="500" text-anchor="middle" font-size="5.0" fill="#566573">True emergence is not inside the model but at the interface between model and environment. L3 and L4 are where emergence lives in the twin's world.</text>
+  <text x="450" y="500" text-anchor="middle" font-size="5.0" fill="#566573">True emergence is not inside the model but at the interface between model and environment. E3 and E4 are where emergence lives in the twin's world.</text>
 </svg>

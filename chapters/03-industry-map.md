@@ -244,8 +244,10 @@ acquisitions, products iterate, and official positions get updated. Every
 fact in this chapter carries its source, and vendor statements are kept
 separate from public reporting. The table is not meant to be memorised.
 What it is for is to hold up against the next industrial software
-acquisition or product launch you read about. The next edition refreshes it
-on the same basis.
+acquisition or product launch you read about. When that happens, the map
+has already told you what the question looks like: which vendor owns
+which layer, what the lineage was, and who is claiming what. The rest is
+just reading.
 
 ## Chapter references
 

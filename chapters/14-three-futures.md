@@ -1,27 +1,27 @@
 # Chapter 14 — Three Futures for Process Digital Twins
 
-> The first version of this chapter was written before the technical line
-> was finished. Now that Chapters 4, 6, 7, 8 and 10 and the three
-> worldview chapters have drawn the underlying coordinates, this chapter
-> sits at the closing end of the book. It gives no timetable and no single
-> path, because **the future does not necessarily have only one
-> direction**. What it gives instead is a set of rules for rehearsing the
-> future: three waves of delivery, two new variables, three scenarios, and
-> an observation list that says which signal points at which direction.
+> By the time this chapter is reached, Chapters 4, 6, 7, 8 and 10 and the
+> three worldview chapters have drawn the underlying coordinates, so what
+> remains is the part that cannot be derived from them: where the whole
+> thing is heading. This chapter gives no timetable and no single path,
+> because **the future does not necessarily have only one direction**.
+> What it gives instead is a set of rules for rehearsing the future: three
+> waves of delivery, two new variables, three scenarios, and an observation
+> list that says which signal points at which direction.
 
 ![Figure 14.1 — The main technical lines towards the future, placed on the maturity curve](../figures/futures-01.png)
 
 ## 14.1 Introduction: no timetable, and no single path
 
 Almost every piece of future-casting wants a timetable. Within three
-years it will be widespread; within five years it will be autonomous. The
-first version of this chapter already explained why no timetable was
-given: the bottlenecks are released in different ways. Some wait for the
-technology to mature, some for a standard to land, some for the
-institutions to catch up, and one waits only for a bill that adds up.
+years it will be widespread; within five years it will be autonomous. No
+timetable is given here, because the bottlenecks are released in different
+ways. Some wait for the technology to mature, some for a standard to
+land, some for the institutions to catch up, and one waits only for a bill
+that adds up.
 
-This revision takes one step further back. **Even with every bottleneck
-open, the future does not necessarily have only one shape.** Three things
+One step further back. **Even with every bottleneck open, the future does
+not necessarily have only one shape.** Three things
 happened over the past year that turned single-path extrapolation into
 multi-direction scenarios. A batch of technologies has consolidated:
 offline RL, world models, time-series foundation models, so that the
@@ -66,11 +66,18 @@ delivery become visible.
 | Time-series foundation models (TimesFM, Chronos, TPT) | Academia and vendors, 2023 to 2024, vendor-led | Advisory level to partial loops, on vendor statements | Delivering |
 | Deep RL (DQN to SAC) | Mature, 2013 to 2018 | Demonstration plants, the edge of L3 | Delivering |
 | Offline RL (CQL, Decision Transformer) | Mature, 2020 to 2021 | Early in industry: **the most realistic candidate for a loop** | Delivering |
-| PINN | Hype then a sobering, from 2017 | Very little landed; useful on small samples and inverse problems | Expected |
+| PINNs | Hype then a sobering, from 2017 | Very little landed; useful on small samples and inverse problems | Expected |
 | Neural operators (DeepONet, FNO) | Frontier, 2020 to 2021 | Very little landed | Expected |
 | World models (Dreamer, Cosmos) | Frontier, 2018 to 2025 | Robotics and autonomous driving pilots; early in process industry | Expected |
 | AGI spillover (AI-assisted research, modelling, coding) | Accelerating, 2020 to 2025 | Delivered in general domains, early spillover into industry | Expected |
 | Interoperability standards (ISO 23247, AAS, Catena-X) | Standards published | The adoption curve | Delivering |
+
+Two abbreviations in that table recur throughout this chapter, and it is
+worth setting them out now. PINNs are physics-informed neural networks,
+which put conservation laws into the loss function of a neural network
+rather than into a separate solver. MCP is the Model Context Protocol,
+the emerging standard for exposing tools to a model, and it is what the
+standard sockets of §14.8.1 are.
 
 Three ways to read the table. First, every technology whose closed loop
 has actually been delivered, RTO and MPC, state estimation, is two or
@@ -185,9 +192,9 @@ paper. None of these are industrial cases, but they point at one thing.
  **Modelling, the work that until recently only experts could do, is being
 partly automated.**
 
-That gives the first judgement of this revision. **The deepest effect of
-AGI on the process twin may not be in the model layer but in the collapse
-of modelling cost.** Of the three bottlenecks of mechanistic technology
+That gives the first judgement here. **The deepest effect of AGI on the
+process twin may not be in the model layer but in the collapse of
+modelling cost.** Of the three bottlenecks of mechanistic technology
 (Chapter 4), the difficulty of getting parameters and the slowness of
 solving both have their answers. The third, that modelling is expensive,
 the model assets built out of expert person-months, has not moved in
@@ -244,10 +251,10 @@ imagining, and the counterfactual level is precisely the level that has
 no fidelity measure. A twin is asked "does it look like this plant" and
 that can be measured; an imagination is asked "is the trajectory
 credible" and there is nowhere to measure it. That is the root reason
-there is no acceptance standard. The judgement of this revision is
-unchanged. **The world model will not replace the digital twin. It will be
-integrated into it as an imagination module**: rehearsal first,
-incubation second, and only last the core.
+there is no acceptance standard. The judgement of Chapter 10 stands.
+**The world model will not replace the digital twin. It will be integrated
+into it as an imagination module**: rehearsal first, incubation second, and
+only last the core.
 
 ![Figure 14.4 — Three expected stages for the world model](../figures/futures-06.png)
 
@@ -274,9 +281,8 @@ the coordinates and the bottlenecks.
 
 ## 14.6 LLMs and agents: the wave being delivered
 
-This chapter is the main text of the wave being delivered, and the body
-of version 1.0 is kept. LLMs and agents are the only future that needs
-no waiting, and they need none because the supply of capability has
+This is the wave being delivered, and it is the one that needs no
+waiting. LLMs and agents need none because the supply of capability has
 become industrialised. Process industry is a pure consumer. It does not
 build clusters and does not train foundation models. It has to solve
 three things on the consumption side: integration, contextualisation and
@@ -310,7 +316,7 @@ side there is one more risk: the supply of capability is highly
 concentrated, with large clusters and corpora in the hands of a few
 frontier laboratories, so version drift, model withdrawal and supply
 interruption are the new bottleneck that the law of bottleneck migration
-(§14.2.1) points at. The judgement does not change. **LLMs cannot change
+(§14.2.1) points at. Nothing here changes that. **LLMs cannot change
 the model core of a twin, but they are changing how a twin is used.** The
 democratisation of the interaction layer is the fastest path of
 penetration, and between asking it a question and letting it adjust there
@@ -320,16 +326,15 @@ is no technical barrier, only a management one.
 
 ## 14.7 Autonomy: the knot loosens
 
-The first version of this chapter named three hard bottlenecks for
-autonomy. **No grading standard**, so without a common grading there is
-no language of acceptance. **The moments needing autonomy have the least
-data**, because data on abnormal conditions, start-up and black start is
-naturally scarce. And **the accountability regime does not accept
-learning controllers**, since SIL and HAZOP are built on the assumption of
-logical certainty.
+There are three hard bottlenecks for autonomy. **No grading standard**, so
+without a common grading there is no language of acceptance. **The moments
+needing autonomy have the least data**, because data on abnormal conditions,
+start-up and black start is naturally scarce. And **the accountability regime
+does not accept learning controllers**, since SIL and HAZOP are built on the
+assumption of logical certainty.
 
-What has to be updated in this revision is the second of them. **It has
-gone from a deadlock to a solvable equation.** Offline RL has made it
+The second of them has changed. **It has gone from a deadlock to a
+solvable equation.** Offline RL has made it
 real to learn a policy without disturbing the plant, using only
 historical data, and the conservatism of CQL happens to be exactly the
 character a safety setting needs. World models make data on abnormal
@@ -376,7 +381,8 @@ unfolded in motion:
 - **The capability layer, the tools.** The agent does not rebuild
   solvers. Process simulation (Aspen, gPROMS, APEX), CFD and unit models
   are wrapped as callable tools, industry know-how is wrapped as
-  reusable skills, and protocols of the MCP kind are the standard sockets.
+  reusable skills, and the Model Context Protocol (MCP) is what the
+  standard sockets look like.
 - **The cognition layer, the reasoning.** An LLM and a world model as two
   cores, with the division of labour in §14.8.2.
 - **The execution layer, the write-back.** Shielding, then the
@@ -486,10 +492,10 @@ not a real requirement. What really needs an interface is the boundary
 between the camps and the data base, and the boundary between the new AI
 layer and each incumbent body. And a vendor that monopolises the model
 layer has no incentive to standardise material flows, energy flows or
-reaction networks, because standardising is self-defeating. The vacuum
-described in Chapter 9 will therefore persist, and the mechanism is not a
-failure to coordinate but **lock-in**. That is the weakest link in the
-whole assembly.
+reaction networks, because standardising is self-defeating. The gap in
+the standardisation of process data, taken up in §14.10, will therefore
+persist, and the mechanism is not a failure to coordinate but
+**lock-in**. That is the weakest link in the whole assembly.
 
 ## 14.9 Three futures: a multi-direction rehearsal
 
@@ -607,10 +613,10 @@ Manufacturing-X solve cross-company "usable but not visible". The
 bottleneck: many standards and slow adoption, and the AAS semantics
 drift towards discrete manufacturing, so **the process industries have no
 standardised expression for material flows, energy flows or reaction
-networks**. That vacuum is real, and standards are a form of discourse
-power. The judgement does not change. The competition of the future will
-not be about whose model is stronger but about whose twin assets are
-portable, composable and auditable. If C delivers, portability moves
+networks**. That gap is real, and standards are a form of discourse
+power. Nothing in the three waves changes that. The competition of the
+future will not be about whose model is stronger but about whose twin
+assets are portable, composable and auditable. If C delivers, portability moves
 from being an advantage to being a matter of life and death.
 
 **Industrialisation, from project to asset to service.** Supcon's
@@ -657,9 +663,9 @@ gap, without contextualisation nothing else is worth discussing; the
 model gap, trustworthy generalisation, which now has a new sub-item in
 the credibility of an imagination; the loop gap, grading standards and
 where accountability sits; the ecosystem gap, cross-company data
-sovereignty; and the ledger gap, return on investment and people. But
-after the revision their meaning has changed. **They are no longer only
-bottlenecks. They are selectors of direction.**
+sovereignty; and the ledger gap, return on investment and people. What has
+changed is their meaning. **They are no longer only bottlenecks. They are
+selectors of direction.**
 
 - The data gap opens first, through the semantic bridge and the
   penetration of time-series models, and direction A accelerates.
@@ -668,7 +674,7 @@ bottlenecks. They are selectors of direction.**
 - AGI spillover collapses the cost of modelling, and direction C lights.
 
 What this chapter finally delivers is therefore not a prophecy but an
-**observation list**: five signals you can check for yourself, which tell
+**observation list**: seven signals you can check for yourself, which tell
 you which road the future is taking.
 
 1. Does the penetration of copilot-style products move from question

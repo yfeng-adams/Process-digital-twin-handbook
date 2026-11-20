@@ -52,8 +52,8 @@ This book works through that gap in five movements:
 | 1 | [Before the Twin: Three Strata That Converged into a Living Model](chapters/01-strata.md) | Simulation vs. twin; the four constituents of "process"; the architecture that actually matters |
 | 2 | [The Lay of the Land: Basic Unit, Time, the Two-Way Bridge, and the Territory We Have Not Touched](chapters/02-foundations.md) | The twin as a four-part atom; thermodynamics as the asymptote of kinetics; what is still unmapped |
 | 3 | [The Industry Map: Product Portfolios and M&A Lineage (as of 2026-09)](chapters/03-industry-map.md) | Who builds what, and how the assets moved between owners |
-| 4 | [The Two Halves, Part I: Mechanistic Technology](chapters/04-mechanistic-technology.md) | Sequential modular vs. equation-oriented; the thermodynamic floor; bringing a heavy model online |
-| 5 | [The Two Halves, Part II: Data Technology](chapters/05-data-technology.md) | Acquisition, compression, governance, contextualisation; data debt |
+| 4 | [Mechanistic Technology](chapters/04-mechanistic-technology.md) | Sequential modular vs. equation-oriented; the thermodynamic floor; bringing a heavy model online |
+| 5 | [Data Technology](chapters/05-data-technology.md) | Acquisition, compression, governance, contextualisation; data debt |
 | 6 | [Supplement I: Data-Driven Modelling](chapters/06-data-driven-modelling.md) | Feature engineering, tree models, sequence models, RL, and the boundary where they fail |
 | 7 | [Supplement II: Quantum Chemistry](chapters/07-quantum-chemistry.md) | The deepest foundation; the parameter long march; ML potentials |
 | 8 | [Supplement III: Reaction Kinetics and the Three Transports](chapters/08-reaction-kinetics.md) | The waist and the heart; four coupling layers; where the accuracy bottleneck usually is |
@@ -100,7 +100,8 @@ is presented as literature when it is not.
 
 The consolidated reference list is in [`references.md`](references.md). The
 English rendering of every technical term, with the Chinese original, is in
-[`glossary.md`](glossary.md).
+[`glossary.md`](glossary.md), and an index of where each named concept is
+discussed is in [`INDEX.md`](INDEX.md).
 
 ---
 
@@ -110,6 +111,20 @@ Figures are PNG in the rendered repository because PNG does not depend on the
 reader's installed fonts — the same reason the Chinese figures are not shipped
 as inline SVG. Editable SVG sources live in [`figures/svg/`](figures/svg/),
 with English labels already applied.
+
+---
+
+## Reading the book
+
+| File | What it is |
+|---|---|
+| [`BOOK.md`](BOOK.md) | The whole book in one document |
+| [`chapters/`](chapters) | One file per chapter, for reading and diffing |
+| [`INDEX.md`](INDEX.md) | Where each named concept is discussed |
+| [`glossary.md`](glossary.md) | Every term, Chinese original against the English rendering |
+| [`references.md`](references.md) | The consolidated reference list, graded by provenance |
+| [`TRANSLATION.md`](TRANSLATION.md) | How the English edition was made from the Chinese serial |
+| [`figures/`](figures) | The 54 figures, as PNG for reading and SVG for editing |
 
 ---
 
@@ -135,11 +150,15 @@ to a GitHub Release.
 
 ## About the author
 
-<!-- TODO: author name, affiliation, one-paragraph bio.
-     The series was written by a process engineer with about twenty years in
-     the industry, working on mechanistic models and industrial software.
-     Keep it short and factual; the book's credibility rests on the sourcing
-     convention above, not on self-description. -->
+Z. Adams is a process engineer with about twenty years in the chemical
+industry, working on mechanistic models and industrial software.
+
+The series was written in Chinese and serialised on WeChat. The English
+edition was translated and reorganised as a single book. The credibility of
+the book rests on the sourcing convention above rather than on anything
+said here: every citation was checked against the publisher's record, and
+every framework the book introduces is marked as the author's own synthesis
+rather than as an established result.
 
 ---
 
@@ -166,8 +185,8 @@ derivatives or adapt it into a competing work without permission.
 ## How to cite
 
 ```
-Author. Process Digital Twins: What They Are, How They Break, and What It
-Costs to Build Them. Version 0.x, 2026. https://github.com/<owner>/<repo>
+Adams, Z. Process Digital Twins: What They Are, How They Break, and What
+It Costs to Build One. Version 0.1.0, 2026. https://github.com/OWNER/REPO
 ```
 
 A machine-readable `CITATION.cff` is included. Individual chapters are

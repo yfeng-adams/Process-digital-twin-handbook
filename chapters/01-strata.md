@@ -33,8 +33,8 @@ what separates virtual simulation from a process twin; how the argument
 between mechanism and data comes out; which technologies actually make a twin
 more accurate; and where the whole thing is heading.
 
-Before writing any of it, the word "process" needs settling. The earliest
-technical treatise on the craft in China, the *Kaogong ji* (the "Record of
+The word "process" needs settling first. The earliest technical treatise
+on the craft in China, the *Kaogong ji* (the "Record of
 Crafts", part of the *Zhou li*, Warring States period), puts it this way:
 "Heaven has its season. Earth has its qi. The material has its beauty. The
 craftsman has his skill. Bring these four together, and good work can be
@@ -80,9 +80,9 @@ area.
 
 The inheritance that matters from this layer is the engineering paradigm of
 closed-loop control: the system stops merely watching and starts
-watching, judging and adjusting. What it judged with, though, was almost
+watching, judging and adjusting. What it judged by, though, was almost
 entirely human experience and pre-set logic, with no model involved. This is
-the control germ of the twin.
+the control layer in embryo.
 
 ### 1.2.2 Stratum two: process simulation, the brain that could compute
 
@@ -102,7 +102,7 @@ What characterises this layer is offline, steady-state, design-time work.
 Simulation answers "what if I design it this way". Accuracy comes first, so
 the model can be heavy and heavily idealised, because it does not have to
 keep up with anything and it does not have to grip the real plant in both
-directions. This is the model germ of the twin, and the starting point of
+directions. This is the model layer in embryo, and the starting point of
 the distinction drawn in §1.3.
 
 ### 1.2.3 Stratum three: real-time data, the nerves that could feel
@@ -119,7 +119,7 @@ sensors to stream continuously into central systems.
 This layer gave the process a nervous system. Temperature, pressure,
 vibration, flow, and the rest could for the first time flow into a
 computing system at a steady beat of seconds or fractions of seconds. This
-is the sensing germ of the twin.
+is the sensing layer in embryo.
 
 ### 1.2.4 Convergence: why "twin" only became true in the 2010s
 
@@ -328,8 +328,8 @@ is bad at.
 still at the research edge), physics-informed neural networks, precomputed
 lookup tables. Speed up the solution itself.
 
-
 ![Figure 1.5 — Resolving real time against accuracy: offline precision, online speed, data correction](../figures/core-07.png)
+
 ### 1.6.3 Redefining "accuracy"
 
 Accuracy for a twin is three things at once: it holds for the decision
@@ -375,9 +375,9 @@ mechanism gets into a twin because the pipeline makes it fit.
 
 ## 1.7 The argument between mechanism and data
 
-This is the most real and most useful argument in the whole of industrial
-digitisation. It is not about who is right. It is about which class of model
-to use at which conditions and at which level of risk.
+This is the most consequential and most useful argument in the whole of
+industrial digitisation. It is not about who is right. It is about which class
+of model to use at which conditions and at which level of risk.
 
 The trade-off between the two camps fits in one table.
 
@@ -512,7 +512,7 @@ barrier.
 ## 1.10 Closing the file
 
 Stack the three strata together and the prehistory of the process digital
-twin comes down to one sentence. Control gave it the germ of a closed loop,
+twin comes down to one sentence. Control gave it a closed loop in embryo,
 simulation gave it a brain that could compute, live data gave it nerves that
 could feel, and where the three met it was alive for the first time.
 

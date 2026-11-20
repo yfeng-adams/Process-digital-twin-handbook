@@ -125,6 +125,7 @@ framing rather than a citation.
 | Chinese | English | Note |
 |---|---|---|
 | 涌现 | emergence | |
+| 涌现分层 E0–E4 | emergence sweep E0 to E4 | The five layers of §12.2. Lettered E so they cannot be confused with the autonomy scale L1 to L5 of §6.5.4. |
 | 反身性 | reflexivity | The twin changes the system it models, and is changed by it. |
 | 自创生 | autopoiesis | |
 | 有机性 | organicity | |
@@ -193,6 +194,42 @@ ABB, AspenTech, Siemens, AVEVA, Cognite, Seeq, Falkor, COSMOPlat, Rootcloud.
 | 因果阶梯三级 | the three rungs of the ladder | |
 | 瓶颈迁移律 | law of bottleneck migration | The bottleneck moves house instead of disappearing. **[synthesis]** |
 | 不可约性 / 不可还原性 | irreducibility | One of the two tests for emergence. |
+| 自治分级 L1–L5 | autonomy grading L1 to L5 | The scale of §6.5.4: assist, advise, human in the loop, controlled autonomy, autonomous operation. |
 | 奇异性哨兵 | singularity sentinel | The BKM variable, promoted into the twin's vital signs. **[synthesis]** |
 | 声称的证明 | claimed proof | |
 | 形式化验证 | formal verification | |
+
+---
+
+## Abbreviations
+
+| Short form | Long form | First used |
+|---|---|---|
+| AAS | Asset Administration Shell | §2.1 |
+| AGI | artificial general intelligence | §12.1 |
+| APC | advanced process control | §4.4 |
+| BKM | Beale-Kato-Majda (criterion) | §15.3 |
+| CFD | computational fluid dynamics | §1.3 |
+| CQL | Conservative Q-Learning | §6.5.3 |
+| DCS | distributed control system | §1.2.1 |
+| DT | Decision Transformer | §6.5.3 |
+| IIoT | industrial internet of things | §1.2.4 |
+| IR | infrared | §7.3 |
+| LLM | large language model | §5.4 |
+| LSTM | long short-term memory network | §1.4 |
+| MCP | Model Context Protocol | §14.2 |
+| MLIP | machine-learning potential | §7.5 |
+| MPC | model predictive control | §4.4 |
+| NRTL | non-random two-liquid | §4.3 |
+| PINN | physics-informed neural network | §14.2 |
+| RAG | retrieval-augmented generation | §10.4 |
+| RL | reinforcement learning | §6.1 |
+| RTO | real-time optimisation | §4.4 |
+| SCADA | supervisory control and data acquisition | §1.2.1 |
+| SHAP | SHapley Additive exPlanations | §6.3 |
+| SIS | safety instrumented system | §3.2 |
+| SRK | Soave-Redlich-Kwong (equation of state) | §4.3 |
+| TST | transition state theory | §2.2 |
+| UNIFAC | UNiversal Functional group Activity Coefficient | §4.3 |
+| V&V | verification and validation | §4.5 |
+| UQ | uncertainty quantification | §4.5 |

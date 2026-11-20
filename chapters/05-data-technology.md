@@ -1,4 +1,4 @@
-# Chapter 5 — The Two Halves, Part II: Data Technology
+# Chapter 5 — Data Technology
 
 > Chapter 4 covered mechanistic technology: turning physical law into models
 > that compute accurately and extrapolate safely. But a model only stays on

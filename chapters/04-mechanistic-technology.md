@@ -1,4 +1,4 @@
-# Chapter 4 — The Two Halves, Part I: Mechanistic Technology
+# Chapter 4 — Mechanistic Technology
 
 > Two technologies live inside a process digital twin. One turns physical and
 > chemical law into models that compute accurately and extrapolate safely:

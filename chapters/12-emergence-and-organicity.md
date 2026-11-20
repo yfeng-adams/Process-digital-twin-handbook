@@ -8,7 +8,7 @@
 > world organic or inorganic? The answer brings the book back to its first
 > sentence: alive.
 
-![Figure 12.1 — A sweep for emergence in the twin's world: L0 to L4](../figures/worldview2-01.png)
+![Figure 12.1 — A sweep for emergence in the twin's world: E0 to E4](../figures/worldview2-01.png)
 
 ## 12.1 Emergence in LLMs: three meanings for AGI
 
@@ -57,22 +57,23 @@ be advisory with a guardrail, never authoritative.
 So: is there emergence in the world of the process digital twin itself?
 Two tests first. **The macro cannot be read straight off the micro**, which
 is unpredictability. **The behaviour vanishes when the system is taken
-apart**, which is irreducibility. Then a layer by layer sweep:
+apart**, which is irreducibility. Then a layer by layer sweep, numbered E0
+to E4 to keep them clear of the autonomy scale that Chapter 6 uses:
 
 | Layer | Is there emergence | What it looks like |
 |---|---|---|
-| L0 Unit model | **None** | Everything explicitly coded. You get what you wrote, no more |
-| L1 Arrangement of units and flowsheets | **Weak** | Oscillation from recycle loops and heat integration, coupling instability: beyond the design, but traceable to the equations. Physics emerging outside the design |
-| L2 Collective and supply-chain twins | **Moderate** | Structural behaviour of the bullwhip kind (Chapter 11). No single model "has" the behaviour; the behaviour is in the structure |
-| L3 The reflexivity loop of twin, people and data | **Strong** | The sociotechnical system of plant, twin and operator: the model learning its own shadow, the metrics being made up (Goodhart). Nobody designed it, it is hard to predict, and it disappears when taken apart |
-| L4 An ecosystem of agents | **The closest to LLM-style emergence** | Several industrial agents dividing the work, negotiating and scheduling on the same plant. The collective behaviour has no chief designer |
+| E0 Unit model | **None** | Everything explicitly coded. You get what you wrote, no more |
+| E1 Arrangement of units and flowsheets | **Weak** | Oscillation from recycle loops and heat integration, coupling instability: beyond the design, but traceable to the equations. Physics emerging outside the design |
+| E2 Collective and supply-chain twins | **Moderate** | Structural behaviour of the bullwhip kind (Chapter 11). No single model "has" the behaviour; the behaviour is in the structure |
+| E3 The reflexivity loop of twin, people and data | **Strong** | The sociotechnical system of plant, twin and operator: the model learning its own shadow, the metrics being made up (Goodhart). Nobody designed it, it is hard to predict, and it disappears when taken apart |
+| E4 An ecosystem of agents | **The closest to LLM-style emergence** | Several industrial agents dividing the work, negotiating and scheduling on the same plant. The collective behaviour has no chief designer |
 
-Three ways to read this. First, by the two tests, L1 is not true
+Three ways to read this. First, by the two tests, E1 is not true
 emergence: it is reducible and traceable, only hard to compute. Second, the
 real emergence in the twin's world is not inside the model but **at the
 interface between the model and its environment**. The reflexivity loop of
-L3 shows that once a twin is let into operation, the larger system of
-plant, people and data starts writing its own script. Third, L4 is a place
+E3 shows that once a twin is let into operation, the larger system of
+plant, people and data starts writing its own script. Third, E4 is a place
 to watch from. When industrial agents move from one assistant per plant to
 a group of agents across a factory, division of labour and negotiation at
 the group level will, for the first time, give the twin's world something
@@ -233,7 +234,7 @@ the author's own synthesis, marked as such in the text.*
    for organicity: autopoiesis, metabolism, self-reproduction, dissipative
    openness). Consensus classic
 8. The author's own frameworks (marked as such in the text): identifying
-   emergence depends on the ruler; the L0-L4 sweep of emergence in the
+   emergence depends on the ruler; the E0-E4 sweep of emergence in the
    twin's world with its two tests, unpredictability and irreducibility;
    attention read as differentiable soft addressing with parameterised
    relations; the organicity scorecard for twin, DNN, human brain and

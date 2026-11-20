@@ -198,6 +198,27 @@ reason is not the algorithms but two obstacles, scarce data on abnormal
 conditions and the question of who is accountable. The technical
 combination only solves the first half of that problem.
 
+The combination can be graded. The table below is the autonomy scale this
+book uses for the rest of the argument, and it is worth reading slowly,
+because every level is a different bargain between what the technology can
+do and what the organisation is prepared to sign for.
+
+| Level | What the system does | Threshold | Who is accountable |
+|---|---|---|---|
+| L1 Assist | Monitors and alarms | Data access | All human |
+| L2 Advise | Diagnoses and proposes operating actions | Data contextualisation | All human |
+| L3 Human in the loop | A person approves the critical instructions | A model computable online, plus audit and replay | A person signs |
+| L4 Controlled autonomy | Self-optimises inside a safety boundary | Shielding, plus acceptance by the SIL regime | Shared by person and machine |
+| L5 Autonomous operation | Acts autonomously even under abnormal conditions | Data on abnormal conditions, plus liability legislation and insurance | Carried by the institutions |
+
+Two things about this scale are worth saying before they are used again in
+Chapter 14. The threshold column is where the engineering work is: each step
+up needs something that does not exist yet, which is why the industry sits
+at L2 and L3 today. The accountability column is the one that decides
+whether a level can be reached at all. A technology can be ready before the
+organisation is able to sign for it, and when that happens the autonomy
+stops at a demonstration plant no matter how good the model is.
+
 ![Figure 6.3 — Ten years of deep reinforcement learning, and how it fits industry](../figures/twins-09.png)
 
 ## 6.6 Small samples and transfer learning: an honest answer to scarce data

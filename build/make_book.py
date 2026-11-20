@@ -13,9 +13,14 @@ FRONT = [
     "Chinese on WeChat; this file is the continuous English edition, one",
     "book rather than a feed of posts.",
     "",
-    "<!-- TODO: author name and affiliation -->",
+    "Z. Adams",
     "",
     "---",
+    "",
+    "A glossary of the terms used in this book, with the Chinese original "
+    "against the English rendering, is in [glossary.md](glossary.md). An "
+    "index of where each named concept is discussed is in "
+    "[INDEX.md](INDEX.md).",
     "",
     "## Contents",
     "",

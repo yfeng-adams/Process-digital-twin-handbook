@@ -7,9 +7,11 @@ the process side of the chemical industry. Originally serialised in
 Chinese on WeChat; this file is the continuous English edition, one
 book rather than a feed of posts.
 
-<!-- TODO: author name and affiliation -->
+Z. Adams
 
 ---
+
+A glossary of the terms used in this book, with the Chinese original against the English rendering, is in [glossary.md](glossary.md). An index of where each named concept is discussed is in [INDEX.md](INDEX.md).
 
 ## Contents
 
@@ -17,8 +19,8 @@ book rather than a feed of posts.
 - [Chapter 1 — Before the Twin: Three Strata That Converged into a Living Model](#chapter-1-before-the-twin-three-strata-that-converged-into-a-living-model)
 - [Chapter 2 — The Lay of the Land: Basic Unit, Time, the Two-Way Bridge, and the Territory We Have Not Touched](#chapter-2-the-lay-of-the-land-basic-unit-time-the-two-way-bridge-and-the-territory-we-have-not-touched)
 - [Chapter 3 — The Industry Map: Product Portfolios and the Acquisition Lineage of the Major Vendors (as of 2026-09)](#chapter-3-the-industry-map-product-portfolios-and-the-acquisition-lineage-of-the-major-vendors-as-of-2026-09)
-- [Chapter 4 — The Two Halves, Part I: Mechanistic Technology](#chapter-4-the-two-halves-part-i-mechanistic-technology)
-- [Chapter 5 — The Two Halves, Part II: Data Technology](#chapter-5-the-two-halves-part-ii-data-technology)
+- [Chapter 4 — Mechanistic Technology](#chapter-4-mechanistic-technology)
+- [Chapter 5 — Data Technology](#chapter-5-data-technology)
 - [Chapter 6 — Supplement I: Data-Driven Modelling](#chapter-6-supplement-i-data-driven-modelling)
 - [Chapter 7 — Supplement II: Quantum Chemistry, the Deepest Foundation](#chapter-7-supplement-ii-quantum-chemistry-the-deepest-foundation)
 - [Chapter 8 — Supplement III: Reaction Kinetics and the Three Transports](#chapter-8-supplement-iii-reaction-kinetics-and-the-three-transports)
@@ -68,7 +70,10 @@ book reads forwards and backwards at the same time.
   (PRO/II now inside AVEVA, AspenTech now under Emerson). Facts only, no
   scorecards.
 
-**Technology (Ch. 4–9): the technology itself, from the electron to the plant**
+**Technology (Ch. 4–9): the technology itself, from the electron to the
+plant.** Chapters 4 and 5 are the two halves of a twin: the half that makes
+it compute accurately and dares to extrapolate, and the half that makes it
+keep up with the plant and stay visible.
 
 - **Ch. 4 — Mechanistic Technology.** Forty years of argument over
   sequential modular versus equation-oriented solvers; the thermodynamic floor
@@ -200,8 +205,8 @@ what separates virtual simulation from a process twin; how the argument
 between mechanism and data comes out; which technologies actually make a twin
 more accurate; and where the whole thing is heading.
 
-Before writing any of it, the word "process" needs settling. The earliest
-technical treatise on the craft in China, the *Kaogong ji* (the "Record of
+The word "process" needs settling first. The earliest technical treatise
+on the craft in China, the *Kaogong ji* (the "Record of
 Crafts", part of the *Zhou li*, Warring States period), puts it this way:
 "Heaven has its season. Earth has its qi. The material has its beauty. The
 craftsman has his skill. Bring these four together, and good work can be
@@ -247,9 +252,9 @@ area.
 
 The inheritance that matters from this layer is the engineering paradigm of
 closed-loop control: the system stops merely watching and starts
-watching, judging and adjusting. What it judged with, though, was almost
+watching, judging and adjusting. What it judged by, though, was almost
 entirely human experience and pre-set logic, with no model involved. This is
-the control germ of the twin.
+the control layer in embryo.
 
 ### 1.2.2 Stratum two: process simulation, the brain that could compute
 
@@ -269,7 +274,7 @@ What characterises this layer is offline, steady-state, design-time work.
 Simulation answers "what if I design it this way". Accuracy comes first, so
 the model can be heavy and heavily idealised, because it does not have to
 keep up with anything and it does not have to grip the real plant in both
-directions. This is the model germ of the twin, and the starting point of
+directions. This is the model layer in embryo, and the starting point of
 the distinction drawn in §1.3.
 
 ### 1.2.3 Stratum three: real-time data, the nerves that could feel
@@ -286,7 +291,7 @@ sensors to stream continuously into central systems.
 This layer gave the process a nervous system. Temperature, pressure,
 vibration, flow, and the rest could for the first time flow into a
 computing system at a steady beat of seconds or fractions of seconds. This
-is the sensing germ of the twin.
+is the sensing layer in embryo.
 
 ### 1.2.4 Convergence: why "twin" only became true in the 2010s
 
@@ -495,8 +500,8 @@ is bad at.
 still at the research edge), physics-informed neural networks, precomputed
 lookup tables. Speed up the solution itself.
 
-
 ![Figure 1.5 — Resolving real time against accuracy: offline precision, online speed, data correction](figures/core-07.png)
+
 ### 1.6.3 Redefining "accuracy"
 
 Accuracy for a twin is three things at once: it holds for the decision
@@ -542,9 +547,9 @@ mechanism gets into a twin because the pipeline makes it fit.
 
 ## 1.7 The argument between mechanism and data
 
-This is the most real and most useful argument in the whole of industrial
-digitisation. It is not about who is right. It is about which class of model
-to use at which conditions and at which level of risk.
+This is the most consequential and most useful argument in the whole of
+industrial digitisation. It is not about who is right. It is about which class
+of model to use at which conditions and at which level of risk.
 
 The trade-off between the two camps fits in one table.
 
@@ -679,7 +684,7 @@ barrier.
 ## 1.10 Closing the file
 
 Stack the three strata together and the prehistory of the process digital
-twin comes down to one sentence. Control gave it the germ of a closed loop,
+twin comes down to one sentence. Control gave it a closed loop in embryo,
 simulation gave it a brain that could compute, live data gave it nerves that
 could feel, and where the three met it was alive for the first time.
 
@@ -1176,8 +1181,10 @@ acquisitions, products iterate, and official positions get updated. Every
 fact in this chapter carries its source, and vendor statements are kept
 separate from public reporting. The table is not meant to be memorised.
 What it is for is to hold up against the next industrial software
-acquisition or product launch you read about. The next edition refreshes it
-on the same basis.
+acquisition or product launch you read about. When that happens, the map
+has already told you what the question looks like: which vendor owns
+which layer, what the lineage was, and who is claiming what. The rest is
+just reading.
 
 ## Chapter references
 
@@ -1243,7 +1250,7 @@ reporting.*
 
 ---
 
-# Chapter 4 — The Two Halves, Part I: Mechanistic Technology
+# Chapter 4 — Mechanistic Technology
 
 > Two technologies live inside a process digital twin. One turns physical and
 > chemical law into models that compute accurately and extrapolate safely:
@@ -1556,7 +1563,7 @@ against Crossref.*
 
 ---
 
-# Chapter 5 — The Two Halves, Part II: Data Technology
+# Chapter 5 — Data Technology
 
 > Chapter 4 covered mechanistic technology: turning physical law into models
 > that compute accurately and extrapolate safely. But a model only stays on
@@ -1986,6 +1993,27 @@ industry is still a story of many demonstrations and few closed loops. The
 reason is not the algorithms but two obstacles, scarce data on abnormal
 conditions and the question of who is accountable. The technical
 combination only solves the first half of that problem.
+
+The combination can be graded. The table below is the autonomy scale this
+book uses for the rest of the argument, and it is worth reading slowly,
+because every level is a different bargain between what the technology can
+do and what the organisation is prepared to sign for.
+
+| Level | What the system does | Threshold | Who is accountable |
+|---|---|---|---|
+| L1 Assist | Monitors and alarms | Data access | All human |
+| L2 Advise | Diagnoses and proposes operating actions | Data contextualisation | All human |
+| L3 Human in the loop | A person approves the critical instructions | A model computable online, plus audit and replay | A person signs |
+| L4 Controlled autonomy | Self-optimises inside a safety boundary | Shielding, plus acceptance by the SIL regime | Shared by person and machine |
+| L5 Autonomous operation | Acts autonomously even under abnormal conditions | Data on abnormal conditions, plus liability legislation and insurance | Carried by the institutions |
+
+Two things about this scale are worth saying before they are used again in
+Chapter 14. The threshold column is where the engineering work is: each step
+up needs something that does not exist yet, which is why the industry sits
+at L2 and L3 today. The accountability column is the one that decides
+whether a level can be reached at all. A technology can be ready before the
+organisation is able to sign for it, and when that happens the autonomy
+stops at a demonstration plant no matter how good the model is.
 
 ![Figure 6.3 — Ten years of deep reinforcement learning, and how it fits industry](figures/twins-09.png)
 
@@ -3228,7 +3256,7 @@ such in the text.*
 > world organic or inorganic? The answer brings the book back to its first
 > sentence: alive.
 
-![Figure 12.1 — A sweep for emergence in the twin's world: L0 to L4](figures/worldview2-01.png)
+![Figure 12.1 — A sweep for emergence in the twin's world: E0 to E4](figures/worldview2-01.png)
 
 ## 12.1 Emergence in LLMs: three meanings for AGI
 
@@ -3277,22 +3305,23 @@ be advisory with a guardrail, never authoritative.
 So: is there emergence in the world of the process digital twin itself?
 Two tests first. **The macro cannot be read straight off the micro**, which
 is unpredictability. **The behaviour vanishes when the system is taken
-apart**, which is irreducibility. Then a layer by layer sweep:
+apart**, which is irreducibility. Then a layer by layer sweep, numbered E0
+to E4 to keep them clear of the autonomy scale that Chapter 6 uses:
 
 | Layer | Is there emergence | What it looks like |
 |---|---|---|
-| L0 Unit model | **None** | Everything explicitly coded. You get what you wrote, no more |
-| L1 Arrangement of units and flowsheets | **Weak** | Oscillation from recycle loops and heat integration, coupling instability: beyond the design, but traceable to the equations. Physics emerging outside the design |
-| L2 Collective and supply-chain twins | **Moderate** | Structural behaviour of the bullwhip kind (Chapter 11). No single model "has" the behaviour; the behaviour is in the structure |
-| L3 The reflexivity loop of twin, people and data | **Strong** | The sociotechnical system of plant, twin and operator: the model learning its own shadow, the metrics being made up (Goodhart). Nobody designed it, it is hard to predict, and it disappears when taken apart |
-| L4 An ecosystem of agents | **The closest to LLM-style emergence** | Several industrial agents dividing the work, negotiating and scheduling on the same plant. The collective behaviour has no chief designer |
+| E0 Unit model | **None** | Everything explicitly coded. You get what you wrote, no more |
+| E1 Arrangement of units and flowsheets | **Weak** | Oscillation from recycle loops and heat integration, coupling instability: beyond the design, but traceable to the equations. Physics emerging outside the design |
+| E2 Collective and supply-chain twins | **Moderate** | Structural behaviour of the bullwhip kind (Chapter 11). No single model "has" the behaviour; the behaviour is in the structure |
+| E3 The reflexivity loop of twin, people and data | **Strong** | The sociotechnical system of plant, twin and operator: the model learning its own shadow, the metrics being made up (Goodhart). Nobody designed it, it is hard to predict, and it disappears when taken apart |
+| E4 An ecosystem of agents | **The closest to LLM-style emergence** | Several industrial agents dividing the work, negotiating and scheduling on the same plant. The collective behaviour has no chief designer |
 
-Three ways to read this. First, by the two tests, L1 is not true
+Three ways to read this. First, by the two tests, E1 is not true
 emergence: it is reducible and traceable, only hard to compute. Second, the
 real emergence in the twin's world is not inside the model but **at the
 interface between the model and its environment**. The reflexivity loop of
-L3 shows that once a twin is let into operation, the larger system of
-plant, people and data starts writing its own script. Third, L4 is a place
+E3 shows that once a twin is let into operation, the larger system of
+plant, people and data starts writing its own script. Third, E4 is a place
 to watch from. When industrial agents move from one assistant per plant to
 a group of agents across a factory, division of labour and negotiation at
 the group level will, for the first time, give the twin's world something
@@ -3453,7 +3482,7 @@ the author's own synthesis, marked as such in the text.*
    for organicity: autopoiesis, metabolism, self-reproduction, dissipative
    openness). Consensus classic
 8. The author's own frameworks (marked as such in the text): identifying
-   emergence depends on the ruler; the L0-L4 sweep of emergence in the
+   emergence depends on the ruler; the E0-E4 sweep of emergence in the
    twin's world with its two tests, unpredictability and irreducibility;
    attention read as differentiable soft addressing with parameterised
    relations; the organicity scorecard for twin, DNN, human brain and
@@ -3711,28 +3740,28 @@ literature (retrieved 2026-09-10). DOIs were checked against Crossref.*
 
 # Chapter 14 — Three Futures for Process Digital Twins
 
-> The first version of this chapter was written before the technical line
-> was finished. Now that Chapters 4, 6, 7, 8 and 10 and the three
-> worldview chapters have drawn the underlying coordinates, this chapter
-> sits at the closing end of the book. It gives no timetable and no single
-> path, because **the future does not necessarily have only one
-> direction**. What it gives instead is a set of rules for rehearsing the
-> future: three waves of delivery, two new variables, three scenarios, and
-> an observation list that says which signal points at which direction.
+> By the time this chapter is reached, Chapters 4, 6, 7, 8 and 10 and the
+> three worldview chapters have drawn the underlying coordinates, so what
+> remains is the part that cannot be derived from them: where the whole
+> thing is heading. This chapter gives no timetable and no single path,
+> because **the future does not necessarily have only one direction**.
+> What it gives instead is a set of rules for rehearsing the future: three
+> waves of delivery, two new variables, three scenarios, and an observation
+> list that says which signal points at which direction.
 
 ![Figure 14.1 — The main technical lines towards the future, placed on the maturity curve](figures/futures-01.png)
 
 ## 14.1 Introduction: no timetable, and no single path
 
 Almost every piece of future-casting wants a timetable. Within three
-years it will be widespread; within five years it will be autonomous. The
-first version of this chapter already explained why no timetable was
-given: the bottlenecks are released in different ways. Some wait for the
-technology to mature, some for a standard to land, some for the
-institutions to catch up, and one waits only for a bill that adds up.
+years it will be widespread; within five years it will be autonomous. No
+timetable is given here, because the bottlenecks are released in different
+ways. Some wait for the technology to mature, some for a standard to
+land, some for the institutions to catch up, and one waits only for a bill
+that adds up.
 
-This revision takes one step further back. **Even with every bottleneck
-open, the future does not necessarily have only one shape.** Three things
+One step further back. **Even with every bottleneck open, the future does
+not necessarily have only one shape.** Three things
 happened over the past year that turned single-path extrapolation into
 multi-direction scenarios. A batch of technologies has consolidated:
 offline RL, world models, time-series foundation models, so that the
@@ -3777,11 +3806,18 @@ delivery become visible.
 | Time-series foundation models (TimesFM, Chronos, TPT) | Academia and vendors, 2023 to 2024, vendor-led | Advisory level to partial loops, on vendor statements | Delivering |
 | Deep RL (DQN to SAC) | Mature, 2013 to 2018 | Demonstration plants, the edge of L3 | Delivering |
 | Offline RL (CQL, Decision Transformer) | Mature, 2020 to 2021 | Early in industry: **the most realistic candidate for a loop** | Delivering |
-| PINN | Hype then a sobering, from 2017 | Very little landed; useful on small samples and inverse problems | Expected |
+| PINNs | Hype then a sobering, from 2017 | Very little landed; useful on small samples and inverse problems | Expected |
 | Neural operators (DeepONet, FNO) | Frontier, 2020 to 2021 | Very little landed | Expected |
 | World models (Dreamer, Cosmos) | Frontier, 2018 to 2025 | Robotics and autonomous driving pilots; early in process industry | Expected |
 | AGI spillover (AI-assisted research, modelling, coding) | Accelerating, 2020 to 2025 | Delivered in general domains, early spillover into industry | Expected |
 | Interoperability standards (ISO 23247, AAS, Catena-X) | Standards published | The adoption curve | Delivering |
+
+Two abbreviations in that table recur throughout this chapter, and it is
+worth setting them out now. PINNs are physics-informed neural networks,
+which put conservation laws into the loss function of a neural network
+rather than into a separate solver. MCP is the Model Context Protocol,
+the emerging standard for exposing tools to a model, and it is what the
+standard sockets of §14.8.1 are.
 
 Three ways to read the table. First, every technology whose closed loop
 has actually been delivered, RTO and MPC, state estimation, is two or
@@ -3896,9 +3932,9 @@ paper. None of these are industrial cases, but they point at one thing.
  **Modelling, the work that until recently only experts could do, is being
 partly automated.**
 
-That gives the first judgement of this revision. **The deepest effect of
-AGI on the process twin may not be in the model layer but in the collapse
-of modelling cost.** Of the three bottlenecks of mechanistic technology
+That gives the first judgement here. **The deepest effect of AGI on the
+process twin may not be in the model layer but in the collapse of
+modelling cost.** Of the three bottlenecks of mechanistic technology
 (Chapter 4), the difficulty of getting parameters and the slowness of
 solving both have their answers. The third, that modelling is expensive,
 the model assets built out of expert person-months, has not moved in
@@ -3955,10 +3991,10 @@ imagining, and the counterfactual level is precisely the level that has
 no fidelity measure. A twin is asked "does it look like this plant" and
 that can be measured; an imagination is asked "is the trajectory
 credible" and there is nowhere to measure it. That is the root reason
-there is no acceptance standard. The judgement of this revision is
-unchanged. **The world model will not replace the digital twin. It will be
-integrated into it as an imagination module**: rehearsal first,
-incubation second, and only last the core.
+there is no acceptance standard. The judgement of Chapter 10 stands.
+**The world model will not replace the digital twin. It will be integrated
+into it as an imagination module**: rehearsal first, incubation second, and
+only last the core.
 
 ![Figure 14.4 — Three expected stages for the world model](figures/futures-06.png)
 
@@ -3985,9 +4021,8 @@ the coordinates and the bottlenecks.
 
 ## 14.6 LLMs and agents: the wave being delivered
 
-This chapter is the main text of the wave being delivered, and the body
-of version 1.0 is kept. LLMs and agents are the only future that needs
-no waiting, and they need none because the supply of capability has
+This is the wave being delivered, and it is the one that needs no
+waiting. LLMs and agents need none because the supply of capability has
 become industrialised. Process industry is a pure consumer. It does not
 build clusters and does not train foundation models. It has to solve
 three things on the consumption side: integration, contextualisation and
@@ -4021,7 +4056,7 @@ side there is one more risk: the supply of capability is highly
 concentrated, with large clusters and corpora in the hands of a few
 frontier laboratories, so version drift, model withdrawal and supply
 interruption are the new bottleneck that the law of bottleneck migration
-(§14.2.1) points at. The judgement does not change. **LLMs cannot change
+(§14.2.1) points at. Nothing here changes that. **LLMs cannot change
 the model core of a twin, but they are changing how a twin is used.** The
 democratisation of the interaction layer is the fastest path of
 penetration, and between asking it a question and letting it adjust there
@@ -4031,16 +4066,15 @@ is no technical barrier, only a management one.
 
 ## 14.7 Autonomy: the knot loosens
 
-The first version of this chapter named three hard bottlenecks for
-autonomy. **No grading standard**, so without a common grading there is
-no language of acceptance. **The moments needing autonomy have the least
-data**, because data on abnormal conditions, start-up and black start is
-naturally scarce. And **the accountability regime does not accept
-learning controllers**, since SIL and HAZOP are built on the assumption of
-logical certainty.
+There are three hard bottlenecks for autonomy. **No grading standard**, so
+without a common grading there is no language of acceptance. **The moments
+needing autonomy have the least data**, because data on abnormal conditions,
+start-up and black start is naturally scarce. And **the accountability regime
+does not accept learning controllers**, since SIL and HAZOP are built on the
+assumption of logical certainty.
 
-What has to be updated in this revision is the second of them. **It has
-gone from a deadlock to a solvable equation.** Offline RL has made it
+The second of them has changed. **It has gone from a deadlock to a
+solvable equation.** Offline RL has made it
 real to learn a policy without disturbing the plant, using only
 historical data, and the conservatism of CQL happens to be exactly the
 character a safety setting needs. World models make data on abnormal
@@ -4087,7 +4121,8 @@ unfolded in motion:
 - **The capability layer, the tools.** The agent does not rebuild
   solvers. Process simulation (Aspen, gPROMS, APEX), CFD and unit models
   are wrapped as callable tools, industry know-how is wrapped as
-  reusable skills, and protocols of the MCP kind are the standard sockets.
+  reusable skills, and the Model Context Protocol (MCP) is what the
+  standard sockets look like.
 - **The cognition layer, the reasoning.** An LLM and a world model as two
   cores, with the division of labour in §14.8.2.
 - **The execution layer, the write-back.** Shielding, then the
@@ -4197,10 +4232,10 @@ not a real requirement. What really needs an interface is the boundary
 between the camps and the data base, and the boundary between the new AI
 layer and each incumbent body. And a vendor that monopolises the model
 layer has no incentive to standardise material flows, energy flows or
-reaction networks, because standardising is self-defeating. The vacuum
-described in Chapter 9 will therefore persist, and the mechanism is not a
-failure to coordinate but **lock-in**. That is the weakest link in the
-whole assembly.
+reaction networks, because standardising is self-defeating. The gap in
+the standardisation of process data, taken up in §14.10, will therefore
+persist, and the mechanism is not a failure to coordinate but
+**lock-in**. That is the weakest link in the whole assembly.
 
 ## 14.9 Three futures: a multi-direction rehearsal
 
@@ -4318,10 +4353,10 @@ Manufacturing-X solve cross-company "usable but not visible". The
 bottleneck: many standards and slow adoption, and the AAS semantics
 drift towards discrete manufacturing, so **the process industries have no
 standardised expression for material flows, energy flows or reaction
-networks**. That vacuum is real, and standards are a form of discourse
-power. The judgement does not change. The competition of the future will
-not be about whose model is stronger but about whose twin assets are
-portable, composable and auditable. If C delivers, portability moves
+networks**. That gap is real, and standards are a form of discourse
+power. Nothing in the three waves changes that. The competition of the
+future will not be about whose model is stronger but about whose twin
+assets are portable, composable and auditable. If C delivers, portability moves
 from being an advantage to being a matter of life and death.
 
 **Industrialisation, from project to asset to service.** Supcon's
@@ -4368,9 +4403,9 @@ gap, without contextualisation nothing else is worth discussing; the
 model gap, trustworthy generalisation, which now has a new sub-item in
 the credibility of an imagination; the loop gap, grading standards and
 where accountability sits; the ecosystem gap, cross-company data
-sovereignty; and the ledger gap, return on investment and people. But
-after the revision their meaning has changed. **They are no longer only
-bottlenecks. They are selectors of direction.**
+sovereignty; and the ledger gap, return on investment and people. What has
+changed is their meaning. **They are no longer only bottlenecks. They are
+selectors of direction.**
 
 - The data gap opens first, through the semantic bridge and the
   penetration of time-series models, and direction A accelerates.
@@ -4379,7 +4414,7 @@ bottlenecks. They are selectors of direction.**
 - AGI spillover collapses the cost of modelling, and direction C lights.
 
 What this chapter finally delivers is therefore not a prophecy but an
-**observation list**: five signals you can check for yourself, which tell
+**observation list**: seven signals you can check for yourself, which tell
 you which road the future is taking.
 
 1. Does the penetration of copilot-style products move from question

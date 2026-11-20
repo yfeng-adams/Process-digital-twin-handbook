@@ -478,7 +478,7 @@ the author's own synthesis, marked as such in the text.*
    for organicity: autopoiesis, metabolism, self-reproduction, dissipative
    openness). Consensus classic
 8. The author's own frameworks (marked as such in the text): identifying
-   emergence depends on the ruler; the L0-L4 sweep of emergence in the
+   emergence depends on the ruler; the E0-E4 sweep of emergence in the
    twin's world with its two tests, unpredictability and irreducibility;
    attention read as differentiable soft addressing with parameterised
    relations; the organicity scorecard for twin, DNN, human brain and

@@ -34,7 +34,10 @@ book reads forwards and backwards at the same time.
   (PRO/II now inside AVEVA, AspenTech now under Emerson). Facts only, no
   scorecards.
 
-**Technology (Ch. 4–9): the technology itself, from the electron to the plant**
+**Technology (Ch. 4–9): the technology itself, from the electron to the
+plant.** Chapters 4 and 5 are the two halves of a twin: the half that makes
+it compute accurately and dares to extrapolate, and the half that makes it
+keep up with the plant and stay visible.
 
 - **Ch. 4 — Mechanistic Technology.** Forty years of argument over
   sequential modular versus equation-oriented solvers; the thermodynamic floor

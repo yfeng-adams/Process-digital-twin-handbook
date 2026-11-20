@@ -24,7 +24,7 @@ FIG = os.path.join(ROOT, "figures")
 # Keep them in step with CITATION.cff, which carries the same three values.
 TITLE = "Process Digital Twins"
 SUBTITLE = "What they are, how they break, and what it costs to build one"
-AUTHOR = "PLACEHOLDER AUTHOR"
+AUTHOR = "Z. Adams"
 # -------------------------------------------------------------------------
 
 LB = re.escape("[")
