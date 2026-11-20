@@ -26,6 +26,9 @@ jobs:
       - name: Render the figures from their SVG sources
         run: python3 build/render_figures.py
 
+      - name: Assemble the book
+        run: python3 build/make_book.py
+
       - name: Build the index
         run: python3 build/make_index.py
 
