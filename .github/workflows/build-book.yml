@@ -1,0 +1,65 @@
+name: build-book
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build dependencies
+        run: pip install --quiet cairosvg
+
+      - name: Render the figures from their SVG sources
+        run: python3 build/render_figures.py
+
+      - name: Build the index
+        run: python3 build/make_index.py
+
+      - name: Build the book
+        run: python3 build/build_book.py
+
+      - name: Check that the generated files are up to date
+        run: |
+          git diff --exit-code --stat -- BOOK.md INDEX.md figures/ || (
+            echo "::error::BOOK.md, INDEX.md or the figures are out of date."
+            echo "Run the build scripts and commit the result."
+            exit 1
+          )
+
+      - name: Report the sizes
+        run: |
+          ls -lh book.html book.epub
+          unzip -l book.epub | tail -3
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: book
+          path: |
+            book.html
+            book.epub
+
+      - name: Attach the book to a release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            book.html
+            book.epub
+          body: |
+            The English edition of *Process Digital Twins*, built from this
+            commit. `book.html` reads in any browser and prints to PDF;
+            `book.epub` reads on a phone or an e-reader.

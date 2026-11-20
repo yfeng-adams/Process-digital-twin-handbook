@@ -178,9 +178,13 @@ adapted, and which stylistic habits were removed on purpose.
 
 ## Licence
 
-Content is released under [CC BY-NC-ND 4.0](LICENSE). You may read it, quote
-it with attribution, and link to it. You may not publish commercial
-derivatives or adapt it into a competing work without permission.
+Content is released under
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+You may read it, quote it with attribution, and link to it. You may not
+publish commercial derivatives or adapt it into a competing work without
+permission.
+
+The full legal code is in [`LICENSE`](LICENSE).
 
 ## How to cite
 
