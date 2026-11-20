@@ -20,9 +20,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHAP = os.path.join(ROOT, "chapters")
 FIG = os.path.join(ROOT, "figures")
 
+# --- EDIT THESE THREE LINES, then run build/build_book.py -------------------
+# Keep them in step with CITATION.cff, which carries the same three values.
 TITLE = "Process Digital Twins"
 SUBTITLE = "What they are, how they break, and what it costs to build one"
 AUTHOR = "PLACEHOLDER AUTHOR"
+# -------------------------------------------------------------------------
 
 LB = re.escape("[")
 RB = re.escape("]")
