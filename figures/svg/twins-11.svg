@@ -2,59 +2,59 @@
   <rect width="900" height="560" fill="#ffffff"/>
   <text x="450" y="34" text-anchor="middle" font-size="8.3" font-weight="700" fill="#22313F">The landscape of quantum chemistry: five blocks and one throat</text>
 
-  <!-- 五块 -->
+  <!-- five blocks -->
   <g font-size="12">
     <rect x="40" y="80" width="320" height="140" rx="10" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
-    <text x="200" y="108" text-anchor="middle" font-size="8.5" font-weight="700" fill="#7A5C99">1. Electronic structure methods</text>
-    <text x="200" y="134" text-anchor="middle" fill="#566573" font-size="12.0">DFT: Hohenberg-Kohn 1964, Kohn-Sham 1965</text>
+    <text x="200" y="108" text-anchor="middle" font-size="8.2" font-weight="700" fill="#7A5C99">1. Electronic structure methods</text>
+    <text x="200" y="134" text-anchor="middle" fill="#566573" font-size="8.0">DFT: Hohenberg-Kohn 1964, Kohn-Sham 1965</text>
     <text x="200" y="154" text-anchor="middle" fill="#566573" font-size="12.0">Functional trade-off: PBE, B3LYP (1993)</text>
-    <text x="200" y="176" text-anchor="middle" fill="#566573" font-size="9.9">Wavefunction methods: HF, MP2, CCSD(T) gold standard</text>
+    <text x="200" y="176" text-anchor="middle" fill="#566573" font-size="8.1">Wavefunction methods: HF, MP2, CCSD(T) gold standard</text>
     <text x="200" y="198" text-anchor="middle" fill="#909497" font-size="6.6">The accuracy against compute trade-off is an engineering question</text>
 
     <rect x="380" y="80" width="320" height="140" rx="10" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
-    <text x="540" y="108" text-anchor="middle" font-size="10.4" font-weight="700" fill="#34618E">2. What is computed</text>
-    <text x="540" y="134" text-anchor="middle" fill="#566573" font-size="9.8">Geometry; energy (enthalpy, reaction energy, binding)</text>
-    <text x="540" y="154" text-anchor="middle" fill="#566573" font-size="8.8">Transition states and paths (barrier, IRC). Key deliverable</text>
-    <text x="540" y="176" text-anchor="middle" fill="#566573" font-size="10.2">Spectra (IR, NMR, UV), checked against experiment</text>
-    <text x="540" y="198" text-anchor="middle" fill="#566573" font-size="6.9">Charge and orbital distributions (reactivity and selectivity)</text>
+    <text x="540" y="108" text-anchor="middle" font-size="8.2" font-weight="700" fill="#34618E">2. What is computed</text>
+    <text x="540" y="134" text-anchor="middle" fill="#566573" font-size="7.6">Geometry; energy (enthalpy, reaction energy, binding)</text>
+    <text x="540" y="154" text-anchor="middle" fill="#566573" font-size="7.6">Transition states and paths (barrier, IRC). Key deliverable</text>
+    <text x="540" y="176" text-anchor="middle" fill="#566573" font-size="6.6">Spectra (IR, NMR, UV), checked against experiment</text>
+    <text x="540" y="198" text-anchor="middle" fill="#566573" font-size="6.6">Charge and orbital distributions (reactivity and selectivity)</text>
 
     <rect x="40" y="240" width="320" height="130" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="200" y="268" text-anchor="middle" font-size="11.0" font-weight="700" fill="#2E8B6E">3. Scale extension</text>
-    <text x="200" y="294" text-anchor="middle" fill="#566573" font-size="11.2">Periodic systems (VASP: adsorption, diffusion)</text>
-    <text x="200" y="314" text-anchor="middle" fill="#566573" font-size="7.4">Solvent effects (implicit solvation models)</text>
-    <text x="200" y="334" text-anchor="middle" fill="#566573" font-size="12.0">QM/MM partitioning; AIMD, live reaction</text>
+    <text x="200" y="268" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2E8B6E">3. Scale extension</text>
+    <text x="200" y="294" text-anchor="middle" fill="#566573" font-size="8.1">Periodic systems (VASP: adsorption, diffusion)</text>
+    <text x="200" y="314" text-anchor="middle" fill="#566573" font-size="6.6">Solvent effects (implicit solvation models)</text>
+    <text x="200" y="334" text-anchor="middle" fill="#566573" font-size="11.3">QM/MM partitioning; AIMD, live reaction</text>
 
     <rect x="380" y="240" width="320" height="130" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="540" y="268" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2E8B6E">4. Software and platforms</text>
-    <text x="540" y="294" text-anchor="middle" fill="#566573" font-size="12.0">Molecules: Gaussian, ORCA, Q-Chem, ADF</text>
-    <text x="540" y="314" text-anchor="middle" fill="#566573" font-size="12.0">Periodic: VASP, CP2K (open source)</text>
-    <text x="540" y="334" text-anchor="middle" fill="#566573" font-size="12.0">High throughput + open databases (2013)</text>
+    <text x="540" y="268" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2E8B6E">4. Software and platforms</text>
+    <text x="540" y="294" text-anchor="middle" fill="#566573" font-size="10.9">Molecules: Gaussian, ORCA, Q-Chem, ADF</text>
+    <text x="540" y="314" text-anchor="middle" fill="#566573" font-size="7.5">Periodic: VASP, CP2K (open source)</text>
+    <text x="540" y="334" text-anchor="middle" fill="#566573" font-size="11.0">High throughput + open databases (2013)</text>
 
     <rect x="40" y="390" width="660" height="110" rx="10" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
-    <text x="370" y="420" text-anchor="middle" font-size="11.5" font-weight="700" fill="#D35400">5. The interface with kinetics (the throat)</text>
-    <text x="370" y="446" text-anchor="middle" fill="#566573" font-size="8.6">Transition state theory (Eyring 1935), RRKM, variational TST</text>
-    <text x="370" y="466" text-anchor="middle" fill="#566573" font-size="10.6">k = (kB T/h) exp(-dG/RT): energy to rate constant</text>
+    <text x="370" y="420" text-anchor="middle" font-size="8.2" font-weight="700" fill="#D35400">5. The interface with kinetics (the throat)</text>
+    <text x="370" y="446" text-anchor="middle" fill="#566573" font-size="8.5">Transition state theory (Eyring 1935), RRKM, variational TST</text>
+    <text x="370" y="466" text-anchor="middle" fill="#566573" font-size="9.7">k = (kB T/h) exp(-dG/RT): energy to rate constant</text>
     <text x="370" y="486" text-anchor="middle" fill="#909497" font-size="9.8">Packed into a Chemkin or Cantera network, then lumped</text>
   </g>
 
-  <!-- 落地场景侧栏 -->
+  <!-- sidebar of industrial scenarios -->
   <rect x="720" y="80" width="140" height="420" rx="10" fill="#F4F6F7" stroke="#5D6D7E" stroke-width="2"/>
   <text x="790" y="108" text-anchor="middle" font-size="7.7" font-weight="700" fill="#22313F">Industrial deployment</text>
   <text x="790" y="132" text-anchor="middle" font-size="7.7" font-weight="700" fill="#22313F">Six scenarios</text>
   <g font-size="11" fill="#566573">
-    <text x="790" y="168" text-anchor="middle" font-size="7.4">1. Catalyst development</text>
-    <text x="790" y="186" text-anchor="middle" font-size="11.0">(d-band, 1995)</text>
-    <text x="790" y="218" text-anchor="middle" font-size="6.5">2. New material properties</text>
-    <text x="790" y="250" text-anchor="middle" font-size="7.1">3. Side-reaction control</text>
-    <text x="790" y="282" text-anchor="middle" font-size="8.5">4. Safety and relief</text>
-    <text x="790" y="314" text-anchor="middle" font-size="6.5">5. Corrosion and materials</text>
-    <text x="790" y="346" text-anchor="middle" font-size="6.9">6. Pharma and fine chemicals</text>
+    <text x="790" y="168" text-anchor="middle" font-size="6.1">1. Catalyst development</text>
+    <text x="790" y="186" text-anchor="middle" font-size="8.5">(d-band, 1995)</text>
+    <text x="790" y="218" text-anchor="middle" font-size="6.1">2. New material properties</text>
+    <text x="790" y="250" text-anchor="middle" font-size="6.1">3. Side-reaction control</text>
+    <text x="790" y="282" text-anchor="middle" font-size="6.1">4. Safety and relief</text>
+    <text x="790" y="314" text-anchor="middle" font-size="6.1">5. Corrosion and materials</text>
+    <text x="790" y="346" text-anchor="middle" font-size="6.1">6. Pharma and fine chemicals</text>
   </g>
-  <text x="790" y="392" text-anchor="middle" font-size="8.1" font-weight="700" fill="#22313F">Three routes</text>
+  <text x="790" y="392" text-anchor="middle" font-size="6.5" font-weight="700" fill="#22313F">Three routes</text>
   <g font-size="11" fill="#566573">
     <text x="790" y="420" text-anchor="middle" font-size="6.1">Inherited through the process package</text>
     <text x="790" y="442" text-anchor="middle" font-size="6.1">High-throughput screening in R&amp;D</text>
-    <text x="790" y="464" text-anchor="middle" font-size="11.0">Materials genome (2011)</text>
+    <text x="790" y="464" text-anchor="middle" font-size="9.1">Materials genome (2011)</text>
   </g>
 
   <text x="450" y="540" text-anchor="middle" font-size="5.0" fill="#566573">Quantum chemistry stays out of the online loop: it produces parameters offline and the twin inherits them. Genome and organism.</text>

@@ -53,14 +53,14 @@ but which way.
 physically credible range of its parameters. A fit can be as free as you
 like and still cannot produce a rate that violates the upper bound set by
 quantum chemistry. This is the mechanism guardrail in its lowest form: the
-guardrail is driven into the electronic structure.
+guardrail is founded on the electronic structure.
 
 **Role four, the scout of new processes.** Green hydrogen, carbon capture
 and storage, new battery materials: these have no history to learn from,
 because the plant does not exist yet. You build the twin first and the plant
 second. Quantum chemistry and reaction kinetics are the data source at the
 bottom of that born-digital plant: before the equipment exists, you work
-out the temperament of the reaction.
+out the character of the reaction.
 
 ## 7.3 The landscape: what quantum chemistry covers
 

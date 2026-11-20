@@ -2,53 +2,53 @@
   <rect width="900" height="520" fill="#ffffff"/>
   <text x="450" y="34" text-anchor="middle" font-size="9.8" font-weight="700" fill="#22313F">Five gaps: the future arrives at whichever gate opens</text>
 
-  <!-- 起点与终点 -->
+  <!-- start and end -->
   <rect x="40" y="215" width="130" height="90" rx="10" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
   <text x="105" y="252" text-anchor="middle" font-size="8.2" font-weight="700" fill="#5D6D7E">Today's production line</text>
-  <text x="105" y="276" text-anchor="middle" font-size="8.1" fill="#909497">Mostly monitoring, a person deciding</text>
+  <text x="105" y="276" text-anchor="middle" font-size="6.6" fill="#909497">Mostly monitoring, a person deciding</text>
 
   <rect x="730" y="215" width="130" height="90" rx="10" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
-  <text x="795" y="252" text-anchor="middle" font-size="9.2" font-weight="700" fill="#D35400">The process twin's</text>
-  <text x="795" y="272" text-anchor="middle" font-size="11.0" font-weight="700" fill="#D35400">future</text>
-  <text x="795" y="294" text-anchor="middle" font-size="9.1" fill="#909497">Trustworthy, autonomous, ecological</text>
+  <text x="795" y="252" text-anchor="middle" font-size="8.2" font-weight="700" fill="#D35400">The process twin's</text>
+  <text x="795" y="272" text-anchor="middle" font-size="8.9" font-weight="700" fill="#D35400">future</text>
+  <text x="795" y="294" text-anchor="middle" font-size="6.6" fill="#909497">Trustworthy, autonomous, ecological</text>
 
-  <!-- 五道闸门 -->
+  <!-- five gates -->
   <g font-size="12">
     <line x1="170" y1="260" x2="228" y2="260" stroke="#D5DBDB" stroke-width="3"/>
     <rect x="228" y="180" width="70" height="160" rx="8" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="263" y="238" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2E8B6E">The data gap</text>
+    <text x="263" y="238" text-anchor="middle" font-size="10.0" font-weight="700" fill="#2E8B6E">Data gap</text>
     <text x="263" y="262" text-anchor="middle" fill="#566573" font-size="6.6">Contextualisation</text>
     <text x="263" y="282" text-anchor="middle" fill="#566573" font-size="6.6">and governance</text>
 
     <line x1="298" y1="260" x2="326" y2="260" stroke="#D5DBDB" stroke-width="3"/>
     <rect x="326" y="180" width="70" height="160" rx="8" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
-    <text x="361" y="238" text-anchor="middle" font-size="8.2" font-weight="700" fill="#7A5C99">The model gap</text>
-    <text x="361" y="262" text-anchor="middle" fill="#566573" font-size="6.6">Trustworthy generalisation</text>
+    <text x="361" y="238" text-anchor="middle" font-size="8.9" font-weight="700" fill="#7A5C99">Model gap</text>
+    <text x="361" y="262" text-anchor="middle" fill="#566573" font-size="7.8">Trustworthy</text>
     <text x="361" y="282" text-anchor="middle" fill="#566573" font-size="6.6">Error bounds</text>
 
     <line x1="396" y1="260" x2="424" y2="260" stroke="#D5DBDB" stroke-width="3"/>
     <rect x="424" y="180" width="70" height="160" rx="8" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
-    <text x="459" y="238" text-anchor="middle" font-size="8.2" font-weight="700" fill="#34618E">The loop gap</text>
+    <text x="459" y="238" text-anchor="middle" font-size="10.0" font-weight="700" fill="#34618E">Loop gap</text>
     <text x="459" y="262" text-anchor="middle" fill="#566573" font-size="6.6">Grading standards</text>
-    <text x="459" y="282" text-anchor="middle" fill="#566573" font-size="7.5">Accountability</text>
+    <text x="459" y="282" text-anchor="middle" fill="#566573" font-size="6.6">Accountability</text>
 
     <line x1="494" y1="260" x2="522" y2="260" stroke="#D5DBDB" stroke-width="3"/>
     <rect x="522" y="180" width="70" height="160" rx="8" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
-    <text x="557" y="238" text-anchor="middle" font-size="8.2" font-weight="700" fill="#D35400">The ecosystem gap</text>
+    <text x="557" y="238" text-anchor="middle" font-size="7.9" font-weight="700" fill="#D35400">Ecosystem gap</text>
     <text x="557" y="262" text-anchor="middle" fill="#566573" font-size="6.6">Data sovereignty</text>
-    <text x="557" y="282" text-anchor="middle" fill="#566573" font-size="8.8">and trust</text>
+    <text x="557" y="282" text-anchor="middle" fill="#566573" font-size="7.1">and trust</text>
 
     <line x1="592" y1="260" x2="620" y2="260" stroke="#D5DBDB" stroke-width="3"/>
     <rect x="620" y="180" width="70" height="160" rx="8" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
-    <text x="655" y="238" text-anchor="middle" font-size="8.2" font-weight="700" fill="#5D6D7E">The ledger gap</text>
-    <text x="655" y="262" text-anchor="middle" fill="#566573" font-size="6.6">Attributing the return</text>
-    <text x="655" y="282" text-anchor="middle" fill="#566573" font-size="6.6">People and organisation</text>
+    <text x="655" y="238" text-anchor="middle" font-size="8.2" font-weight="700" fill="#5D6D7E">Ledger gap</text>
+    <text x="655" y="262" text-anchor="middle" fill="#566573" font-size="6.3">Attributing the return</text>
+    <text x="655" y="282" text-anchor="middle" fill="#566573" font-size="6.6">People and teams</text>
 
     <line x1="690" y1="260" x2="730" y2="260" stroke="#D5DBDB" stroke-width="3"/>
   </g>
 
-  <!-- 底部注解 -->
-  <text x="450" y="390" text-anchor="middle" font-size="9.0" font-weight="700" fill="#22313F">Wherever the gate opens, the future happens there first</text>
+  <!-- bottom annotation -->
+  <text x="450" y="390" text-anchor="middle" font-size="7.7" font-weight="700" fill="#22313F">Wherever the gate opens, the future happens there first</text>
   <text x="450" y="416" text-anchor="middle" font-size="5.0" fill="#566573">Industries that open the data gap first, such as refining and power, come alive first. Scenarios that open the loop gap first, such as advisory decisions, become autonomous first.</text>
   <text x="450" y="490" text-anchor="middle" font-size="6.2" fill="#909497">Each of the five gaps maps onto the bottleneck analysis in the corresponding chapter</text>
 </svg>

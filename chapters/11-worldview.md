@@ -125,14 +125,13 @@ is **written out explicitly**: it can be inspected, it can be falsified by
 experiment, and it can be bounded, because you know the range of
 operating conditions over which the assumption fails. Its errors carry an
 **identity**. The errors of a data-driven model are the other way round.
-It is faithful to the statistical distribution of its training data, but
-the biases in that distribution itself, the bias of operating coverage
-(the accidents are not in the history), survivor bias (only the equipment
-that lived long enough was recorded), and measurement bias (the systematic
-error of the instrument itself), all hide **anonymously inside the model**,
-where they can be neither inspected nor bounded. Its errors are
-**anonymous**. Data does not lie. It only tells the part of the truth it
-has seen.
+It is faithful to the statistical distribution of its training data. But the
+biases in that distribution itself hide **anonymously inside the model**, where
+they can be neither inspected nor bounded: the bias of operating coverage (the
+accidents are not in the history), survivor bias (only the equipment that lived
+long enough was recorded), and measurement bias (the systematic error of the
+instrument itself). Its errors are **anonymous**. Data does not lie. It only
+tells the part of the truth it has seen.
 
 **Step three, answer the residual argument head on.** The question is
 asked often: if a mechanistic model's assumptions are patched up by fitting

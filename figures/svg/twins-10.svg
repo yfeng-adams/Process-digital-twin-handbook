@@ -3,47 +3,47 @@
   <text x="450" y="34" text-anchor="middle" font-size="8.9" font-weight="700" fill="#22313F">The parameter long march: from electrons to the plant twin</text>
   <text x="450" y="58" text-anchor="middle" font-size="5.2" fill="#566573">Every station performs one round of dimension reduction and upscaling: drop the detail, keep the law</text>
 
-  <!-- 七站阶梯 -->
+  <!-- the seven-station ladder -->
   <g font-size="12">
     <rect x="30" y="360" width="110" height="90" rx="8" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
-    <text x="85" y="388" text-anchor="middle" font-size="7.5" font-weight="700" fill="#7A5C99">1. Electronic structure</text>
+    <text x="85" y="388" text-anchor="middle" font-size="7.2" font-weight="700" fill="#7A5C99">1. Electronic structure</text>
     <text x="85" y="410" text-anchor="middle" fill="#566573">HK 1964</text>
     <text x="85" y="428" text-anchor="middle" fill="#566573">KS 1965</text>
 
     <rect x="155" y="320" width="110" height="90" rx="8" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
-    <text x="210" y="348" text-anchor="middle" font-size="9.0" font-weight="700" fill="#7A5C99">2. Molecular energy</text>
-    <text x="210" y="370" text-anchor="middle" fill="#566573" font-size="6.6">Enthalpy of formation, reaction energy</text>
-    <text x="210" y="388" text-anchor="middle" fill="#566573" font-size="6.9">Binding energy, spectra</text>
+    <text x="210" y="348" text-anchor="middle" font-size="7.2" font-weight="700" fill="#7A5C99">2. Molecular energy</text>
+    <text x="210" y="370" text-anchor="middle" fill="#566573" font-size="5.5">Enthalpy of formation, reaction energy</text>
+    <text x="210" y="388" text-anchor="middle" fill="#566573" font-size="6.6">Binding energy, spectra</text>
 
     <rect x="280" y="280" width="110" height="90" rx="8" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
-    <text x="335" y="308" text-anchor="middle" font-size="7.5" font-weight="700" fill="#34618E">3. Transition state</text>
+    <text x="335" y="308" text-anchor="middle" font-size="7.2" font-weight="700" fill="#34618E">3. Transition state</text>
     <text x="335" y="330" text-anchor="middle" fill="#566573" font-size="6.6">Activation barrier</text>
     <text x="335" y="348" text-anchor="middle" fill="#566573">TST 1935</text>
 
     <rect x="405" y="240" width="110" height="90" rx="8" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
-    <text x="460" y="268" text-anchor="middle" font-size="8.2" font-weight="700" fill="#34618E">4. Elementary network</text>
-    <text x="460" y="290" text-anchor="middle" fill="#566573" font-size="7.5">Rate constants</text>
+    <text x="460" y="268" text-anchor="middle" font-size="7.2" font-weight="700" fill="#34618E">4. Elementary network</text>
+    <text x="460" y="290" text-anchor="middle" fill="#566573" font-size="6.6">Rate constants</text>
     <text x="460" y="308" text-anchor="middle" fill="#566573">Chemkin/Cantera</text>
 
     <rect x="530" y="200" width="110" height="90" rx="8" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="585" y="228" text-anchor="middle" font-size="11.1" font-weight="700" fill="#2E8B6E">5. Lumped kinetics</text>
+    <text x="585" y="228" text-anchor="middle" font-size="7.9" font-weight="700" fill="#2E8B6E">5. Lumped kinetics</text>
     <text x="585" y="250" text-anchor="middle" fill="#566573" font-size="6.6">Hundreds of elementary</text>
     <text x="585" y="268" text-anchor="middle" fill="#566573" font-size="6.6">to a few apparent reactions</text>
 
     <rect x="655" y="160" width="110" height="90" rx="8" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="710" y="188" text-anchor="middle" font-size="13.0" font-weight="700" fill="#2E8B6E">6. Unit model</text>
-    <text x="710" y="210" text-anchor="middle" fill="#566573" font-size="8.8">Reactor, column</text>
-    <text x="710" y="228" text-anchor="middle" fill="#566573" font-size="8.8">Exchanger</text>
+    <text x="710" y="188" text-anchor="middle" font-size="9.1" font-weight="700" fill="#2E8B6E">6. Unit model</text>
+    <text x="710" y="210" text-anchor="middle" fill="#566573" font-size="6.6">Reactor, column</text>
+    <text x="710" y="228" text-anchor="middle" fill="#566573" font-size="7.1">Exchanger</text>
 
     <rect x="770" y="90" width="110" height="160" rx="8" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
-    <text x="825" y="120" text-anchor="middle" font-size="13.0" font-weight="700" fill="#D35400">7. Plant twin</text>
+    <text x="825" y="120" text-anchor="middle" font-size="9.1" font-weight="700" fill="#D35400">7. Plant twin</text>
     <text x="825" y="146" text-anchor="middle" fill="#566573" font-size="6.6">Mirror of the plant</text>
-    <text x="825" y="164" text-anchor="middle" fill="#566573" font-size="7.5">Anchored by live data</text>
+    <text x="825" y="164" text-anchor="middle" fill="#566573" font-size="6.6">Anchored by live data</text>
     <text x="825" y="190" text-anchor="middle" fill="#B0754A" font-size="6.6">A foundation out by one degree</text>
     <text x="825" y="208" text-anchor="middle" fill="#B0754A" font-size="6.6">and the spire leans a thousand</text>
   </g>
 
-  <!-- 连接箭头 -->
+  <!-- connecting arrow -->
   <line x1="140" y1="390" x2="155" y2="375" stroke="#909497" stroke-width="2"/>
   <line x1="265" y1="350" x2="280" y2="335" stroke="#909497" stroke-width="2"/>
   <line x1="390" y1="310" x2="405" y2="295" stroke="#909497" stroke-width="2"/>
@@ -51,19 +51,19 @@
   <line x1="640" y1="230" x2="655" y2="215" stroke="#909497" stroke-width="2"/>
   <line x1="765" y1="180" x2="780" y2="170" stroke="#D35400" stroke-width="2.5"/>
 
-  <!-- 尺度标注 -->
+  <!-- scale annotation -->
   <g font-size="11" fill="#909497">
-    <text x="200" y="470" text-anchor="middle" font-size="8.2">angstrom to nm: quantum chemistry (frozen offline)</text>
-    <text x="500" y="470" text-anchor="middle" font-size="10.5">nm to m: kinetics and units (lumped offline)</text>
-    <text x="760" y="470" text-anchor="middle" font-size="9.8">m to km: the process twin (running online)</text>
+    <text x="200" y="470" text-anchor="middle" font-size="6.1">angstrom to nm: quantum chemistry (frozen offline)</text>
+    <text x="500" y="470" text-anchor="middle" font-size="6.7">nm to m: kinetics and units (lumped offline)</text>
+    <text x="760" y="470" text-anchor="middle" font-size="6.1">m to km: the process twin (running online)</text>
   </g>
   <line x1="120" y1="455" x2="330" y2="455" stroke="#D5DBDB" stroke-width="1.5"/>
   <line x1="380" y1="455" x2="640" y2="455" stroke="#D5DBDB" stroke-width="1.5"/>
   <line x1="700" y1="455" x2="860" y2="455" stroke="#D5DBDB" stroke-width="1.5"/>
 
-  <!-- 分界标注 -->
+  <!-- boundary annotation -->
   <line x1="640" y1="60" x2="640" y2="240" stroke="#D35400" stroke-width="1.5" stroke-dasharray="5,4"/>
-  <text x="645" y="75" font-size="11.0" fill="#D35400">offline  |  online (anchored by live data)</text>
+  <text x="645" y="75" font-size="9.1" fill="#D35400">offline  |  online (anchored by live data)</text>
 
   <text x="450" y="490" text-anchor="middle" font-size="5.0" fill="#566573">Quantum chemistry is the source: furthest from process, and it sets the lower limit of the twin's credibility</text>
 </svg>

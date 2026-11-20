@@ -199,7 +199,7 @@ conditions and the question of who is accountable. The technical
 combination only solves the first half of that problem.
 
 The combination can be graded. The table below is the autonomy scale this
-book uses for the rest of the argument, and it is worth reading slowly,
+book uses for the rest of the argument, and it is meant to be read slowly,
 because every level is a different bargain between what the technology can
 do and what the organisation is prepared to sign for.
 
@@ -216,8 +216,8 @@ Chapter 14. The threshold column is where the engineering work is: each step
 up needs something that does not exist yet, which is why the industry sits
 at L2 and L3 today. The accountability column is the one that decides
 whether a level can be reached at all. A technology can be ready before the
-organisation is able to sign for it, and when that happens the autonomy
-stops at a demonstration plant no matter how good the model is.
+organisation can sign for it, and when that happens the autonomy stops at a
+demonstration plant no matter how good the model is.
 
 ![Figure 6.3 — Ten years of deep reinforcement learning, and how it fits industry](../figures/twins-09.png)
 

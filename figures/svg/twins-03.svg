@@ -2,45 +2,45 @@
   <rect width="900" height="520" fill="#ffffff"/>
   <text x="450" y="34" text-anchor="middle" font-size="7.4" font-weight="700" fill="#22313F">Two solving philosophies: sequential modular against equation-oriented</text>
 
-  <!-- 左：序贯模块 -->
+  <!-- left: sequential modular -->
   <rect x="40" y="70" width="400" height="380" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
-  <text x="240" y="102" text-anchor="middle" font-size="13.0" font-weight="700" fill="#34618E">Sequential modular (SM)</text>
+  <text x="240" y="102" text-anchor="middle" font-size="9.4" font-weight="700" fill="#34618E">Sequential modular (SM)</text>
   <text x="240" y="124" text-anchor="middle" font-size="6.6" fill="#566573">Iterate unit by unit along the stream topology</text>
 
-  <!-- 流程块 -->
+  <!-- process block -->
   <rect x="70" y="150" width="80" height="44" rx="6" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
   <text x="110" y="177" text-anchor="middle" font-size="12.0" font-weight="700" fill="#34618E">Mixer</text>
   <line x1="150" y1="172" x2="180" y2="172" stroke="#34618E" stroke-width="2" marker-end="url(#m)"/>
   <rect x="182" y="150" width="80" height="44" rx="6" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
-  <text x="222" y="177" text-anchor="middle" font-size="11.3" font-weight="700" fill="#34618E">Reactor</text>
+  <text x="222" y="177" text-anchor="middle" font-size="9.2" font-weight="700" fill="#34618E">Reactor</text>
   <line x1="262" y1="172" x2="292" y2="172" stroke="#34618E" stroke-width="2" marker-end="url(#m)"/>
   <rect x="294" y="150" width="80" height="44" rx="6" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
-  <text x="334" y="177" text-anchor="middle" font-size="12.0" font-weight="700" fill="#34618E">Column</text>
-  <!-- 回路 -->
+  <text x="334" y="177" text-anchor="middle" font-size="10.7" font-weight="700" fill="#34618E">Column</text>
+  <!-- the loop -->
   <path d="M 334 194 Q 334 235 110 235 Q 110 200 108 196" stroke="#B0754A" stroke-width="2" fill="none" stroke-dasharray="6,4" marker-end="url(#m2)"/>
-  <text x="222" y="228" text-anchor="middle" font-size="6.8" fill="#B0754A">Recycle loop: tear the stream, iterate to convergence</text>
+  <text x="222" y="228" text-anchor="middle" font-size="6.1" fill="#B0754A">Recycle loop: tear the stream, iterate to convergence</text>
 
-  <text x="240" y="280" text-anchor="middle" font-size="10.8" font-weight="700" fill="#22313F">easy to pick up, errors locate to a unit, robust</text>
-  <text x="240" y="306" text-anchor="middle" font-size="8.7" font-weight="700" fill="#D35400">slow with recycles, weak on dynamics, poor for optimisation</text>
-  <text x="240" y="345" text-anchor="middle" font-size="12.0" fill="#566573">Examples: PRO/II, Aspen Plus</text>
-  <text x="240" y="370" text-anchor="middle" font-size="7.3" fill="#566573">Home ground: steady-state design studies</text>
+  <text x="240" y="280" text-anchor="middle" font-size="7.5" font-weight="700" fill="#22313F">✓ Easy to pick up . errors locate to a unit, robust</text>
+  <text x="240" y="306" text-anchor="middle" font-size="7.2" font-weight="700" fill="#D35400">× Slow with recycles . weak on dynamics, poor for optimisation</text>
+  <text x="240" y="345" text-anchor="middle" font-size="10.1" fill="#566573">Examples: PRO/II, Aspen Plus</text>
+  <text x="240" y="370" text-anchor="middle" font-size="6.6" fill="#566573">Home ground: steady-state design studies</text>
   <rect x="80" y="392" width="320" height="40" rx="8" fill="#34618E"/>
   <text x="240" y="417" text-anchor="middle" font-size="7.2" font-weight="700" fill="#ffffff">The engineer's way of thinking: compute it like running the plant</text>
 
-  <!-- 右：联立方程 -->
+  <!-- right: equation-oriented -->
   <rect x="470" y="70" width="400" height="380" rx="12" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
-  <text x="670" y="102" text-anchor="middle" font-size="13.6" font-weight="700" fill="#7A5C99">Equation-oriented (EO)</text>
-  <text x="670" y="124" text-anchor="middle" font-size="8.5" fill="#566573">One equation system, solved as one</text>
+  <text x="670" y="102" text-anchor="middle" font-size="9.4" font-weight="700" fill="#7A5C99">Equation-oriented (EO)</text>
+  <text x="670" y="124" text-anchor="middle" font-size="6.7" fill="#566573">One equation system, solved as one</text>
 
   <rect x="530" y="150" width="280" height="90" rx="8" fill="#ffffff" stroke="#7A5C99" stroke-width="2"/>
   <text x="670" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#7A5C99">F(x) = 0</text>
   <text x="670" y="200" text-anchor="middle" font-size="6.1" fill="#566573">Tens of thousands to hundreds of thousands of equations, a huge sparse system</text>
-  <text x="670" y="222" text-anchor="middle" font-size="8.1" fill="#566573">Newton-type methods, one convergence</text>
+  <text x="670" y="222" text-anchor="middle" font-size="6.1" fill="#566573">Newton-type methods, one convergence</text>
 
-  <text x="670" y="280" text-anchor="middle" font-size="7.2" font-weight="700" fill="#22313F">dynamics, optimisation and parameter estimation in one framework</text>
-  <text x="670" y="306" text-anchor="middle" font-size="8.2" font-weight="700" fill="#D35400">hard initial values, hard to debug a failure to converge</text>
-  <text x="670" y="345" text-anchor="middle" font-size="12.0" fill="#566573">Examples: SPEEDUP->gPROMS, Supcon APEX</text>
-  <text x="670" y="370" text-anchor="middle" font-size="6.9" fill="#566573">Home ground: running-phase dynamics, optimisation, online</text>
+  <text x="670" y="280" text-anchor="middle" font-size="7.2" font-weight="700" fill="#22313F">✓ Dynamics, optimisation and parameter estimation in one framework</text>
+  <text x="670" y="306" text-anchor="middle" font-size="7.2" font-weight="700" fill="#D35400">× Hard initial values . hard to debug a failure to converge</text>
+  <text x="670" y="345" text-anchor="middle" font-size="9.5" fill="#566573">Examples: SPEEDUP->gPROMS, Supcon APEX</text>
+  <text x="670" y="370" text-anchor="middle" font-size="6.6" fill="#566573">Home ground: running-phase dynamics, optimisation, online</text>
   <rect x="510" y="392" width="320" height="40" rx="8" fill="#7A5C99"/>
   <text x="670" y="417" text-anchor="middle" font-size="7.2" font-weight="700" fill="#ffffff">The mathematician's way of thinking: solve it like an equation</text>
 

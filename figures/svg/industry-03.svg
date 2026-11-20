@@ -3,15 +3,15 @@
   <text x="450" y="34" text-anchor="middle" font-size="13.6" font-weight="700" fill="#22313F">Chinese vendors x major product layers</text>
   <text x="450" y="58" text-anchor="middle" font-size="5.0" fill="#566573">Each cell lists a representative product in that layer. From vendor sites and public reporting (2026.09). A blank cell means no publicly listed product in that layer.</text>
 
-  <!-- 表头 -->
+  <!-- header row -->
   <rect x="30" y="80" width="840" height="32" rx="6" fill="#EAEDF0"/>
-  <text x="42" y="101" font-size="10.3" font-weight="700" fill="#22313F">Vendor</text>
-  <text x="275" y="101" text-anchor="middle" font-size="8.8" font-weight="700" fill="#22313F">Control</text>
-  <text x="445" y="101" text-anchor="middle" font-size="12.0" font-weight="700" fill="#22313F">Simulation . model</text>
-  <text x="615" y="101" text-anchor="middle" font-size="14.0" font-weight="700" fill="#22313F">Data</text>
-  <text x="785" y="101" text-anchor="middle" font-size="14.0" font-weight="700" fill="#22313F">AI . autonomy</text>
+  <text x="42" y="101" font-size="8.3" font-weight="700" fill="#22313F">Vendor</text>
+  <text x="275" y="101" text-anchor="middle" font-size="7.7" font-weight="700" fill="#22313F">Control</text>
+  <text x="445" y="101" text-anchor="middle" font-size="7.9" font-weight="700" fill="#22313F">Simulation . model</text>
+  <text x="615" y="101" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22313F">Data</text>
+  <text x="785" y="101" text-anchor="middle" font-size="11.2" font-weight="700" fill="#22313F">AI . autonomy</text>
 
-  <!-- 行背景（12 行，高 38） -->
+  <!-- row background (12 rows, height 38) -->
   <rect x="30" y="122" width="840" height="38" fill="#ffffff"/>
   <rect x="30" y="160" width="840" height="38" fill="#F8F9FA"/>
   <rect x="30" y="198" width="840" height="38" fill="#ffffff"/>
@@ -45,74 +45,74 @@
   <line x1="530" y1="80" x2="530" y2="578" stroke="#D5D8DC" stroke-width="1"/>
   <line x1="700" y1="80" x2="700" y2="578" stroke="#D5D8DC" stroke-width="1"/>
 
-  <!-- 行 1 中控 -->
+  <!-- row 1 Supcon -->
   <text x="42" y="147" font-size="13.0" font-weight="700" fill="#D35400">Supcon</text>
   <text x="275" y="147" text-anchor="middle" font-size="12" fill="#566573">UCS DCS</text>
-  <text x="445" y="147" text-anchor="middle" font-size="10.3" fill="#566573">APEX process simulation</text>
+  <text x="445" y="147" text-anchor="middle" font-size="6.6" fill="#566573">APEX process simulation</text>
   <text x="615" y="147" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="785" y="147" text-anchor="middle" font-size="12" fill="#566573">TPT · AOP</text>
-  <!-- 行 2 圣泰 -->
+  <!-- row 2 SimTech -->
   <text x="42" y="185" font-size="13.0" font-weight="700" fill="#D35400">SimTech</text>
-  <text x="275" y="185" text-anchor="middle" font-size="12.0" fill="#566573">Kangjisen SIS</text>
-  <text x="445" y="185" text-anchor="middle" font-size="12.0" fill="#566573">Honghu Simulator</text>
+  <text x="275" y="185" text-anchor="middle" font-size="8.6" fill="#566573">Kangjisen SIS</text>
+  <text x="445" y="185" text-anchor="middle" font-size="10.2" fill="#566573">Honghu Simulator</text>
   <text x="615" y="185" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="785" y="185" text-anchor="middle" font-size="12" fill="#566573">Intelligence</text>
-  <!-- 行 3 蓝卓 -->
-  <text x="42" y="223" font-size="8.2" font-weight="700" fill="#D35400">Lanzhuo</text>
+  <!-- row 3 Lanzhuo -->
+  <text x="42" y="223" font-size="7.2" font-weight="700" fill="#D35400">Lanzhuo</text>
   <text x="275" y="223" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="445" y="223" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="615" y="223" text-anchor="middle" font-size="12" fill="#566573">supOS · Open supOS</text>
   <text x="785" y="223" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <!-- 行 4 石化盈科 -->
-  <text x="42" y="261" font-size="10.4" font-weight="700" fill="#D35400">PetroYingke</text>
+  <!-- row 4 PetroYingke -->
+  <text x="42" y="261" font-size="8.4" font-weight="700" fill="#D35400">PetroYingke</text>
   <text x="275" y="261" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="445" y="261" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="615" y="261" text-anchor="middle" font-size="12.0" fill="#566573">ProMACE</text>
   <text x="785" y="261" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <!-- 行 5 昆仑数智 -->
-  <text x="42" y="299" font-size="9.5" font-weight="700" fill="#D35400">Kunlun Digit</text>
+  <!-- row 5 Kunlun Digit -->
+  <text x="42" y="299" font-size="7.7" font-weight="700" fill="#D35400">Kunlun Digit</text>
   <text x="275" y="299" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="445" y="299" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <text x="615" y="299" text-anchor="middle" font-size="7.2" fill="#566573">Dream Cloud</text>
+  <text x="615" y="299" text-anchor="middle" font-size="6.6" fill="#566573">Dream Cloud</text>
   <text x="785" y="299" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <!-- 行 6 雪浪云 -->
+  <!-- row 6 Xuelang Cloud -->
   <text x="42" y="337" font-size="7.2" font-weight="700" fill="#D35400">Xuelang Cloud</text>
   <text x="275" y="337" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="445" y="337" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <text x="615" y="337" text-anchor="middle" font-size="12.0" fill="#566573">SnowWave OS</text>
+  <text x="615" y="337" text-anchor="middle" font-size="7.2" fill="#566573">SnowWave OS</text>
   <text x="785" y="337" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <!-- 行 7 华为 -->
-  <text x="42" y="375" font-size="9.5" font-weight="700" fill="#D35400">Huawei</text>
+  <!-- row 7 Huawei -->
+  <text x="42" y="375" font-size="7.7" font-weight="700" fill="#D35400">Huawei</text>
   <text x="275" y="375" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="445" y="375" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="615" y="375" text-anchor="middle" font-size="6.6" fill="#566573">Industrial software cloud</text>
-  <text x="785" y="375" text-anchor="middle" font-size="12.0" fill="#566573">Pangu model</text>
-  <!-- 行 8 阿里 -->
-  <text x="42" y="413" font-size="8.2" font-weight="700" fill="#D35400">Alibaba</text>
+  <text x="785" y="375" text-anchor="middle" font-size="9.7" fill="#566573">Pangu model</text>
+  <!-- row 8 Alibaba -->
+  <text x="42" y="413" font-size="7.2" font-weight="700" fill="#D35400">Alibaba</text>
   <text x="275" y="413" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="445" y="413" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="615" y="413" text-anchor="middle" font-size="12" fill="#566573">supET</text>
   <text x="785" y="413" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <!-- 行 9 和利时 -->
-  <text x="42" y="451" font-size="10.7" font-weight="700" fill="#D35400">HollySys</text>
+  <!-- row 9 HollySys -->
+  <text x="42" y="451" font-size="8.7" font-weight="700" fill="#D35400">HollySys</text>
   <text x="275" y="451" text-anchor="middle" font-size="12" fill="#566573">DCS</text>
   <text x="445" y="451" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="615" y="451" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="785" y="451" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <!-- 行 10 力控 / 亚控 -->
-  <text x="42" y="489" font-size="8.7" font-weight="700" fill="#D35400">Leadsoft / AsiaControls</text>
+  <!-- row 10 Leadsoft / AsiaControls -->
+  <text x="42" y="489" font-size="7.2" font-weight="700" fill="#D35400">Leadsoft / AsiaControls</text>
   <text x="275" y="489" text-anchor="middle" font-size="12" fill="#566573">SCADA</text>
   <text x="445" y="489" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <text x="615" y="489" text-anchor="middle" font-size="7.8" fill="#566573">Realtime database</text>
+  <text x="615" y="489" text-anchor="middle" font-size="6.6" fill="#566573">Realtime database</text>
   <text x="785" y="489" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <!-- 行 11 安世亚太 -->
-  <text x="42" y="527" font-size="13.0" font-weight="700" fill="#D35400">安世亚太</text>
+  <!-- row 11 Anshi Yatai -->
+  <text x="42" y="527" font-size="8.4" font-weight="700" fill="#D35400">Anshi Yatai</text>
   <text x="275" y="527" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <text x="445" y="527" text-anchor="middle" font-size="12" fill="#566573">PERA SIM（CAE）</text>
+  <text x="445" y="527" text-anchor="middle" font-size="12" fill="#566573">PERA SIM (CAE)</text>
   <text x="615" y="527" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="785" y="527" text-anchor="middle" font-size="12" fill="#909497">—</text>
-  <!-- 行 12 卡奥斯 / 树根 -->
-  <text x="42" y="565" font-size="10.9" font-weight="700" fill="#D35400">COSMOPlat / Rootcloud</text>
+  <!-- row 12 COSMOPlat / Rootcloud -->
+  <text x="42" y="565" font-size="7.4" font-weight="700" fill="#D35400">COSMOPlat / Rootcloud</text>
   <text x="275" y="565" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="445" y="565" text-anchor="middle" font-size="12" fill="#909497">—</text>
   <text x="615" y="565" text-anchor="middle" font-size="6.6" fill="#566573">cross-sector platforms</text>

@@ -5,45 +5,45 @@
 
   <g font-size="12">
     <rect x="50" y="110" width="195" height="280" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="147" y="140" text-anchor="middle" font-size="9.6" font-weight="700" fill="#2E8B6E">1. Feature engineering</text>
-    <text x="147" y="166" text-anchor="middle" fill="#566573" font-size="8.1">Temperature difference, approach, ratio</text>
-    <text x="147" y="186" text-anchor="middle" fill="#566573" font-size="7.3">Sliding-window statistics, lag alignment</text>
+    <text x="147" y="140" text-anchor="middle" font-size="8.8" font-weight="700" fill="#2E8B6E">1. Feature engineering</text>
+    <text x="147" y="166" text-anchor="middle" fill="#566573" font-size="6.6">Temperature difference, approach, ratio</text>
+    <text x="147" y="186" text-anchor="middle" fill="#566573" font-size="6.6">Sliding-window statistics, lag alignment</text>
     <text x="147" y="206" text-anchor="middle" fill="#566573" font-size="6.6">Condition labels</text>
     <text x="147" y="240" text-anchor="middle" font-weight="700" fill="#2E8B6E" font-size="6.6">The vital operation</text>
     <text x="147" y="262" text-anchor="middle" fill="#909497" font-size="6.6">Process knowledge enters</text>
     <text x="147" y="280" text-anchor="middle" fill="#909497" font-size="6.6">the only channel into the data model</text>
-    <text x="147" y="320" text-anchor="middle" fill="#D35400" font-weight="700" font-size="7.0">Good features beat good models</text>
+    <text x="147" y="320" text-anchor="middle" fill="#D35400" font-weight="700" font-size="6.6">Good features beat good models</text>
 
     <rect x="262" y="110" width="195" height="280" rx="10" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
-    <text x="359" y="140" text-anchor="middle" font-size="12.6" font-weight="700" fill="#34618E">2. Tree models</text>
-    <text x="359" y="166" text-anchor="middle" fill="#566573">XGBoost（KDD 2016）</text>
-    <text x="359" y="186" text-anchor="middle" fill="#566573" font-size="12.0">Random forest, SHAP</text>
+    <text x="359" y="140" text-anchor="middle" font-size="8.8" font-weight="700" fill="#34618E">2. Tree models</text>
+    <text x="359" y="166" text-anchor="middle" fill="#566573">XGBoost (KDD 2016)</text>
+    <text x="359" y="186" text-anchor="middle" fill="#566573" font-size="8.9">Random forest, SHAP</text>
     <text x="359" y="220" text-anchor="middle" font-weight="700" fill="#34618E" font-size="6.6">The champion of tabular data</text>
-    <text x="359" y="242" text-anchor="middle" fill="#909497" font-size="7.2">Quality prediction (soft sensing)</text>
-    <text x="359" y="260" text-anchor="middle" fill="#909497" font-size="7.3">Condition classification, remaining life</text>
-    <text x="359" y="300" text-anchor="middle" fill="#909497" font-size="11.8">Run an XGBoost baseline first</text>
-    <text x="359" y="320" text-anchor="middle" fill="#909497" font-size="7.8">A deep model has to beat it</text>
+    <text x="359" y="242" text-anchor="middle" fill="#909497" font-size="6.6">Quality prediction (soft sensing)</text>
+    <text x="359" y="260" text-anchor="middle" fill="#909497" font-size="6.6">Condition classification, remaining life</text>
+    <text x="359" y="300" text-anchor="middle" fill="#909497" font-size="6.7">Run an XGBoost baseline first</text>
+    <text x="359" y="320" text-anchor="middle" fill="#909497" font-size="6.6">A deep model has to beat it</text>
 
     <rect x="474" y="110" width="195" height="280" rx="10" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
-    <text x="571" y="140" text-anchor="middle" font-size="9.4" font-weight="700" fill="#7A5C99">3. Deep learning for sequences</text>
-    <text x="571" y="166" text-anchor="middle" fill="#566573">LSTM（1997）· GRU</text>
-    <text x="571" y="186" text-anchor="middle" fill="#566573" font-size="7.8">Autoencoder (reconstruction error)</text>
+    <text x="571" y="140" text-anchor="middle" font-size="8.8" font-weight="700" fill="#7A5C99">3. Deep learning for sequences</text>
+    <text x="571" y="166" text-anchor="middle" fill="#566573">LSTM (1997)· GRU</text>
+    <text x="571" y="186" text-anchor="middle" fill="#566573" font-size="6.6">Autoencoder (reconstruction error)</text>
     <text x="571" y="220" text-anchor="middle" font-weight="700" fill="#7A5C99" font-size="6.6">When the time structure is the point</text>
-    <text x="571" y="242" text-anchor="middle" fill="#909497" font-size="7.5">Dynamic soft sensing, sequence forecasting</text>
-    <text x="571" y="260" text-anchor="middle" fill="#909497" font-size="7.1">Unlabelled anomaly warning</text>
-    <text x="571" y="300" text-anchor="middle" fill="#909497" font-size="7.8">Cost: an order of magnitude more data</text>
-    <text x="571" y="320" text-anchor="middle" fill="#909497" font-size="6.9">Weaker interpretability</text>
+    <text x="571" y="242" text-anchor="middle" fill="#909497" font-size="6.6">Dynamic soft sensing, sequence forecasting</text>
+    <text x="571" y="260" text-anchor="middle" fill="#909497" font-size="6.6">Unlabelled anomaly warning</text>
+    <text x="571" y="300" text-anchor="middle" fill="#909497" font-size="6.6">Cost: an order of magnitude more data</text>
+    <text x="571" y="320" text-anchor="middle" fill="#909497" font-size="6.6">Weaker interpretability</text>
 
     <rect x="686" y="110" width="175" height="280" rx="10" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
     <text x="773" y="140" text-anchor="middle" font-size="8.8" font-weight="700" fill="#D35400">4. Reinforcement learning</text>
-    <text x="773" y="166" text-anchor="middle" fill="#566573" font-size="11.7">From predicting to deciding</text>
+    <text x="773" y="166" text-anchor="middle" fill="#566573" font-size="8.1">From predicting to deciding</text>
     <text x="773" y="186" text-anchor="middle" fill="#566573" font-size="6.6">Learn the policy offline, one forward pass online</text>
     <text x="773" y="220" text-anchor="middle" font-weight="700" fill="#D35400" font-size="12.0">Shielding</text>
-    <text x="773" y="242" text-anchor="middle" fill="#909497">Alshiekh 2018（AAAI）</text>
-    <text x="773" y="260" text-anchor="middle" fill="#909497" font-size="7.0">Dangerous actions cannot leave</text>
+    <text x="773" y="242" text-anchor="middle" fill="#909497">Alshiekh 2018 (AAAI)</text>
+    <text x="773" y="260" text-anchor="middle" fill="#909497" font-size="6.6">Dangerous actions cannot leave</text>
     <text x="773" y="300" text-anchor="middle" fill="#909497" font-size="6.6">Today: many demonstrations, few closed loops</text>
     <text x="773" y="320" text-anchor="middle" fill="#909497" font-size="6.6">Where does the trial-and-error data come from?</text>
-    <text x="773" y="352" text-anchor="middle" fill="#B0754A" font-weight="700" font-size="10.2">-> the world model chapter</text>
+    <text x="773" y="352" text-anchor="middle" fill="#B0754A" font-weight="700" font-size="6.8">-> the world model chapter</text>
   </g>
 
   <line x1="147" y1="390" x2="147" y2="440" stroke="#2E8B6E" stroke-width="2.5" marker-end="url(#d)"/>

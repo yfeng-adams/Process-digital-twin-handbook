@@ -1,8 +1,13 @@
 # Figure label worklist
 
-Chinese labels still needing an English rendering, grouped
-by figure. Add each to the label map in `build/fig_map.txt`
-and re-run the pipeline; the replacement is automatic.
+Every visible label and every XML comment in the figure
+sources is in English. This file records the state of the
+translation; add a line to the label map and re-run the
+pipeline to extend it.
+
+No Chinese labels remain.
+
+Every label fits the panel it sits in.
 
 ## core-01.png  (source: 01_三条技术脉络合流)
 

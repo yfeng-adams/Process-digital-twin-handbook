@@ -5,32 +5,32 @@
     </marker>
   </defs>
   <rect width="900" height="440" fill="#ffffff"/>
-  <text x="450" y="38" text-anchor="middle" font-size="14.9" font-weight="700" fill="#22313F">Three technical strands converge</text>
+  <text x="450" y="38" text-anchor="middle" font-size="13.2" font-weight="700" fill="#22313F">Three technical strands converge</text>
   <text x="450" y="62" text-anchor="middle" font-size="6.5" fill="#566573">Process control . Process simulation . Live data, converging into a living twin</text>
 
   <rect x="40" y="90" width="430" height="58" rx="10" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
   <circle cx="70" cy="119" r="9" fill="#34618E"/>
-  <text x="95" y="115" font-size="11.2" font-weight="700" fill="#34618E">Stratum 1 . Process control (the control germ)</text>
-  <text x="95" y="136" font-size="13" fill="#566573">PID → DCS / SCADA（1940s–1970s）</text>
+  <text x="95" y="115" font-size="9.4" font-weight="700" fill="#34618E">Stratum 1 . Process control (the control germ)</text>
+  <text x="95" y="136" font-size="13" fill="#566573">PID → DCS / SCADA (1940s–1970s)</text>
 
   <rect x="40" y="185" width="430" height="58" rx="10" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
   <circle cx="70" cy="214" r="9" fill="#7A5C99"/>
-  <text x="95" y="210" font-size="9.9" font-weight="700" fill="#7A5C99">Stratum 2 . Process simulation (the computing brain)</text>
-  <text x="95" y="231" font-size="13" fill="#566573">PRO/II · Aspen Plus · gPROMS（1970s–1980s）</text>
+  <text x="95" y="210" font-size="9.4" font-weight="700" fill="#7A5C99">Stratum 2 . Process simulation (the computing brain)</text>
+  <text x="95" y="231" font-size="13" fill="#566573">PRO/II · Aspen Plus · gPROMS (1970s–1980s)</text>
 
   <rect x="40" y="280" width="430" height="58" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
   <circle cx="70" cy="309" r="9" fill="#2E8B6E"/>
-  <text x="95" y="305" font-size="12.3" font-weight="700" fill="#2E8B6E">Stratum 3 . Live data (the sensing nerves)</text>
-  <text x="95" y="326" font-size="13" fill="#566573">historian → OPC / OPC UA → IIoT（1996–2010s）</text>
+  <text x="95" y="305" font-size="11.4" font-weight="700" fill="#2E8B6E">Stratum 3 . Live data (the sensing nerves)</text>
+  <text x="95" y="326" font-size="13" fill="#566573">historian → OPC / OPC UA → IIoT (1996–2010s)</text>
 
   <path d="M470,119 C560,119 560,178 658,178" fill="none" stroke="#34618E" stroke-width="3" marker-end="url(#arrow)"/>
   <path d="M470,214 L658,214" fill="none" stroke="#7A5C99" stroke-width="3" marker-end="url(#arrow)"/>
   <path d="M470,309 C560,309 560,250 658,250" fill="none" stroke="#2E8B6E" stroke-width="3" marker-end="url(#arrow)"/>
 
   <rect x="660" y="150" width="200" height="128" rx="14" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
-  <text x="760" y="190" text-anchor="middle" font-size="12.5" font-weight="700" fill="#D35400">Process digital twin</text>
-  <text x="760" y="214" text-anchor="middle" font-size="12.1" fill="#22313F">A living virtual mirror</text>
+  <text x="760" y="190" text-anchor="middle" font-size="10.5" font-weight="700" fill="#D35400">Process digital twin</text>
+  <text x="760" y="214" text-anchor="middle" font-size="8.8" fill="#22313F">A living virtual mirror</text>
   <line x1="680" y1="230" x2="840" y2="230" stroke="#D35400" stroke-width="1" opacity="0.4"/>
-  <text x="760" y="252" text-anchor="middle" font-size="7.1" fill="#566573">Data dense enough . compute strong enough</text>
+  <text x="760" y="252" text-anchor="middle" font-size="6.6" fill="#566573">Data dense enough . compute strong enough</text>
   <text x="760" y="270" text-anchor="middle" font-size="6.6" fill="#566573">Model accurate enough, and fast enough</text>
 </svg>

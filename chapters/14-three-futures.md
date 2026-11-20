@@ -486,8 +486,8 @@ have the least friction and only an external bridge is needed for the
 data layer, and the **cross-organisation assembly**, which is the normal
 form in a plant with assets from several vendors, where MCP, the
 interoperability standards and the data spaces are the interface parts of
-the assembly. It is worth noticing that even where the model-layer
-software belongs to one company, an MCP between model-layer products is
+the assembly. Note that even where the model-layer software belongs to
+one company, an MCP between model-layer products is
 not a real requirement. What really needs an interface is the boundary
 between the camps and the data base, and the boundary between the new AI
 layer and each incumbent body. And a vendor that monopolises the model
@@ -625,15 +625,18 @@ is operated continuously rather than delivered once. Three questions have
 to be answered. How is the return attributed, because if it does not get
 past the CFO nothing else matters. How is model drift maintained over
 the long term, which is systematically underestimated. And how is a
-mixed team of engineers made permanent. The phrase "an asset that has to
-be operated" can be made one step more operational, by running the twin
-with the **five vital signs** of Chapter 12: metabolic rate, which is
-data throughput and freshness, a cut in supply being starvation; health,
-which is the long curve of fidelity to the plant rather than a one-off
-acceptance; ageing, which is model drift, checked and regenerated
-periodically; reproduction, which is the reuse and mutation of model
-assets across plants; and death, which is the completeness of the
-retirement mechanism, so that a twin does not rot on a server. The
+mixed team of engineers made permanent. The phrase "an asset that has to be
+operated" can be made one step more operational, by running the twin with the
+**five vital signs** of Chapter 12:
+
+- **Metabolic rate**: data throughput and freshness. A cut in the supply
+  is a starvation.
+- **Health**: the long curve of fidelity to the plant, not a one-off
+  acceptance.
+- **Ageing**: model drift, checked and regenerated periodically.
+- **Reproduction**: the reuse and mutation of model assets across plants.
+- **Death**: the completeness of the retirement mechanism, so that a twin
+  does not rot on a server. The
 bottleneck of this chapter looks the least like a technical problem and
 determines the speed of adoption most of all: **the technology has been
 able to do ten for a long time, the ledger can only account for three,

@@ -7,14 +7,14 @@
   <text x="450" y="36" text-anchor="middle" font-size="8.3" font-weight="700" fill="#22313F">The four-layer software architecture of a process digital twin</text>
 
   <line x1="66" y1="440" x2="66" y2="92" stroke="#2E8B6E" stroke-width="3" marker-end="url(#up)"/>
-  <text x="44" y="266" font-size="14.0" font-weight="700" fill="#2E8B6E" transform="rotate(-90 44 266)" text-anchor="middle">Data up</text>
+  <text x="44" y="266" font-size="11.1" font-weight="700" fill="#2E8B6E" transform="rotate(-90 44 266)" text-anchor="middle">Data up</text>
   <line x1="834" y1="92" x2="834" y2="440" stroke="#D35400" stroke-width="3" marker-end="url(#down)"/>
-  <text x="858" y="266" font-size="9.5" font-weight="700" fill="#D35400" transform="rotate(90 858 266)" text-anchor="middle">Commands down</text>
+  <text x="858" y="266" font-size="7.7" font-weight="700" fill="#D35400" transform="rotate(90 858 266)" text-anchor="middle">Commands down</text>
 
   <rect x="100" y="70" width="700" height="82" rx="10" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
-  <text x="120" y="103" font-size="10.3" font-weight="700" fill="#D35400">Visualisation and interaction (the face)</text>
-  <text x="120" y="128" font-size="10.6" fill="#566573">Unity / Unreal . 3D scenes . dashboards . reports</text>
-  <text x="120" y="146" font-size="7.5" fill="#95A5A6">Turns model state and decisions into an interface a person can read</text>
+  <text x="120" y="103" font-size="9.4" font-weight="700" fill="#D35400">Visualisation and interaction (the face)</text>
+  <text x="120" y="128" font-size="10.2" fill="#566573">Unity / Unreal . 3D scenes . dashboards . reports</text>
+  <text x="120" y="146" font-size="6.6" fill="#95A5A6">Turns model state and decisions into an interface a person can read</text>
 
   <rect x="100" y="168" width="700" height="98" rx="10" fill="#EAF1F8" stroke="#34618E" stroke-width="3"/>
   <text x="120" y="200" font-size="7.6" font-weight="700" fill="#34618E">Core compute and model layer (the brain) . must be computable online</text>
@@ -22,12 +22,12 @@
   <text x="120" y="246" font-size="5.3" fill="#566573">AI frameworks (XGBoost . LSTM) . multiphysics languages (Modelica) . mechanism-data fusion engine</text>
 
   <rect x="100" y="282" width="700" height="82" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
-  <text x="120" y="315" font-size="10.0" font-weight="700" fill="#2E8B6E">Data interaction and integration (the nerves)</text>
+  <text x="120" y="315" font-size="9.4" font-weight="700" fill="#2E8B6E">Data interaction and integration (the nerves)</text>
   <text x="120" y="340" font-size="5.8" fill="#566573">Protocols: OPC UA . MQTT | Middleware: InfluxDB . Kafka . Redis | ERP and MES integration</text>
-  <text x="120" y="358" font-size="11.2" fill="#95A5A6">Acquire . transmit . clean . store . integrate</text>
+  <text x="120" y="358" font-size="8.7" fill="#95A5A6">Acquire . transmit . clean . store . integrate</text>
 
   <rect x="100" y="380" width="700" height="82" rx="10" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
-  <text x="120" y="413" font-size="9.6" font-weight="700" fill="#5D6D7E">Physical equipment layer (the body)</text>
-  <text x="120" y="438" font-size="13.0" fill="#566573">Sensors . PLC . DCS . actuators</text>
-  <text x="120" y="456" font-size="7.1" fill="#95A5A6">The only physical interface to the plant: acquire data . execute commands</text>
+  <text x="120" y="413" font-size="9.4" font-weight="700" fill="#5D6D7E">Physical equipment layer (the body)</text>
+  <text x="120" y="438" font-size="10.8" fill="#566573">Sensors . PLC . DCS . actuators</text>
+  <text x="120" y="456" font-size="6.6" fill="#95A5A6">The only physical interface to the plant: acquire data . execute commands</text>
 </svg>

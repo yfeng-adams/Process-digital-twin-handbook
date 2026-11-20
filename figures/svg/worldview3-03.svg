@@ -2,40 +2,40 @@
   <rect width="900" height="500" fill="#ffffff"/>
   <text x="450" y="34" text-anchor="middle" font-size="5.0" font-weight="700" fill="#22313F">Did AI crack N-S? Between proof and acceleration lies the whole distance between simulation and theorem</text>
 
-  <!-- 左：定理证明 -->
+  <!-- left: theorem proving -->
   <rect x="50" y="90" width="390" height="310" rx="12" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
-  <text x="245" y="122" text-anchor="middle" font-size="9.7" font-weight="700" fill="#5D6D7E">Theorem proving (mathematics)</text>
+  <text x="245" y="122" text-anchor="middle" font-size="8.8" font-weight="700" fill="#5D6D7E">Theorem proving (mathematics)</text>
   <g font-size="12">
     <rect x="80" y="150" width="330" height="70" rx="8" fill="#ffffff" stroke="#5D6D7E" stroke-width="2"/>
-    <text x="245" y="176" text-anchor="middle" font-size="8.5" font-weight="700" fill="#22313F">The Clay Millennium problem: existence and smoothness for N-S</text>
-    <text x="245" y="198" text-anchor="middle" fill="#566573" font-size="8.0">Listed on claymath.org and still unsolved, checked September 2026</text>
+    <text x="245" y="176" text-anchor="middle" font-size="7.2" font-weight="700" fill="#22313F">The Clay Millennium problem: existence and smoothness for N-S</text>
+    <text x="245" y="198" text-anchor="middle" fill="#566573" font-size="7.4">Listed on claymath.org and still unsolved, checked September 2026</text>
     <rect x="80" y="235" width="330" height="60" rx="8" fill="#ffffff" stroke="#5D6D7E" stroke-width="2"/>
-    <text x="245" y="261" text-anchor="middle" font-size="11.7" font-weight="700" fill="#22313F">Accepted proofs given by AI</text>
+    <text x="245" y="261" text-anchor="middle" font-size="8.3" font-weight="700" fill="#22313F">Accepted proofs given by AI</text>
     <text x="245" y="281" text-anchor="middle" fill="#D35400" font-weight="700" font-size="6.6">None</text>
     <rect x="80" y="310" width="330" height="60" rx="8" fill="#5D6D7E"/>
-    <text x="245" y="336" text-anchor="middle" font-size="10.3" font-weight="700" fill="#ffffff">The story that Claude cracked N-S is a misreport</text>
+    <text x="245" y="336" text-anchor="middle" font-size="6.9" font-weight="700" fill="#ffffff">The story that Claude cracked N-S is a misreport</text>
     <text x="245" y="358" text-anchor="middle" font-size="6.1" fill="#D5DBDB">The source of the confusion: AI acceleration of fluid solvers, misread</text>
   </g>
 
-  <!-- 右：工程加速 -->
+  <!-- right: engineering acceleration -->
   <rect x="460" y="90" width="390" height="310" rx="12" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
   <text x="655" y="122" text-anchor="middle" font-size="8.8" font-weight="700" fill="#2E8B6E">Engineering acceleration (computation)</text>
   <g font-size="12">
     <rect x="490" y="150" width="330" height="60" rx="8" fill="#ffffff" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="655" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#22313F">GraphCast（DeepMind, Science 2023）</text>
+    <text x="655" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#22313F">GraphCast (DeepMind, Science 2023)</text>
     <text x="655" y="196" text-anchor="middle" fill="#566573" font-size="5.9">Machine-learned weather forecasting beats numerical forecasting: acceleration, not proof</text>
     <rect x="490" y="222" width="330" height="60" rx="8" fill="#ffffff" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="655" y="248" text-anchor="middle" font-size="13.0" font-weight="700" fill="#22313F">Neural operators (FNO, DeepONet)</text>
-    <text x="655" y="268" text-anchor="middle" fill="#566573" font-size="8.1">N-S solved orders of magnitude faster: acceleration, not proof</text>
+    <text x="655" y="248" text-anchor="middle" font-size="8.6" font-weight="700" fill="#22313F">Neural operators (FNO, DeepONet)</text>
+    <text x="655" y="268" text-anchor="middle" fill="#566573" font-size="6.6">N-S solved orders of magnitude faster: acceleration, not proof</text>
     <rect x="490" y="294" width="330" height="60" rx="8" fill="#ffffff" stroke="#2E8B6E" stroke-width="2"/>
-    <text x="655" y="320" text-anchor="middle" font-size="13.0" font-weight="700" fill="#22313F">An LLM writes the PDE solver</text>
-    <text x="655" y="340" text-anchor="middle" fill="#566573" font-size="6.7">Engineering assistance: acceleration, not proof</text>
+    <text x="655" y="320" text-anchor="middle" font-size="9.2" font-weight="700" fill="#22313F">An LLM writes the PDE solver</text>
+    <text x="655" y="340" text-anchor="middle" fill="#566573" font-size="6.6">Engineering assistance: acceleration, not proof</text>
     <rect x="490" y="362" width="330" height="28" rx="8" fill="#2E8B6E"/>
     <text x="655" y="381" text-anchor="middle" font-size="6.5" font-weight="700" fill="#ffffff">For a process twin: CFD-mechanism coupling drops in cost by orders of magnitude</text>
   </g>
 
-  <!-- 底部鉴别清单 -->
+  <!-- bottom: the checklist -->
   <rect x="150" y="420" width="600" height="60" rx="10" fill="#22313F"/>
-  <text x="450" y="446" text-anchor="middle" font-size="7.8" font-weight="700" fill="#ffffff">The checklist: computing one trajectory is not proving all of them</text>
+  <text x="450" y="446" text-anchor="middle" font-size="7.2" font-weight="700" fill="#ffffff">The checklist: computing one trajectory is not proving all of them</text>
   <text x="450" y="468" text-anchor="middle" font-size="5.9" fill="#D5DBDB">An accelerated solution still has to be weighed on V and V, UQ and fidelity to the plant</text>
 </svg>

@@ -3,56 +3,56 @@
   <text x="450" y="34" text-anchor="middle" font-size="10.8" font-weight="700" fill="#22313F">If N-S were solved: four branches of expectation</text>
   <text x="450" y="58" text-anchor="middle" font-size="5.0" fill="#566573">The baseline fact: engineering turbulence has never waited for the theorem. The computability bottleneck is scale and chaos, not regularity.</text>
 
-  <!-- 分支 A -->
+  <!-- Branch A -->
   <rect x="40" y="90" width="400" height="190" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2.5"/>
-  <text x="240" y="120" text-anchor="middle" font-size="14.7" font-weight="700" fill="#34618E">Branch A: smoothness proved</text>
+  <text x="240" y="120" text-anchor="middle" font-size="9.7" font-weight="700" fill="#34618E">Branch A: smoothness proved</text>
   <g font-size="11.5" fill="#566573">
-    <text x="60" y="150" font-weight="700" fill="#22313F" font-size="8.4">Academia:</text>
-    <text x="60" y="170" font-size="6.7">The Clay prize, and new technical structures spilling into the whole of PDE</text>
-    <text x="60" y="190" font-size="9.4">(by analogy with the Perelman and Ricci flow precedent)</text>
+    <text x="60" y="150" font-weight="700" fill="#22313F" font-size="6.3">Academia:</text>
+    <text x="60" y="170" font-size="6.3">The Clay prize, and new technical structures spilling into the whole of PDE</text>
+    <text x="60" y="190" font-size="6.3">(by analogy with the Perelman and Ricci flow precedent)</text>
     <text x="60" y="210" font-size="6.3">Research on dissipative anomaly turns to the roughness of weak solutions</text>
-    <text x="60" y="240" font-weight="700" fill="#22313F" font-size="6.9">Engineering and twins:</text>
+    <text x="60" y="240" font-weight="700" fill="#22313F" font-size="6.3">Engineering and twins:</text>
     <text x="60" y="260" font-size="6.0">Almost nothing changes; long-standing practice is handed its certificate of legitimacy</text>
   </g>
 
-  <!-- 分支 B -->
+  <!-- Branch B -->
   <rect x="460" y="90" width="400" height="190" rx="12" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
-  <text x="660" y="120" text-anchor="middle" font-size="9.6" font-weight="700" fill="#D35400">Branch B: blowup proved, which is what the PDF targets</text>
+  <text x="660" y="120" text-anchor="middle" font-size="8.2" font-weight="700" fill="#D35400">Branch B: blowup proved, which is what the PDF targets</text>
   <g font-size="11.5" fill="#566573">
-    <text x="480" y="150" font-weight="700" fill="#22313F" font-size="8.4">Academia:</text>
+    <text x="480" y="150" font-weight="700" fill="#22313F" font-size="6.3">Academia:</text>
     <text x="480" y="170" font-size="6.3">The textbooks are rewritten and a programme of singularity taxonomy begins</text>
     <text x="480" y="190" font-size="6.3">Turbulence theory is rebuilt around near-singularity dynamics</text>
     <text x="480" y="210" font-size="6.3">A new question: how far is engineering flow from the blowup manifold?</text>
-    <text x="480" y="240" font-weight="700" fill="#22313F" font-size="6.9">Engineering and twins:</text>
-    <text x="480" y="260" font-size="8.2">The only branch that adds something new:</text>
-    <text x="480" y="280" font-size="9.2">a singularity sentinel joins the vital signs (BKM 1984)</text>
+    <text x="480" y="240" font-weight="700" fill="#22313F" font-size="6.3">Engineering and twins:</text>
+    <text x="480" y="260" font-size="6.3">The only branch that adds something new:</text>
+    <text x="480" y="280" font-size="6.3">a singularity sentinel joins the vital signs (BKM 1984)</text>
   </g>
 
-  <!-- 分支 C -->
+  <!-- Branch C -->
   <rect x="40" y="300" width="400" height="180" rx="12" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
-  <text x="240" y="330" text-anchor="middle" font-size="14.0" font-weight="700" fill="#5D6D7E">Branch C: still open, the most likely</text>
+  <text x="240" y="330" text-anchor="middle" font-size="9.4" font-weight="700" fill="#5D6D7E">Branch C: still open, the most likely</text>
   <g font-size="11.5" fill="#566573">
-    <text x="60" y="360" font-weight="700" fill="#22313F" font-size="8.4">Academia:</text>
+    <text x="60" y="360" font-weight="700" fill="#22313F" font-size="6.3">Academia:</text>
     <text x="60" y="380" font-size="6.3">It joins the cultural pantheon of Fermat's last theorem</text>
-    <text x="60" y="400" font-size="6.8">Periodic claims and periodic takings-down</text>
-    <text x="60" y="430" font-weight="700" fill="#22313F" font-size="6.9">Engineering and twins:</text>
+    <text x="60" y="400" font-size="6.3">Periodic claims and periodic takings-down</text>
+    <text x="60" y="430" font-weight="700" fill="#22313F" font-size="6.3">Engineering and twins:</text>
     <text x="60" y="450" font-size="5.9">One more data point for the law of bottleneck migration: the deepest bottleneck lies in</text>
     <text x="60" y="470" font-size="6.3">evaluation and verification, not in computation</text>
   </g>
 
-  <!-- 分支 D -->
+  <!-- Branch D -->
   <rect x="460" y="300" width="400" height="180" rx="12" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2.5"/>
-  <text x="660" y="330" text-anchor="middle" font-size="8.3" font-weight="700" fill="#7A5C99">Branch D: the proof comes from AI, independently of the answer</text>
+  <text x="660" y="330" text-anchor="middle" font-size="8.2" font-weight="700" fill="#7A5C99">Branch D: the proof comes from AI, independently of the answer</text>
   <g font-size="11.5" fill="#566573">
-    <text x="480" y="360" font-weight="700" fill="#22313F" font-size="8.4">Academia:</text>
-    <text x="480" y="380" font-size="7.0">"AI cracked it" turns from misreport to fact, and scenario C arrives early</text>
+    <text x="480" y="360" font-weight="700" fill="#22313F" font-size="6.3">Academia:</text>
+    <text x="480" y="380" font-size="6.3">"AI cracked it" turns from misreport to fact, and scenario C arrives early</text>
     <text x="480" y="400" font-weight="700" fill="#D35400" font-size="6.3">Prediction: the first accepted AI proof will be required to carry</text>
-    <text x="480" y="420" font-weight="700" fill="#D35400" font-size="9.1">a machine-checkable formalised attachment, in Lean or Coq</text>
-    <text x="480" y="450" font-weight="700" fill="#22313F" font-size="6.9">Engineering and twins:</text>
+    <text x="480" y="420" font-weight="700" fill="#D35400" font-size="6.3">a machine-checkable formalised attachment, in Lean or Coq</text>
+    <text x="480" y="450" font-weight="700" fill="#22313F" font-size="6.3">Engineering and twins:</text>
     <text x="480" y="470" font-size="6.0">Verification moves from engineering prudence to the foundation of knowledge production</text>
   </g>
 
-  <!-- 底部 -->
+  <!-- bottom -->
   <rect x="150" y="500" width="600" height="42" rx="21" fill="#22313F"/>
-  <text x="450" y="527" text-anchor="middle" font-size="7.8" font-weight="700" fill="#ffffff">Technology can wait for a theorem. Verification cannot.</text>
+  <text x="450" y="527" text-anchor="middle" font-size="7.2" font-weight="700" fill="#ffffff">Technology can wait for a theorem. Verification cannot.</text>
 </svg>

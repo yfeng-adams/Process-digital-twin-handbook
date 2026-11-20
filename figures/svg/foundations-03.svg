@@ -2,25 +2,25 @@
   <rect width="900" height="560" fill="#ffffff"/>
   <text x="450" y="34" text-anchor="middle" font-size="6.3" font-weight="700" fill="#22313F">The foundation list of chemical process technology: covered, named only, untouched</text>
 
-  <!-- 三列 -->
+  <!-- three columns -->
   <g font-size="11.5">
-    <!-- 已覆盖 -->
+    <!-- covered -->
     <rect x="40" y="75" width="265" height="420" rx="12" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2.5"/>
     <text x="172" y="105" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2E8B6E">Covered (five blocks, one chapter each)</text>
     <g fill="#566573">
-      <text x="172" y="145" text-anchor="middle" font-size="9.9">1. Quantum chemistry (Ch. 7)</text>
-      <text x="172" y="180" text-anchor="middle" font-size="10.8">2. Reaction kinetics (Ch. 8)</text>
-      <text x="172" y="215" text-anchor="middle" font-size="9.7">3. Chemical thermodynamics (Ch. 4)</text>
-      <text x="172" y="250" text-anchor="middle" font-size="9.3">4. Transport processes (Ch. 8)</text>
-      <text x="172" y="285" text-anchor="middle" font-size="11.5">5. Fluid mechanics (Ch. 13)</text>
+      <text x="172" y="145" text-anchor="middle" font-size="6.8">1. Quantum chemistry (Ch. 7)</text>
+      <text x="172" y="180" text-anchor="middle" font-size="7.5">2. Reaction kinetics (Ch. 8)</text>
+      <text x="172" y="215" text-anchor="middle" font-size="6.5">3. Chemical thermodynamics (Ch. 4)</text>
+      <text x="172" y="250" text-anchor="middle" font-size="6.3">4. Transport processes (Ch. 8)</text>
+      <text x="172" y="285" text-anchor="middle" font-size="8.3">5. Fluid mechanics (Ch. 13)</text>
     </g>
-    <text x="172" y="330" text-anchor="middle" font-size="11.0" font-weight="700" fill="#2E8B6E">+ Data technology / data modelling /</text>
-    <text x="172" y="350" text-anchor="middle" font-size="7.3" font-weight="700" fill="#2E8B6E">control and compute, throughout the book</text>
+    <text x="172" y="330" text-anchor="middle" font-size="7.1" font-weight="700" fill="#2E8B6E">+ Data technology / data modelling /</text>
+    <text x="172" y="350" text-anchor="middle" font-size="6.6" font-weight="700" fill="#2E8B6E">control and compute, throughout the book</text>
     <text x="172" y="400" text-anchor="middle" fill="#909497">Every one of these has a chapter of its own</text>
 
-    <!-- 未展开 -->
+    <!-- named only -->
     <rect x="325" y="75" width="265" height="420" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2.5"/>
-    <text x="457" y="105" text-anchor="middle" font-size="8.9" font-weight="700" fill="#34618E">Named but not expanded (five foundations)</text>
+    <text x="457" y="105" text-anchor="middle" font-size="8.2" font-weight="700" fill="#34618E">Named but not expanded (five foundations)</text>
     <g fill="#566573">
       <text x="457" y="145" text-anchor="middle">1. Separation engineering (40-50% of the energy)</text>
       <text x="457" y="180" text-anchor="middle">2. Process systems engineering (PSE, pinch)</text>
@@ -31,7 +31,7 @@
     <text x="457" y="340" text-anchor="middle" fill="#909497">Energy twins, plant twins, safety twins,</text>
     <text x="457" y="360" text-anchor="middle" fill="#909497">discrete twins; the physical basis of soft sensing</text>
 
-    <!-- 未触 -->
+    <!-- untouched -->
     <rect x="610" y="75" width="265" height="420" rx="12" fill="#FDF0E7" stroke="#D35400" stroke-width="2.5"/>
     <text x="742" y="105" text-anchor="middle" font-size="8.2" font-weight="700" fill="#D35400">Seven domains not yet touched</text>
     <g fill="#566573">

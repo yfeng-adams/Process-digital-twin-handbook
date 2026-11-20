@@ -3,7 +3,7 @@
   <text x="450" y="34" text-anchor="middle" font-size="7.1" font-weight="700" fill="#22313F">The main technical lines towards the future, placed on the maturity curve</text>
   <text x="450" y="58" text-anchor="middle" font-size="5.0" fill="#566573">A qualitative judgement, September 2026. The position is a stage of maturity, not a promise about timing.</text>
 
-  <!-- 坐标轴 -->
+  <!-- axis -->
   <line x1="70" y1="420" x2="850" y2="420" stroke="#5D6D7E" stroke-width="2"/>
   <line x1="70" y1="420" x2="70" y2="90" stroke="#5D6D7E" stroke-width="2"/>
   <polygon points="850,420 836,414 836,426" fill="#5D6D7E"/>
@@ -12,25 +12,25 @@
   <text x="40" y="116" font-size="7.2" fill="#5D6D7E" text-anchor="middle">Hype</text>
   <text x="40" y="132" font-size="7.2" fill="#5D6D7E" text-anchor="middle">Value</text>
 
-  <!-- 成熟度曲线 -->
+  <!-- maturity curve -->
   <path d="M 90 400 C 150 390 170 200 260 150 C 320 118 360 150 400 260 C 440 360 500 330 570 300 C 650 265 740 250 830 245"
         stroke="#34618E" stroke-width="3.5" fill="none"/>
 
-  <!-- 阶段标注 -->
-  <text x="130" y="445" font-size="7.8" font-weight="700" fill="#909497">Germination</text>
-  <text x="270" y="445" font-size="12.7" font-weight="700" fill="#909497">Hype peak</text>
+  <!-- stage annotation -->
+  <text x="130" y="445" font-size="7.2" font-weight="700" fill="#909497">Germination</text>
+  <text x="270" y="445" font-size="10.3" font-weight="700" fill="#909497">Hype peak</text>
   <text x="430" y="445" font-size="7.2" font-weight="700" fill="#909497">Trough of disillusionment</text>
   <text x="610" y="445" font-size="7.2" font-weight="700" fill="#909497">Recovery on the rise</text>
-  <text x="780" y="445" font-size="13.0" font-weight="700" fill="#909497">Mature plateau</text>
+  <text x="780" y="445" font-size="10.7" font-weight="700" fill="#909497">Mature plateau</text>
   <line x1="200" y1="425" x2="200" y2="435" stroke="#D5DBDB" stroke-width="2"/>
   <line x1="350" y1="425" x2="350" y2="435" stroke="#D5DBDB" stroke-width="2"/>
   <line x1="510" y1="425" x2="510" y2="435" stroke="#D5DBDB" stroke-width="2"/>
   <line x1="700" y1="425" x2="700" y2="435" stroke="#D5DBDB" stroke-width="2"/>
 
-  <!-- 主线落位 -->
+  <!-- where the main line sits -->
   <g font-size="13" font-weight="700">
     <circle cx="150" cy="330" r="8" fill="#D35400"/>
-    <text x="150" y="312" text-anchor="middle" fill="#D35400" font-size="13.0">Agent times twin</text>
+    <text x="150" y="312" text-anchor="middle" fill="#D35400" font-size="9.4">Agent times twin</text>
 
     <circle cx="255" cy="155" r="8" fill="#D35400"/>
     <text x="235" y="137" text-anchor="middle" fill="#D35400" font-size="7.2">Time-series foundation models</text>
@@ -39,30 +39,30 @@
     <text x="305" y="105" text-anchor="middle" fill="#D35400" font-size="7.2">Neural operators</text>
 
     <circle cx="410" cy="275" r="8" fill="#7A5C99"/>
-    <text x="395" y="320" text-anchor="middle" fill="#7A5C99" font-size="10.9">PINN, past the trough</text>
+    <text x="395" y="320" text-anchor="middle" fill="#7A5C99" font-size="7.2">PINN, past the trough</text>
 
     <circle cx="430" cy="290" r="8" fill="#34618E"/>
-    <text x="445" y="330" text-anchor="middle" fill="#34618E" font-size="8.2">Deep RL, in the demonstration phase</text>
+    <text x="445" y="330" text-anchor="middle" fill="#34618E" font-size="7.2">Deep RL, in the demonstration phase</text>
 
     <circle cx="140" cy="370" r="8" fill="#B0754A"/>
-    <text x="140" y="395" text-anchor="middle" fill="#B0754A" font-size="11.2">Offline RL, germinating</text>
+    <text x="140" y="395" text-anchor="middle" fill="#B0754A" font-size="7.2">Offline RL, germinating</text>
 
     <circle cx="195" cy="245" r="8" fill="#B0754A"/>
-    <text x="195" y="228" text-anchor="middle" fill="#B0754A" font-size="11.4">World models, rising fast</text>
+    <text x="195" y="228" text-anchor="middle" fill="#B0754A" font-size="8.5">World models, rising fast</text>
 
     <circle cx="580" cy="295" r="8" fill="#2E8B6E"/>
-    <text x="582" y="277" text-anchor="middle" fill="#2E8B6E" font-size="10.7">AAS and interoperability</text>
+    <text x="582" y="277" text-anchor="middle" fill="#2E8B6E" font-size="7.2">AAS and interoperability</text>
 
     <circle cx="610" cy="288" r="8" fill="#2E8B6E"/>
-    <text x="640" y="245" text-anchor="middle" fill="#2E8B6E" font-size="10.2">LLM engineering, on the rise</text>
+    <text x="640" y="245" text-anchor="middle" fill="#2E8B6E" font-size="7.2">LLM engineering, on the rise</text>
 
     <circle cx="650" cy="280" r="8" fill="#34618E"/>
     <text x="655" y="322" text-anchor="middle" fill="#34618E" font-size="7.2">Autonomy, in the demonstration phase</text>
 
     <circle cx="800" cy="246" r="8" fill="#5D6D7E"/>
-    <text x="800" y="228" text-anchor="middle" fill="#5D6D7E" font-size="13.0">Classical ML and MPC, mature</text>
+    <text x="800" y="228" text-anchor="middle" fill="#5D6D7E" font-size="8.4">Classical ML and MPC, mature</text>
   </g>
 
-  <!-- 注记 -->
+  <!-- note -->
   <text x="450" y="480" text-anchor="middle" font-size="5.0" fill="#566573">First overheated, then disillusioned, and finally rooted in the right place. The position is where the bottleneck is.</text>
 </svg>

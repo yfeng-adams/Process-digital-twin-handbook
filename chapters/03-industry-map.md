@@ -216,9 +216,9 @@ transport (consensus).
 Leadsoft and AsiaControls build Chinese SCADA systems and realtime
 databases (consensus).
 
-### 3.3.10 安世亚太
+### 3.3.10 Anshi Yatai
 
-安世亚太's PERA SIM fills the gap in Chinese CAE simulation (consensus).
+Anshi Yatai's PERA SIM fills the gap in Chinese CAE simulation (consensus).
 
 ### 3.3.11 COSMOPlat and Rootcloud
 

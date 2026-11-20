@@ -22,6 +22,8 @@ was changed and why.
 
 | Chinese | English | Reason |
 |---|---|---|
+| *The first column quotes the Chinese serial verbatim, which is why it is in Chinese.* | | |
+|---|---|---|
 | 第 N 篇 / 第 N/15 篇 | Chapter N | The serial framing is meaningless in a book. |
 | 欢迎在评论区交流 | *(removed)* | A call to action for a feed, not for a book. Where the question itself carried content, the question was kept and the call to comment was dropped. |
 | 本系列 | this book | Self-reference to the series becomes self-reference to the book. |
@@ -78,6 +80,25 @@ versions are the same drawings with the labels replaced, re-rendered to PNG
 because an SVG rendered inline depends on the reader's installed fonts.
 Sources are in [`figures/svg/`](figures/svg/).
 
+Four English-specific adjustments were needed on top of the label swap:
+
+- **Fitting.** A Chinese label occupies fewer em-widths than the English that
+  replaces it, so a handful of English labels were wider than the panel they
+  sit in. Any label that no longer fits is stepped down in size by the build
+  script until it does, and the wording of the longest ones was shortened as
+  well.
+- **Marks.** The organicity scorecard in Chapter 12 is a graded table: a
+  tick, a triangle and a cross carry the grade. The marks are kept, and the
+  legend names them.
+- **Punctuation.** The Chinese drawings use full-width brackets and colons,
+  which the Latin font does not carry. They are half-width here, and the
+  ballot cross is drawn as a plain multiplication sign so that it reads as a
+  cross rather than as a box.
+- **Placement.** A few labels were hidden under a panel in the Chinese
+  drawing, because the Chinese label was short enough to fit underneath one.
+  They are moved clear in the English version. The changes are listed in
+  [`build/figure-label-positions.txt`](build/figure-label-positions.txt).
+
 ---
 
 ## Status
@@ -86,8 +107,8 @@ Sources are in [`figures/svg/`](figures/svg/).
 |---|---|
 | Preface | Translated |
 | Ch. 1 to 15 | Translated in full, with every figure re-labelled in English |
-| Glossary | 152 terms, Chinese original against the fixed English rendering; the only Chinese left in the book is one vendor name with no established English form |
-| Figures | All 54 rendered as English-labelled SVG and PNG, no Chinese left |
+| Glossary | 152 terms, Chinese original against the fixed English rendering |
+| Figures | All 54 rendered as English-labelled SVG and PNG, no Chinese left, every label inside the panel it belongs to |
 | References | Consolidated from the chapter lists into `references.md`, fully in English |
 
 The Chinese sources of the book are not part of this repository. They are the

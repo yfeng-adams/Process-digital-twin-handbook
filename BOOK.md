@@ -1153,9 +1153,9 @@ transport (consensus).
 Leadsoft and AsiaControls build Chinese SCADA systems and realtime
 databases (consensus).
 
-### 3.3.10 安世亚太
+### 3.3.10 Anshi Yatai
 
-安世亚太's PERA SIM fills the gap in Chinese CAE simulation (consensus).
+Anshi Yatai's PERA SIM fills the gap in Chinese CAE simulation (consensus).
 
 ### 3.3.11 COSMOPlat and Rootcloud
 
@@ -1995,7 +1995,7 @@ conditions and the question of who is accountable. The technical
 combination only solves the first half of that problem.
 
 The combination can be graded. The table below is the autonomy scale this
-book uses for the rest of the argument, and it is worth reading slowly,
+book uses for the rest of the argument, and it is meant to be read slowly,
 because every level is a different bargain between what the technology can
 do and what the organisation is prepared to sign for.
 
@@ -2012,8 +2012,8 @@ Chapter 14. The threshold column is where the engineering work is: each step
 up needs something that does not exist yet, which is why the industry sits
 at L2 and L3 today. The accountability column is the one that decides
 whether a level can be reached at all. A technology can be ready before the
-organisation is able to sign for it, and when that happens the autonomy
-stops at a demonstration plant no matter how good the model is.
+organisation can sign for it, and when that happens the autonomy stops at a
+demonstration plant no matter how good the model is.
 
 ![Figure 6.3 — Ten years of deep reinforcement learning, and how it fits industry](figures/twins-09.png)
 
@@ -2148,14 +2148,14 @@ but which way.
 physically credible range of its parameters. A fit can be as free as you
 like and still cannot produce a rate that violates the upper bound set by
 quantum chemistry. This is the mechanism guardrail in its lowest form: the
-guardrail is driven into the electronic structure.
+guardrail is founded on the electronic structure.
 
 **Role four, the scout of new processes.** Green hydrogen, carbon capture
 and storage, new battery materials: these have no history to learn from,
 because the plant does not exist yet. You build the twin first and the plant
 second. Quantum chemistry and reaction kinetics are the data source at the
 bottom of that born-digital plant: before the equipment exists, you work
-out the temperament of the reaction.
+out the character of the reaction.
 
 ## 7.3 The landscape: what quantum chemistry covers
 
@@ -3087,14 +3087,13 @@ is **written out explicitly**: it can be inspected, it can be falsified by
 experiment, and it can be bounded, because you know the range of
 operating conditions over which the assumption fails. Its errors carry an
 **identity**. The errors of a data-driven model are the other way round.
-It is faithful to the statistical distribution of its training data, but
-the biases in that distribution itself, the bias of operating coverage
-(the accidents are not in the history), survivor bias (only the equipment
-that lived long enough was recorded), and measurement bias (the systematic
-error of the instrument itself), all hide **anonymously inside the model**,
-where they can be neither inspected nor bounded. Its errors are
-**anonymous**. Data does not lie. It only tells the part of the truth it
-has seen.
+It is faithful to the statistical distribution of its training data. But the
+biases in that distribution itself hide **anonymously inside the model**, where
+they can be neither inspected nor bounded: the bias of operating coverage (the
+accidents are not in the history), survivor bias (only the equipment that lived
+long enough was recorded), and measurement bias (the systematic error of the
+instrument itself). Its errors are **anonymous**. Data does not lie. It only
+tells the part of the truth it has seen.
 
 **Step three, answer the residual argument head on.** The question is
 asked often: if a mechanistic model's assumptions are patched up by fitting
@@ -4226,8 +4225,8 @@ have the least friction and only an external bridge is needed for the
 data layer, and the **cross-organisation assembly**, which is the normal
 form in a plant with assets from several vendors, where MCP, the
 interoperability standards and the data spaces are the interface parts of
-the assembly. It is worth noticing that even where the model-layer
-software belongs to one company, an MCP between model-layer products is
+the assembly. Note that even where the model-layer software belongs to
+one company, an MCP between model-layer products is
 not a real requirement. What really needs an interface is the boundary
 between the camps and the data base, and the boundary between the new AI
 layer and each incumbent body. And a vendor that monopolises the model
@@ -4365,15 +4364,18 @@ is operated continuously rather than delivered once. Three questions have
 to be answered. How is the return attributed, because if it does not get
 past the CFO nothing else matters. How is model drift maintained over
 the long term, which is systematically underestimated. And how is a
-mixed team of engineers made permanent. The phrase "an asset that has to
-be operated" can be made one step more operational, by running the twin
-with the **five vital signs** of Chapter 12: metabolic rate, which is
-data throughput and freshness, a cut in supply being starvation; health,
-which is the long curve of fidelity to the plant rather than a one-off
-acceptance; ageing, which is model drift, checked and regenerated
-periodically; reproduction, which is the reuse and mutation of model
-assets across plants; and death, which is the completeness of the
-retirement mechanism, so that a twin does not rot on a server. The
+mixed team of engineers made permanent. The phrase "an asset that has to be
+operated" can be made one step more operational, by running the twin with the
+**five vital signs** of Chapter 12:
+
+- **Metabolic rate**: data throughput and freshness. A cut in the supply
+  is a starvation.
+- **Health**: the long curve of fidelity to the plant, not a one-off
+  acceptance.
+- **Ageing**: model drift, checked and regenerated periodically.
+- **Reproduction**: the reuse and mutation of model assets across plants.
+- **Death**: the completeness of the retirement mechanism, so that a twin
+  does not rot on a server. The
 bottleneck of this chapter looks the least like a technical problem and
 determines the speed of adoption most of all: **the technology has been
 able to do ten for a long time, the ledger can only account for three,

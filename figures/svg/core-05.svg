@@ -12,20 +12,20 @@
   <line x1="276" y1="185" x2="358" y2="126" stroke="#566573" stroke-width="2.5" marker-end="url(#arw)"/>
 
   <circle cx="400" cy="270" r="92" fill="#FDF0E7" stroke="#D35400" stroke-width="2.5"/>
-  <text x="400" y="256" text-anchor="middle" font-size="14.4" font-weight="700" fill="#D35400">Twin fidelity</text>
-  <text x="400" y="278" text-anchor="middle" font-size="12.0" fill="#566573">how closely it tracks the plant</text>
-  <text x="400" y="298" text-anchor="middle" font-size="7.7" fill="#566573">Continuously meshed . monitored over time</text>
+  <text x="400" y="256" text-anchor="middle" font-size="11.7" font-weight="700" fill="#D35400">Twin fidelity</text>
+  <text x="400" y="278" text-anchor="middle" font-size="7.2" fill="#566573">how closely it tracks the plant</text>
+  <text x="400" y="298" text-anchor="middle" font-size="7.2" fill="#566573">Continuously meshed . monitored over time</text>
 
   <circle cx="400" cy="95" r="52" fill="#EAF1F8" stroke="#34618E" stroke-width="3"/>
-  <text x="400" y="92" text-anchor="middle" font-size="15.8" font-weight="700" fill="#34618E">Model</text>
+  <text x="400" y="92" text-anchor="middle" font-size="12.9" font-weight="700" fill="#34618E">Model</text>
   <text x="400" y="112" text-anchor="middle" font-size="11.0" fill="#566573">Mechanism+data</text>
 
   <circle cx="566" cy="216" r="52" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="3"/>
-  <text x="566" y="213" text-anchor="middle" font-size="18.0" font-weight="700" fill="#2E8B6E">Data</text>
+  <text x="566" y="213" text-anchor="middle" font-size="16.1" font-weight="700" fill="#2E8B6E">Data</text>
   <text x="566" y="233" text-anchor="middle" font-size="11.0" fill="#566573">Sensing+soft</text>
 
   <circle cx="503" cy="412" r="52" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
-  <text x="503" y="409" text-anchor="middle" font-size="18.0" font-weight="700" fill="#D35400">Loop</text>
+  <text x="503" y="409" text-anchor="middle" font-size="16.1" font-weight="700" fill="#D35400">Loop</text>
   <text x="503" y="429" text-anchor="middle" font-size="11.0" fill="#566573">ID+state est.</text>
 
   <circle cx="297" cy="412" r="52" fill="#F1ECF7" stroke="#7A5C99" stroke-width="3"/>
@@ -33,6 +33,6 @@
   <text x="297" y="429" text-anchor="middle" font-size="11" fill="#566573">UQ·PINN·ROM·MPC</text>
 
   <circle cx="234" cy="216" r="52" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="3"/>
-  <text x="234" y="213" text-anchor="middle" font-size="11.3" font-weight="700" fill="#5D6D7E">Compute</text>
+  <text x="234" y="213" text-anchor="middle" font-size="9.9" font-weight="700" fill="#5D6D7E">Compute</text>
   <text x="234" y="233" text-anchor="middle" font-size="11.0" fill="#566573">Edge+cloud</text>
 </svg>

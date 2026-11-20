@@ -6,42 +6,42 @@
   <rect width="920" height="480" fill="#ffffff"/>
   <text x="460" y="36" text-anchor="middle" font-size="5.2" font-weight="700" fill="#22313F">The multi-scale pyramid: microscopic mechanism to industrial scale (frozen offline / solved online)</text>
 
-  <!-- top: 工艺孪生 (在线) -->
+  <!-- top: the process twin (online) -->
   <polygon points="360,80 540,80 585,190 315,190" fill="#FDF0E7" stroke="#D35400" stroke-width="2.5"/>
-  <text x="450" y="128" text-anchor="middle" font-size="11.1" font-weight="700" fill="#D35400">Process twin (application layer)</text>
-  <text x="450" y="152" text-anchor="middle" font-size="7.5" fill="#22313F">How is the plant running, and how should it be optimised?</text>
+  <text x="450" y="128" text-anchor="middle" font-size="9.9" font-weight="700" fill="#D35400">Process twin (application layer)</text>
+  <text x="450" y="152" text-anchor="middle" font-size="7.2" fill="#22313F">How is the plant running, and how should it be optimised?</text>
 
-  <!-- middle: 反应动力学 (离线) -->
+  <!-- middle: reaction kinetics (offline) -->
   <polygon points="300,200 600,200 655,310 245,310" fill="#EAF1F8" stroke="#34618E" stroke-width="2.5"/>
-  <text x="450" y="248" text-anchor="middle" font-size="10.7" font-weight="700" fill="#34618E">Reaction kinetics (translation layer)</text>
-  <text x="450" y="272" text-anchor="middle" font-size="8.1" fill="#22313F">At these conditions, how fast is the reaction?</text>
+  <text x="450" y="248" text-anchor="middle" font-size="9.9" font-weight="700" fill="#34618E">Reaction kinetics (translation layer)</text>
+  <text x="450" y="272" text-anchor="middle" font-size="7.2" fill="#22313F">At these conditions, how fast is the reaction?</text>
 
-  <!-- bottom: 量子化学 (离线) -->
+  <!-- bottom: quantum chemistry (offline) -->
   <polygon points="240,320 660,320 715,430 185,430" fill="#EAF1F8" stroke="#34618E" stroke-width="2.5"/>
-  <text x="450" y="368" text-anchor="middle" font-size="11.1" font-weight="700" fill="#34618E">Quantum chemistry (source layer)</text>
-  <text x="450" y="392" text-anchor="middle" font-size="7.3" fill="#22313F">Why can the reaction happen at all, and what limits the efficiency?</text>
+  <text x="450" y="368" text-anchor="middle" font-size="9.9" font-weight="700" fill="#34618E">Quantum chemistry (source layer)</text>
+  <text x="450" y="392" text-anchor="middle" font-size="7.2" fill="#22313F">Why can the reaction happen at all, and what limits the efficiency?</text>
 
-  <!-- 在线/离线 boundary -->
+  <!-- online / offline boundary -->
   <line x1="295" y1="195" x2="605" y2="195" stroke="#22313F" stroke-width="2" stroke-dasharray="8 6"/>
-  <text x="450" y="190" text-anchor="middle" font-size="10.1" font-weight="700" fill="#22313F">Online (real time) up / offline (design phase) down</text>
+  <text x="450" y="190" text-anchor="middle" font-size="7.2" font-weight="700" fill="#22313F">Online (real time) up / offline (design phase) down</text>
 
-  <!-- left: 降维放大 -->
+  <!-- left: dimension reduction and upscaling -->
   <line x1="150" y1="420" x2="150" y2="95" stroke="#D35400" stroke-width="3" marker-end="url(#upO)"/>
   <text x="130" y="258" font-size="8.2" font-weight="700" fill="#D35400" transform="rotate(-90 130 258)" text-anchor="middle">Reduce dimension, then upscale to industrial scale</text>
 
   <!-- right: 3-step pipeline -->
-  <text x="740" y="352" font-size="11.6" font-weight="700" fill="#34618E">1. Freeze offline</text>
-  <text x="740" y="372" font-size="10.0" fill="#566573">Lump into parametric kinetics</text>
+  <text x="740" y="352" font-size="8.2" font-weight="700" fill="#34618E">1. Freeze offline</text>
+  <text x="740" y="372" font-size="7.2" fill="#566573">Lump into parametric kinetics</text>
   <text x="740" y="248" font-size="8.2" font-weight="700" fill="#D35400">2. Solve the compact model online</text>
-  <text x="740" y="268" font-size="10.6" fill="#566573">Lumped ODE . millisecond scale</text>
-  <text x="740" y="148" font-size="9.1" font-weight="700" fill="#D35400">3. Identify parameters online</text>
+  <text x="740" y="268" font-size="6.6" fill="#566573">Lumped ODE . millisecond scale</text>
+  <text x="740" y="148" font-size="8.2" font-weight="700" fill="#D35400">3. Identify parameters online</text>
   <text x="740" y="168" font-size="6.6" fill="#566573">Calibrate against measurements . stay on reality</text>
   <line x1="760" y1="338" x2="760" y2="288" stroke="#34618E" stroke-width="2.5" marker-end="url(#upB)"/>
   <line x1="760" y1="232" x2="760" y2="182" stroke="#D35400" stroke-width="2.5" marker-end="url(#upO)"/>
 
   <!-- legend -->
   <rect x="250" y="450" width="16" height="16" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
-  <text x="274" y="463" font-size="10.7" fill="#566573">Online . real-time solve</text>
+  <text x="274" y="463" font-size="7.4" fill="#566573">Online . real-time solve</text>
   <rect x="430" y="450" width="16" height="16" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
-  <text x="454" y="463" font-size="9.2" fill="#566573">Offline . frozen at design time</text>
+  <text x="454" y="463" font-size="7.2" fill="#566573">Offline . frozen at design time</text>
 </svg>

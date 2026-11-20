@@ -1,0 +1,256 @@
+# -*- coding: utf-8 -*-
+"""Figure comments in English.
+
+The visible labels of every figure were translated by the label map; these
+are the XML comments in the SVG sources, which are notes for whoever edits
+the figure next. They are translated here so that the sources contain no
+Chinese.
+"""
+
+MAP = {
+    "① 监视": "1 Monitor",
+    "② 分析": "2 Analyse",
+    "③ 优化": "3 Optimise",
+    "④ 自主": "4 Autonomy",
+    "表头": "header row",
+    "波动放大示意": "fluctuation amplification",
+    "超门存档点": "archive point outside the door",
+    "成熟度曲线": "maturity curve",
+    "尺度标注": "scale annotation",
+    "底部": "bottom",
+    "底部闭环组合": "bottom: the closed-loop combination",
+    "底部汇合": "bottom: the confluence",
+    "底部鉴别清单": "bottom: the checklist",
+    "底部注记": "bottom note",
+    "底部注解": "bottom annotation",
+    "底座": "the base",
+    "顶部横幅": "top banner",
+    "丢弃点": "discarded point",
+    "断裂带": "the four breaks",
+    "兑现度纵轴": "vertical axis: degree of delivery",
+    "反馈回路": "feedback loop",
+    "方向 A": "Direction A",
+    "方向 B": "Direction B",
+    "方向 C": "Direction C",
+    "分布曲线": "distribution curve",
+    "分隔线": "divider",
+    "分界标注": "boundary annotation",
+    "分支 A": "Branch A",
+    "分支 B": "Branch B",
+    "分支 C": "Branch C",
+    "分支 D": "Branch D",
+    "感知层": "sensing layer",
+    "感知层 ↔ 装置：数据上行": "sensing layer to plant: data up",
+    "海关": "customs house",
+    "行": "row",
+    "行背景": "row background",
+    "行背景（12 行，高 38）": "row background (12 rows, height 38)",
+    "合流": "the confluence",
+    "护栏与部署": "shielding and deployment",
+    "回路": "the loop",
+    "汇入底座": "flowing into the base",
+    "活体箭头": "the living arrow",
+    "技术线": "technology line",
+    "箭头": "arrow",
+    "箭头汇入": "arrow into",
+    "降阶代理": "reduced-order surrogate",
+    "阶段标注": "stage annotation",
+    "阶梯": "ladder",
+    "阶梯三级": "the three rungs",
+    "节点：工业适配（轴下）": "node: industrial fit, below the axis",
+    "节点：学界（轴上）": "node: academic milestone, above the axis",
+    "紧凑快模型 (核心)": "compact fast model (the core)",
+    "离线侧": "offline side",
+    "离线区": "offline region",
+    "粒度谱": "granularity spectrum",
+    "连接箭头": "connecting arrow",
+    "连续谱轴": "the continuum axis",
+    "两个世界": "the two worlds",
+    "流程块": "process block",
+    "落地场景侧栏": "sidebar of industrial scenarios",
+    "率层高亮": "the rate layer, highlighted",
+    "梦里的循环": "the loop inside the dream",
+    "能力层": "capability layer",
+    "爬升箭头": "rising arrow",
+    "平衡点": "equilibrium point",
+    "谱系箭头": "lineage arrow",
+    "七站阶梯": "the seven-station ladder",
+    "起点与终点": "start and end",
+    "缺一即死": "with any one of them missing it dies",
+    "认知层": "cognition layer",
+    "入门线": "foundations line",
+    "三层": "three layers",
+    "三阶段阶梯": "three-stage ladder",
+    "三列": "three columns",
+    "三列：L1/L2/L3": "three columns: L1, L2, L3",
+    "三情景落位（底部）": "the three scenarios placed along the bottom",
+    "三条翻译链": "three chains of translation",
+    "三通道": "three channels",
+    "上层：确定性律": "upper layer: deterministic laws",
+    "上行箭头": "upward arrow",
+    "上行箭头与位置标记": "upward arrow and position marker",
+    "上行虚线箭头": "upward dashed arrow",
+    "上环：技术闭环": "upper loop: the technical loop",
+    "上：MPC": "top: MPC",
+    "失活注记": "deactivation note",
+    "实时数据": "live data",
+    "时间轴": "time axis",
+    "世界模型（大）": "world model (large)",
+    "思辨线": "worldview line",
+    "死区门（从上存档点张开）": "deadband door, opened from the previous archive point",
+    "四层": "four layers",
+    "四层连线": "the four layers connected",
+    "四层栈，自下而上": "four-layer stack, bottom up",
+    "四个硬伤": "the four problems",
+    "四维对照": "the four dimensions compared",
+    "同构标注": "isomorphism annotation",
+    "图例": "legend",
+    "网络示意": "network sketch",
+    "位置注记": "position note",
+    "未触": "untouched",
+    "未来线（淡色调，与其他线一致）": "futures line (pale, consistent with the others)",
+    "未展开": "named only",
+    "五层阶梯": "five-layer ladder",
+    "五道闸门": "five gates",
+    "五级阶梯": "five-step ladder",
+    "五块": "five blocks",
+    "物理世界": "physical world",
+    "下层：统计律": "lower layer: statistical laws",
+    "下环：商业闭环": "lower loop: the commercial loop",
+    "下：RL": "bottom: RL",
+    "现实位置标记": "real-world position marker",
+    "想象线": "imagination line",
+    "循环": "the loop",
+    "页脚": "footer",
+    "已兑现（高位）": "delivered (high)",
+    "已覆盖": "covered",
+    "硬伤提示": "the problems, flagged",
+    "泳道二：正在兑现": "lane two: delivering",
+    "泳道三：预期": "lane three: expected",
+    "泳道一：已兑现": "lane one: delivered",
+    "右侧：验证闸门": "right: the verification gate",
+    "右：单元模型": "right: the unit model",
+    "右端：世界模型": "right end: the world model",
+    "右：反身环": "right: the reflexivity loop",
+    "右：工程加速": "right: engineering acceleration",
+    "右：工艺孪生层": "right: the process twin layer",
+    "右：联立方程": "right: equation-oriented",
+    "右：孪生四层": "right: the four layers of a twin",
+    "右：生成系": "right: the generative school",
+    "右：四层说明": "right: notes on the four layers",
+    "右：微观": "right: the microscopic",
+    "右：应用": "right: the application",
+    "预期（低位）": "expected (low)",
+    "原始曲线": "the original curve",
+    "在线辨识+整定": "online identification and reconciliation",
+    "栈内上行箭头": "upward arrow inside the stack",
+    "真实世界（小）": "the real world (small)",
+    "正逆速率曲线": "the forward and reverse rate curves",
+    "正在兑现（中位）": "delivering (middle)",
+    "执行层": "execution layer",
+    "执行层 → 装置：指令下行": "execution layer to plant: commands down",
+    "中：集总": "middle: lumping",
+    "中间过渡": "the middle transition",
+    "中间四层栈": "the four-layer stack in the middle",
+    "中间：无法锚定": "middle: no anchor",
+    "中心原子": "the central atom",
+    "中：知识网络": "middle: the knowledge network",
+    "重建线": "the reconstructed curve",
+    "主线落位": "where the main line sits",
+    "注记": "note",
+    "装置回路": "the plant loop",
+    "状态估计": "state estimation",
+    "自下而上五层": "five layers, bottom up",
+    "左侧：物理装置": "left: the physical plant",
+    "左：定理证明": "left: theorem proving",
+    "左端：孪生": "left end: the twin",
+    "左：宏观": "left: the macroscopic",
+    "左：基元网络": "left: the elementary network",
+    "左：量子化学层": "left: the quantum chemistry layer",
+    "左：牛鞭效应": "left: the bullwhip effect",
+    "左：三源": "left: the three sources",
+    "左：四层同心（颗粒→床层）": "left: four concentric layers (particle to bed)",
+    "左：序贯模块": "left: sequential modular",
+    "左：AGI 前沿": "left: the AGI frontier",
+    "左：Dirac vs Anderson": "left: Dirac against Anderson",
+    "左：RL 系": "left: the reinforcement learning school",
+    "坐标": "axes",
+    "坐标系": "the coordinate system",
+    "坐标轴": "axis",
+    "AAS 容器": "the AAS container",
+    "bottom: 量子化学 (离线)": "bottom: quantum chemistry (offline)",
+    "left: 降维放大": "left: dimension reduction and upscaling",
+    "middle: 反应动力学 (离线)": "middle: reaction kinetics (offline)",
+    "operando 神经": "the operando nerve",
+    "top: 工艺孪生 (在线)": "top: the process twin (online)",
+    "TST 分号": "the TST semicolon",
+    "在线/离线 boundary": "online / offline boundary",
+    "行 1 中控": "row 1 Supcon",
+    "行 2 圣泰": "row 2 SimTech",
+    "行 3 蓝卓": "row 3 Lanzhuo",
+    "行 4 石化盈科": "row 4 PetroYingke",
+    "行 5 昆仑数智": "row 5 Kunlun Digit",
+    "行 6 雪浪云": "row 6 Xuelang Cloud",
+    "行 7 华为": "row 7 Huawei",
+    "行 8 阿里": "row 8 Alibaba",
+    "行 9 和利时": "row 9 HollySys",
+    "行 10 力控 / 亚控": "row 10 Leadsoft / AsiaControls",
+    "行 10 Seeq": "row 10 Seeq",
+    "行 11 安世亚太": "row 11 Anshi Yatai",
+    "行 12 卡奥斯 / 树根": "row 12 COSMOPlat / Rootcloud",
+    "行 1 Honeywell": "row 1 Honeywell",
+    "行 2 Emerson": "row 2 Emerson",
+    "行 3 Yokogawa": "row 3 Yokogawa",
+    "行 4 ABB": "row 4 ABB",
+    "行 5 AspenTech": "row 5 AspenTech",
+    "行 6 Siemens": "row 6 Siemens",
+    "行 7 Falkor": "row 7 Falkor",
+    "行 8 AVEVA": "row 8 AVEVA",
+    "行 9 Cognite": "row 9 Cognite",
+    "行 1：PRO/II": "row 1: PRO/II",
+    "行 2：PI System": "row 2: PI System",
+    "行 3：gPROMS": "row 3: gPROMS",
+    "行 4：AspenTech": "row 4: AspenTech",
+    "行 5：鸿鹄（中国，橙）": "row 5: Honghu (China, orange)",
+    "行 6：Wonderware 等": "row 6: Wonderware and others",
+}
+
+
+def translate_comments(path):
+    """Replace Chinese XML comments with their English rendering."""
+    import re
+    src = open(path, encoding="utf-8").read()
+    left = []
+
+    def sub(m):
+        body = " ".join(m.group(1).split())
+        if re.search(r"[\u4e00-\u9fff]", body):
+            en = MAP.get(body)
+            if en is None:
+                left.append(body)
+                return m.group(0)
+            return "<!-- " + en + " -->"
+        return m.group(0)
+
+    out = re.sub(r"<!--(.*?)-->", sub, src, flags=re.S)
+    if out != src:
+        open(path, "w", encoding="utf-8").write(out)
+    return left
+
+
+def main():
+    import glob
+    import os
+    root = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                      "figures", "svg")
+    missing = []
+    for f in sorted(glob.glob(os.path.join(root, "*.svg"))):
+        for x in translate_comments(f):
+            missing.append((os.path.basename(f), x))
+    print("untranslated comments:", len(missing))
+    for f, x in missing:
+        print("   ", f, "|", x)
+
+
+if __name__ == "__main__":
+    main()

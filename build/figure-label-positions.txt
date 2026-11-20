@@ -1,0 +1,6 @@
+foundations-02||细致平衡点||812||200||start||9
+foundations-02||正向速率||650||205||start||
+foundations-02||逆向速率||650||262||start||
+twins-06||原始数据点||500||96||start||
+twins-06||时间 →||545||430||end||
+twins-06||超门 → 存档点 B||356||160||middle||

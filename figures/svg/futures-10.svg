@@ -2,75 +2,75 @@
   <rect width="900" height="660" fill="#ffffff"/>
   <text x="450" y="34" text-anchor="middle" font-size="5.5" font-weight="700" fill="#22313F">The assembly drawing of an agent twin: a four-layer runtime and a three-way division of labour</text>
 
-  <!-- 顶部横幅 -->
+  <!-- top banner -->
   <rect x="120" y="56" width="660" height="44" rx="22" fill="#22313F"/>
   <text x="450" y="84" text-anchor="middle" font-size="5.0" font-weight="700" fill="#ffffff">The agent is the scheduler, not a second solver: the world model guesses, the industrial software judges, a person signs</text>
 
-  <!-- 左侧：物理装置 -->
+  <!-- left: the physical plant -->
   <rect x="30" y="200" width="130" height="400" rx="8" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
   <text x="95" y="228" text-anchor="middle" font-size="8.2" font-weight="700" fill="#5D6D7E">The physical plant</text>
   <text x="95" y="252" text-anchor="middle" font-size="12" fill="#566573">DCS / historian</text>
-  <text x="95" y="272" text-anchor="middle" font-size="11.3" fill="#566573">Sensors and actuators</text>
-  <text x="95" y="292" text-anchor="middle" font-size="8.8" fill="#566573">the object, the control, the data</text>
-  <text x="95" y="560" text-anchor="middle" font-size="11.1" font-weight="700" fill="#5D6D7E">The mirrored object</text>
+  <text x="95" y="272" text-anchor="middle" font-size="7.8" fill="#566573">Sensors and actuators</text>
+  <text x="95" y="292" text-anchor="middle" font-size="6.6" fill="#566573">the object, the control, the data</text>
+  <text x="95" y="560" text-anchor="middle" font-size="8.0" font-weight="700" fill="#5D6D7E">The mirrored object</text>
 
-  <!-- 感知层 ↔ 装置：数据上行 -->
+  <!-- sensing layer to plant: data up -->
   <line x1="160" y1="545" x2="228" y2="545" stroke="#2E8B6E" stroke-width="2.5" marker-end="url(#arrG)"/>
   <text x="194" y="535" text-anchor="middle" font-size="6.6" font-weight="700" fill="#2E8B6E">Sense upward</text>
-  <!-- 执行层 → 装置：指令下行 -->
+  <!-- execution layer to plant: commands down -->
   <line x1="228" y1="175" x2="160" y2="175" stroke="#D35400" stroke-width="2.5" marker-end="url(#arrO)"/>
   <text x="194" y="165" text-anchor="middle" font-size="6.6" font-weight="700" fill="#D35400">Write back downward</text>
 
-  <!-- 中间四层栈 -->
-  <!-- 执行层 -->
+  <!-- the four-layer stack in the middle -->
+  <!-- execution layer -->
   <rect x="230" y="120" width="430" height="100" rx="8" fill="#FDF0E7" stroke="#D35400" stroke-width="2.5"/>
-  <text x="246" y="148" font-size="9.8" font-weight="700" fill="#D35400">Execution layer, write back</text>
+  <text x="246" y="148" font-size="8.2" font-weight="700" fill="#D35400">Execution layer, write back</text>
   <text x="246" y="174" font-size="5.0" fill="#566573">Shielding, then the verification gate, then a person signs, then the write-back to the DCS, the work order or the schedule</text>
   <text x="246" y="196" font-size="5.1" fill="#909497">It acts inside its authority; out-of-range instructions are intercepted before they reach the actuator</text>
 
-  <!-- 认知层 -->
+  <!-- cognition layer -->
   <rect x="230" y="230" width="430" height="110" rx="8" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
-  <text x="246" y="256" font-size="10.7" font-weight="700" fill="#7A5C99">Cognition layer, reasoning, two cores</text>
+  <text x="246" y="256" font-size="8.2" font-weight="700" fill="#7A5C99">Cognition layer, reasoning, two cores</text>
   <rect x="246" y="268" width="196" height="58" rx="6" fill="#ffffff" stroke="#7A5C99" stroke-width="1.5"/>
-  <text x="344" y="290" text-anchor="middle" font-size="9.4" font-weight="700" fill="#7A5C99">The LLM handles how to do it</text>
-  <text x="344" y="310" text-anchor="middle" font-size="11.0" fill="#566573">Intent, decomposition, orchestration</text>
+  <text x="344" y="290" text-anchor="middle" font-size="6.6" font-weight="700" fill="#7A5C99">The LLM handles how to do it</text>
+  <text x="344" y="310" text-anchor="middle" font-size="9.6" fill="#566573">Intent, decomposition, orchestration</text>
   <rect x="456" y="268" width="190" height="58" rx="6" fill="#ffffff" stroke="#7A5C99" stroke-width="1.5"/>
   <text x="551" y="290" text-anchor="middle" font-size="6.6" font-weight="700" fill="#7A5C99">The world model handles whether it can be done</text>
-  <text x="551" y="310" text-anchor="middle" font-size="6.1" fill="#566573">Physical rehearsal and counterfactuals, the imagination module</text>
+  <text x="551" y="310" text-anchor="middle" font-size="5.8" fill="#566573">Physical rehearsal and counterfactuals, the imagination module</text>
 
-  <!-- 能力层 -->
+  <!-- capability layer -->
   <rect x="230" y="350" width="430" height="110" rx="8" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
   <text x="246" y="376" font-size="7.0" font-weight="700" fill="#34618E">Capability layer, the tools, which judge whether it is right and arbitrate</text>
   <text x="246" y="402" font-size="5.0" fill="#566573">Industrial software: process simulation, CFD, unit models. Exact solutions, knowledge frozen in, parameters traceable.</text>
   <text x="246" y="424" font-size="5.0" fill="#566573">A skill registry and tool sockets, of the MCP kind, so that the agent calls what it needs instead of rebuilding a solver</text>
 
-  <!-- 感知层 -->
+  <!-- sensing layer -->
   <rect x="230" y="470" width="430" height="110" rx="8" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
-  <text x="246" y="496" font-size="9.1" font-weight="700" fill="#2E8B6E">Sensing layer, the data: a precondition, not an accessory</text>
+  <text x="246" y="496" font-size="8.2" font-weight="700" fill="#2E8B6E">Sensing layer, the data: a precondition, not an accessory</text>
   <text x="246" y="522" font-size="6.2" fill="#566573">DCS, OPC UA, historian, plus contextualisation: master data, tags, knowledge network</text>
   <text x="246" y="544" font-size="5.0" fill="#909497">Seven tenths of the work is in this layer. Without contextualisation, the layers above are built on sand.</text>
 
-  <!-- 栈内上行箭头 -->
+  <!-- upward arrow inside the stack -->
   <line x1="445" y1="470" x2="445" y2="462" stroke="#5D6D7E" stroke-width="2" marker-end="url(#arrG)"/>
   <line x1="445" y1="350" x2="445" y2="342" stroke="#5D6D7E" stroke-width="2" marker-end="url(#arrG)"/>
   <line x1="445" y1="230" x2="445" y2="222" stroke="#5D6D7E" stroke-width="2" marker-end="url(#arrG)"/>
-  <text x="452" y="466" font-size="6.5" fill="#5D6D7E">State and parameters go up</text>
+  <text x="452" y="466" font-size="6.1" fill="#5D6D7E">State and parameters go up</text>
 
-  <!-- 右侧：验证闸门 -->
+  <!-- right: the verification gate -->
   <rect x="690" y="120" width="180" height="460" rx="8" fill="#FDF8F4" stroke="#D35400" stroke-width="2" stroke-dasharray="6,4"/>
   <text x="780" y="150" text-anchor="middle" font-size="8.2" font-weight="700" fill="#D35400">The verification gate</text>
   <line x1="710" y1="162" x2="850" y2="162" stroke="#F0C9B4" stroke-width="1.5"/>
-  <text x="780" y="192" text-anchor="middle" font-size="12.0" fill="#566573">V and V: solved, built</text>
-  <text x="780" y="216" text-anchor="middle" font-size="6.9" fill="#566573">UQ: the output carries an uncertainty interval</text>
-  <text x="780" y="240" text-anchor="middle" font-size="7.6" fill="#566573">Fidelity: does the mirror look like the plant</text>
-  <text x="780" y="264" text-anchor="middle" font-size="6.6" fill="#566573">Audit of the orchestration: the sequence of calls can be replayed</text>
+  <text x="780" y="192" text-anchor="middle" font-size="11.8" fill="#566573">V and V: solved, built</text>
+  <text x="780" y="216" text-anchor="middle" font-size="6.6" fill="#566573">UQ: the output carries an uncertainty interval</text>
+  <text x="780" y="240" text-anchor="middle" font-size="6.6" fill="#566573">Fidelity: does the mirror look like the plant</text>
+  <text x="780" y="264" text-anchor="middle" font-size="6.6" fill="#566573">Audit of the orchestration: calls can be replayed</text>
   <line x1="710" y1="286" x2="850" y2="286" stroke="#F0C9B4" stroke-width="1.5"/>
   <text x="780" y="316" text-anchor="middle" font-size="6.6" font-weight="700" fill="#D35400">The bottleneck has moved here</text>
-  <text x="780" y="338" text-anchor="middle" font-size="10.3" fill="#909497">Knowledge, data, compute, evaluation</text>
-  <text x="780" y="540" text-anchor="middle" font-size="9.6" font-weight="700" fill="#D35400">A claimed proof is not</text>
-  <text x="780" y="560" text-anchor="middle" font-size="12.0" font-weight="700" fill="#D35400">an accepted proof</text>
+  <text x="780" y="338" text-anchor="middle" font-size="7.3" fill="#909497">Knowledge, data, compute, evaluation</text>
+  <text x="780" y="540" text-anchor="middle" font-size="6.6" font-weight="700" fill="#D35400">A claimed proof is not</text>
+  <text x="780" y="560" text-anchor="middle" font-size="9.0" font-weight="700" fill="#D35400">an accepted proof</text>
 
-  <!-- 页脚 -->
+  <!-- footer -->
   <text x="450" y="632" text-anchor="middle" font-size="5.0" fill="#566573">From L1 mirroring to L5 autonomous operation: each level up connects one layer and adds one institutional gate</text>
 
   <defs>

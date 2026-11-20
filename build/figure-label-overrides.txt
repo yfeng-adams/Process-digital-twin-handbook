@@ -243,7 +243,7 @@ industry-03||阿里||Alibaba
 industry-03||和利时||HollySys
 industry-03||力控 / 亚控||Leadsoft / AsiaControls
 industry-03||实时数据库||Realtime database
-industry-03||安世亚太||安世亚太
+industry-03||安世亚太||Anshi Yatai
 industry-03||卡奥斯 / 树根||COSMOPlat / Rootcloud
 industry-03||双跨平台||cross-sector platforms
 industry-03||格内为该产品层下的代表产品　·　据各企业官网 / 公开报道（2026.09）　·　空格＝该层无公开对应产品||Each cell lists a representative product in that layer. From vendor sites and public reporting (2026.09). A blank cell means no publicly listed product in that layer.
@@ -769,35 +769,35 @@ worldview-03||分配||Distribute
 worldview-03||再投入||Reinvest
 worldview-03||价值与信任的循环（制度问题，不是技术问题）||The loop of value and trust, which is a question of institutions and not of technology
 worldview-03||Catena-X 类数据空间的本质：制度实验——缝合主权断裂与鸡生蛋困境||What a data space such as Catena-X really is: an experiment in institutions, stitching the sovereignty break to the chicken-and-egg dilemma
-worldview2-01||孪生世界的涌现排查：L0 → L4||A sweep for emergence in the twin's world: L0 to L4
+worldview2-01||孪生世界的涌现排查：L0 → L4||A sweep for emergence in the twin's world: E0 to E4
 worldview2-01||两条检验：宏观不能从微观直接读出（不可预测）＋ 拆解后行为消失（不可还原）||Two tests: the macro cannot be read straight off the micro, and the behaviour vanishes when taken apart
-worldview2-01||L0 单元模型||L0 Unit model
+worldview2-01||L0 单元模型||E0 Unit model
 worldview2-01||全显式编码||Everything explicitly coded
 worldview2-01||无涌现||No emergence
-worldview2-01||L1 装置组合||L1 Arrangement of units
+worldview2-01||L1 装置组合||E1 Arrangement of units
 worldview2-01||回路振荡·耦合失稳||Recycle oscillation, coupling instability
 worldview2-01||弱涌现||Weak emergence
 worldview2-01||可追溯方程||Traceable to the equations
 worldview2-01||只是"难算"||Only hard to compute
-worldview2-01||L2 群体孪生||L2 Collective twin
+worldview2-01||L2 群体孪生||E2 Collective twin
 worldview2-01||牛鞭效应·结构行为||Bullwhip, structural behaviour
 worldview2-01||中涌现||Moderate emergence
 worldview2-01||无单一模型||No single model
 worldview2-01||拥有此行为||has this behaviour
-worldview2-01||L3 反身环||L3 Reflexivity loop
+worldview2-01||L3 反身环||E3 Reflexivity loop
 worldview2-01||装置+孪生+操作员||Plant plus twin plus operator
 worldview2-01||强涌现||Strong emergence
 worldview2-01||模型学自己的影子||The model learns its own shadow
 worldview2-01||指标被化妆||The metrics get made up
 worldview2-01||无人设计·拆开即消失||Nobody designed it; take it apart and it is gone
-worldview2-01||L4 智能体生态||L4 An ecosystem of agents
+worldview2-01||L4 智能体生态||E4 An ecosystem of agents
 worldview2-01||多 Agent 分工·协商·调度||Several agents dividing, negotiating, scheduling
 worldview2-01||最接近 LLM 式涌现||The closest to LLM-style emergence
 worldview2-01||群体行为没有总设计师||The collective behaviour has no chief designer
 worldview2-01||瞭望口：||A place to watch from:
 worldview2-01||最值得警惕||most worth watching for
 worldview2-01||也最值得期待||and most worth looking forward to
-worldview2-01||真涌现不在模型内部，而在模型与环境的接口上——L3/L4 才是孪生世界的"涌现栖息地"||True emergence is not inside the model but at the interface between model and environment. L3 and L4 are where emergence lives in the twin's world.
+worldview2-01||真涌现不在模型内部，而在模型与环境的接口上——L3/L4 才是孪生世界的"涌现栖息地"||True emergence is not inside the model but at the interface between model and environment. E3 and E4 are where emergence lives in the twin's world.
 worldview2-02||有机性判据打分卡：孪生 · DNN · 人脑 · 元胞机||The organicity scorecard: twin, DNN, human brain, cellular automaton
 worldview2-02||判据（Maturana &amp; Varela, autopoiesis, 1972 + 热力学视角）：✓满足　△部分　✗缺失||Criteria (Maturana and Varela, autopoiesis, 1972, plus a thermodynamic reading): tick satisfied, triangle partial, cross missing
 worldview2-02||判据 ＼ 对象||Criteria by object
@@ -1225,3 +1225,49 @@ futures-10||（实物·控制·数据源）||the object, the control, the data
 futures-10||状态/参数上行||State and parameters go up
 futures-10||知识→数据→算力→评估/治理||Knowledge, data, compute, evaluation
 special-01||奇异性哨兵入生命体征（BKM 1984）||a singularity sentinel joins the vital signs (BKM 1984)
+
+# --- second pass: restore the score marks, drop the bullet x, fit the labels
+worldview2-02||判据（Maturana &amp; Varela, autopoiesis, 1972 + 热力学视角）：✓满足　△部分　✗缺失||Criteria (Maturana and Varela, autopoiesis, 1972, plus a thermodynamic reading): ✓ satisfied, △ partial, ✗ missing
+worldview2-02||✓ 数据吞吐||✓ Data throughput
+worldview2-02||✓ 训练期梯度流||✓ Gradient flow during training
+worldview2-02||✓ 生化代谢||✓ Biochemical metabolism
+worldview2-02||✗ 无吞吐||✗ No throughput
+worldview2-02||✓ 在线辨识||✓ Online identification
+worldview2-02||✓ 权重可塑||✓ Plastic weights
+worldview2-02||✓ 神经可塑||✓ Plastic neurons
+worldview2-02||△ 图案演化||△ Pattern evolves
+worldview2-02||△ 靠人运维||△ Maintained by people
+worldview2-02||✗ 部署即冻结||✗ Frozen at deployment
+worldview2-02||✓ 细胞边界||✓ Cell membrane
+worldview2-02||△ 图案自持||△ Pattern sustains itself
+worldview2-02||✗→△ AGI 建模||✗→△ AGI modelling
+worldview2-02||✗ 架构由人定||✗ Architecture set by a person
+worldview2-02||✗ 规则在外||✗ The rules are outside it
+worldview2-02||△ 情景 C 引信||△ A fuse lit by scenario C
+worldview2-02||△ 权重可拷贝||△ Weights can be copied
+worldview2-02||✓ 繁殖遗传||✓ Reproduction and inheritance
+worldview2-02||△ 图案可复制||△ Pattern can be copied
+twins-03||✓ 好上手 · 误差定位到单元 · 稳健||✓ Easy to pick up . errors locate to a unit, robust
+twins-03||✗ 回路慢 · 动态弱 · 优化低效||✗ Slow with recycles . weak on dynamics, poor for optimisation
+twins-03||✓ 动态/优化/参数估计同框架||✓ Dynamics, optimisation and parameter estimation in one framework
+twins-03||✗ 初值门槛高 · 不收敛难排查||✗ Hard initial values . hard to debug a failure to converge
+twins-13||× 传递（三传物理）||Transport (the physics of the three transports)
+twins-13||× 设备几何（约束）||Equipment geometry (the constraints)
+twins-13||× 实时数据（锚定）||Live data (the anchoring)
+twins-06||● 存档点（橙）　○ 丢弃点（白）||● Archive points (orange) . ○ Discarded points (white)
+futures-02||责任：人机共担||Accountability: person and machine
+futures-03||模型坎||Model gap
+futures-03||闭环坎||Loop gap
+futures-03||生态坎||Ecosystem gap
+futures-03||账本坎||Ledger gap
+futures-03||可信泛化||Trustworthy
+futures-03||人才组织||People and teams
+futures-08||开源生态＋推理降价 → 私有化部署||Open ecosystem and cheaper inference enable private deployment
+futures-08||数据不出厂：流程工业的解锁项||Data that never leaves the plant: the key unlock for process industry
+futures-10||编排审计：调用序列可回放||Audit of the orchestration: calls can be replayed
+micro-01||没有"分子级 DCS"——你无法给每个分子装传感器||No molecular-level DCS: you cannot sense every molecule
+twins-09||连续控制三剑客||The three musketeers of control
+futures-03||数据坎||Data gap
+micro-02||统计海关（分布与区间 → 参数与不确定性）||The customs house turns distributions into parameters and uncertainties
+twins-13||丢细节，保速率与选择性||Drop the detail, keep the rate and selectivity
+twins-06||时间 →||Time →

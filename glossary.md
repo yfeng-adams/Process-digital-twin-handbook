@@ -141,11 +141,11 @@ framing rather than a citation.
 | 形式化验证 | formal verification | |
 | 确定性演化 + 概率性观测 | deterministic evolution plus probabilistic observation | **[synthesis]** |
 
-## Names left in Chinese
+## Chinese company names and how they are rendered
 
-Some Chinese vendors have no established English name. Their names are kept
-in Chinese in the text, with a pinyin gloss on first mention, rather than
-inventing a translation that the company does not use.
+Several Chinese vendors have no official English name. Rather than invent
+a translation the company does not use, they are romanised here and given
+in that form in the English text.
 
 | Chinese | Gloss | Note |
 |---|---|---|
@@ -155,7 +155,7 @@ inventing a translation that the company does not use.
 | 雪浪云 | Xuelang Cloud | Product: SnowWave OS. |
 | 力控 | Leadsoft | |
 | 亚控 | AsiaControls | |
-| 安世亚太 | — | Product: PERA SIM. Not to be confused with ANSYS Inc. (安世). |
+| 安世亚太 | Anshi Yatai | Romanised: the company has no official English name. Product: PERA SIM. Not to be confused with ANSYS Inc. (安世). |
 
 Where an official English name does exist, it is used: Supcon (中控技术),
 HollySys (和利时), SimTech (圣泰软件科技), Honeywell, Emerson, Yokogawa,
