@@ -73,6 +73,23 @@ it is not necessarily final. Anyone who finds a better rendering should open
 an issue or a pull request against the specific chapter; the glossary is the
 place where the decision belongs.
 
+### Which words are the author's own
+
+The book coins a good deal of its own vocabulary, and in English a coinage
+can pass for an established term unless the reader is told otherwise. The
+glossary therefore marks every term that is a framing of this book rather
+than usage in the field, with **[synthesis]**: `mechanistic technology`,
+`data technology`, `micro twin`, `twin fidelity`, `the parameter long
+march`, `the emergence sweep E0 to E4`, `the law of bottleneck migration`,
+`autonomy grading L1 to L5`, `vital signs`, `the singularity sentinel`, and
+the rest. Each is defined where it is introduced, so a reader who meets one
+in the text can see what it is and where it came from.
+
+Terms that are ordinary English, or established usage in the field, are not
+marked: `digital twin`, `world model`, `mechanistic model`, `soft sensor`,
+`shielding`, `swinging-door compression`, `detailed balance`, `exergy`,
+`operando`, `Pearl's ladder of causation`, `autopoiesis`, `Goodhart's law`.
+
 ## Figures
 
 The figures were drawn once, in Chinese, as editable SVG. The English

@@ -177,8 +177,9 @@ text.*
 
 1. Beale J.T., Kato T., Majda A., "Remarks on the breakdown of smooth
    solutions for the 3-D Euler equations", Communications in Mathematical
-   Physics, 1984-03 (the BKM criterion: blowup if and only if the time
-   integral of the maximum modulus of the vorticity diverges; Crossref, DOI
+   Physics, 1984-03 (the BKM criterion, named after Beale, Kato and Majda:
+   blowup if and only if the time integral of the maximum modulus of the
+   vorticity diverges; Crossref, DOI
    10.1007/BF01212349)
 2. Isett P., "A proof of Onsager's conjecture", Annals of Mathematics,
    2018-11-01 (Onsager's conjecture proved, a milestone for the

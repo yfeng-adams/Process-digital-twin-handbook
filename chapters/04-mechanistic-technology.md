@@ -105,14 +105,16 @@ The thermodynamic method governs how physical properties are computed: the
 vapour-liquid equilibrium, the enthalpy, the entropy. There are two schools.
 
 - **The equation of state (EOS)** describes the P-V-T relationship with a
-  single equation. The representatives are **SRK** (Soave's modification of
-  the Redlich-Kwong equation, published in *Chemical Engineering Science* in
-  1972) and **Peng-Robinson** (published in *I&EC Fundamentals* in 1976).
+  single equation. The representatives are **SRK** (Soave-Redlich-Kwong,
+  Soave's modification of the Redlich-Kwong equation, published in
+  *Chemical Engineering Science* in 1972) and **Peng-Robinson** (published in
+  *I&EC Fundamentals* in 1976).
   They have few parameters and extrapolate well, which makes them the
   default choice for **hydrocarbons, oil and gas, and refining systems**.
 - **The activity coefficient method** models liquid-phase non-ideality to
   get activities. The representatives are **Wilson** (1964, *JACS*),
-  **NRTL** (Renon and Prausnitz, 1968, *AIChE Journal*) and **UNIFAC**
+  **NRTL** (non-random two-liquid; Renon and Prausnitz, 1968, *AIChE
+  Journal*) and **UNIFAC**
   (a group-contribution method, Fredenslund, Jones and Prausnitz, 1975,
   *AIChE Journal*). They handle **strongly polar, azeotropic and
   liquid-liquid systems**: alcohols, ketones and aqueous solutions, which
@@ -169,13 +171,14 @@ both closes the mass balance and stays as close as possible to the original
 readings. Once the data has been reconciled, parameter identification is
 much less likely to learn measurement error as if it were physical drift.
 
-**4. Real-time optimisation and advanced control (RTO and APC/MPC).** The
-end of going online is the closed loop. RTO uses a steady-state mechanistic
-model to search globally for the economic optimum and returns an optimal
-operating point; MPC uses a dynamic model to optimise in a rolling fashion
-within constraints and translates that operating point into valve
-positions. DMC3 from AspenTech and GDOT are the commercial forms of this
-layer.
+**4. Real-time optimisation and advanced control (RTO, APC and MPC).** The
+end of going online is the closed loop. RTO, real-time optimisation, uses a
+steady-state mechanistic model to search globally for the economic optimum
+and returns an optimal operating point; MPC, model predictive control, uses a
+dynamic model to optimise in a rolling fashion within constraints and
+translates that operating point into valve positions. APC, advanced process
+control, is the name of the layer, and DMC3 from AspenTech and GDOT are the
+commercial forms of it.
 
 Together the four make a standard pipeline: offline high fidelity, then a
 reduced-order surrogate, then online parameter identification, reconcile

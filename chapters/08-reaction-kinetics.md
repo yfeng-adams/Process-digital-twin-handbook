@@ -4,7 +4,7 @@
 > reaches its waist: reaction kinetics. How an elementary reaction network
 > is lumped into a macroscopic rate an engineer can use. Why kinetics is the
 > part of a reaction twin with the highest value density and the fastest
-> drift. And how heat, mass, reaction and momentum fold chemical law into
+> drift. And how reaction, heat, mass and momentum fold chemical law into
 > industrial reality inside a piece of equipment. Two names are settled
 > first: kinetics is not a reaction twin, and it is not a universal core.
 
@@ -96,7 +96,7 @@ are the parameter that tells a twin from a static simulation.** In a
 simulation the kinetics are a constant; in a twin they are a state
 variable that needs a regular check-up.
 
-## 8.4 Heat, mass and reaction: four layers of coupling inside a unit
+## 8.4 The three transports and the reaction: four layers of coupling inside a unit
 
 The apparent rate in an industrial reactor is the chemical rate multiplied
 by the transport efficiency. Intrinsic kinetics holds only when transport
@@ -131,7 +131,7 @@ loop. Strongly exothermic systems therefore carry **hot spots** and
 **parameter sensitivity**: a half-degree difference in feed temperature
 can move the position of the bed hot spot and its peak by tens of degrees.
 The heat exchanger design (area, medium temperature, flow rate) sets the
-safety boundary of the reactor and the runaway risk directly. **The
+safety boundary of the reactor and the thermal runaway risk directly. **The
 physical root of the operating discipline in the four parts of process, the
 interlock settings, the alarm limits and the emergency cooling procedures,
 is exactly this.** Discipline is not a matter of opinion; it is the
@@ -154,7 +154,7 @@ to work.
 
 ## 8.5 The code of equipment type, and the scale-up effect
 
-Heat, mass and reaction explain the physical basis of the engineering
+The three transports and the reaction explain the physical basis of the
 solution in the four parts of process: **the same chemistry in a different
 kind of equipment behaves in a different way.** A fixed bed has poor heat
 transfer and forms hot spots but gives good conversion. A fluidised bed

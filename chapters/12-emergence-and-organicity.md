@@ -1,4 +1,4 @@
-# Chapter 12 — Emergence and Organicity: The Mirror LLMs Hold Up to Twins
+# Chapter 12 — Emergence and Organicity: LLMs Hold Up a Mirror to the Twin
 
 > Chapter 11 dealt with truth and ecology. This chapter asks a more
 > fundamental pair of questions. How do simple rules give rise to complex

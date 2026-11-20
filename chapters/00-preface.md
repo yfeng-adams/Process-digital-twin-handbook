@@ -81,14 +81,15 @@ keep up with the plant and stay visible.
   commercial loop, which breaks in different places than the technical one.
 
 - **Ch. 12 — Emergence and Organicity.** What the emergence debate in large
-  models does and does not say about AGI; a five-layer test for emergence in a
-  twin's own world; a scorecard for asking whether a twin is alive; and
-  running a twin the way you would run an organism, by its vital signs.
+  models does and does not say about artificial general intelligence (AGI); a
+  five-layer test for emergence in a twin's own world; a scorecard for asking
+  whether a twin is alive; and running a twin the way you would run an
+  organism, by its vital signs.
 - **Ch. 13 — The Constitution of Statistics.** Is chemistry reducible to
-  physics (Dirac against Anderson); Onsager's unification of heat, mass and
-  reaction; why every rate an engineer reports is an ensemble average; and
-  why "AI cracked the Navier–Stokes equations" is a misreport — acceleration
-  is not proof.
+  physics (Dirac against Anderson); Onsager's unification of the three
+  transports and the reaction; why every rate an engineer reports is an
+  ensemble average; and why "AI cracked the Navier–Stokes equations" is a
+  misreport — acceleration is not proof.
 
 **Futures (Ch. 14–15): rehearsal and contingency**
 
@@ -106,7 +107,7 @@ keep up with the plant and stay visible.
 
 ## Three ways through
 
-- **Straight through** (about 65,000 words). Ch. 1 → 15. The book moves
+- **Straight through** (about 42,000 words). Ch. 1 → 15. The book moves
   concept → foundations → industry → technology → imagination → worldview →
   futures.
 - **Process engineer** — 1 → 2 → 4 → 5 → 8 → 14. The discriminators, the

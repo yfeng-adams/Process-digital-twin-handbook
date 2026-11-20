@@ -13,7 +13,7 @@
 
 ## 14.1 Introduction: no timetable, and no single path
 
-Almost every piece of future-casting wants a timetable. Within three
+Almost every piece of forecasting wants a timetable. Within three
 years it will be widespread; within five years it will be autonomous. No
 timetable is given here, because the bottlenecks are released in different
 ways. Some wait for the technology to mature, some for a standard to

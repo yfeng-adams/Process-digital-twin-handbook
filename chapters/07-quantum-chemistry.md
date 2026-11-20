@@ -82,7 +82,7 @@ small molecules and to calibrate DFT results.
 energy (enthalpy of formation, reaction energy, binding energy), **transition
 states and reaction paths** (activation barriers and the intrinsic reaction
 coordinate, the single most valuable thing quantum chemistry hands to
-process engineering), spectral properties (IR, NMR, UV, used to
+process engineering), spectral properties (infrared (IR), NMR, UV, used to
 cross-check against experiment), and charge and orbital distributions,
 which explain reactivity and selectivity.
 

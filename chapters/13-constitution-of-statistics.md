@@ -62,7 +62,7 @@ is the lowest foundation of the mechanism guardrail: however freely the
 data is fitted, it cannot break the boundary set by statistical mechanics.
 The first brick of a twin's credibility is fired in statistics.
 
-## 13.3 The unification of irreversibility: Onsager and the grammar underneath heat, mass and reaction
+## 13.3 The unification of irreversibility: Onsager and the grammar underneath the three transports and the reaction
 
 The growth of entropy in thermodynamics and the net rate in kinetics are
 both the emergence of an arrow of time at the statistical level.
@@ -78,9 +78,10 @@ symmetric, so that thermal diffusion and diffusion of heat, and
 electrocaloric and thermoelectric effects, are mirror images of one
 another.
 
-That is the deep reason why the heat, mass and reaction of Chapter 8 can
-be modelled together: **heat transfer, mass transfer and chemical
-reaction share one non-equilibrium statistical grammar**. There is also an
+That is the deep reason why the three transports and the reaction of
+Chapter 8 can be modelled together: **heat transfer, mass transfer and
+momentum transfer, together with the chemical reaction, share one
+non-equilibrium statistical grammar**. There is also an
 engineering consequence for the twin. Since every irreversible process
 produces entropy, **the entropy production rate is the common currency of
 the unit models**: heat transfer is irreversible, mixing is irreversible,

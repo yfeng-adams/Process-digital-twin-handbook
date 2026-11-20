@@ -75,8 +75,8 @@ From the 1940s the PID controller turned the logic of measure, compare and
 adjust into something an engineer could build. In the mid-1970s the
 **distributed control system** (DCS), typified by the Honeywell TDC 2000
 (1975), unified distributed field control with centralised supervision, while
-**SCADA** carried data acquisition and remote monitoring over a much wider
-area.
+**SCADA (supervisory control and data acquisition)** carried data acquisition
+and remote monitoring over a much wider area.
 
 The inheritance that matters from this layer is the engineering paradigm of
 closed-loop control: the system stops merely watching and starts
@@ -172,8 +172,9 @@ a setpoint.
 
 **The constraint on the model.** Because simulation has no real-time
 requirement, a simulation model can be very heavy, a full-plant
-three-dimensional CFD case if you like. A twin model has to be computable
-online, producing answers within seconds or fractions of a second, so it
+three-dimensional computational fluid dynamics (CFD) case if you like. A
+twin model has to be computable online, producing answers within seconds or
+fractions of a second, so it
 usually needs reduction, a surrogate, or a blend of mechanism and data.
 That is the hardest engineering problem in twin modelling, and §1.6 takes it
 up properly.
@@ -453,8 +454,8 @@ time.
 **Algorithms.** Uncertainty quantification (Bayesian, or ensembles), so that
 predictions carry a confidence interval. Physics-informed networks and
 hybrid modelling. Reduced-order surrogates, squeezing a heavy model down to
-something computable online. Online optimisation such as MPC, and what-if
-rehearsals.
+something computable online. Online optimisation such as model predictive
+control (MPC), and what-if rehearsals.
 
 **Compute.** Edge and cloud working together, with the fast work at the edge
 and the heavy work in the cloud. Real-time solvers. Operator learning and

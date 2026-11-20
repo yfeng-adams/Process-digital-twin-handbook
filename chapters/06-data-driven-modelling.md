@@ -73,9 +73,9 @@ sensing, for condition classification, and for estimating the remaining
 life of equipment.
 
 Tree models have an underrated second advantage: a compromise on
-interpretability. Feature importance and SHAP values are not physical
-causality, but they do at least tell a process engineer which variables
-the model leans on. In a safety-critical situation where a black box is
+interpretability. Feature importance and SHAP values (SHAPley additive
+explanations) are not physical causality, but they do at least tell a
+process engineer which variables the model leans on. In a safety-critical situation where a black box is
 not acceptable, that often decides whether the model can go into service
 more than a percentage point of accuracy does.
 

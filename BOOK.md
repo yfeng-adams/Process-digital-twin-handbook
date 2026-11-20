@@ -27,7 +27,7 @@ A glossary of the terms used in this book, with the Chinese original against the
 - [Chapter 9 — Micro-Twins: From Ensemble Observation to Nested Evolution](#chapter-9-micro-twins-from-ensemble-observation-to-nested-evolution)
 - [Chapter 10 — World Models: The Twin That Can Imagine](#chapter-10-world-models-the-twin-that-can-imagine)
 - [Chapter 11 — A Worldview for Twins: Individual, Emergence, Truth, Ecology](#chapter-11-a-worldview-for-twins-individual-emergence-truth-ecology)
-- [Chapter 12 — Emergence and Organicity: The Mirror LLMs Hold Up to Twins](#chapter-12-emergence-and-organicity-the-mirror-llms-hold-up-to-twins)
+- [Chapter 12 — Emergence and Organicity: LLMs Hold Up a Mirror to the Twin](#chapter-12-emergence-and-organicity-llms-hold-up-a-mirror-to-the-twin)
 - [Chapter 13 — The Constitution of Statistics: One Language, Three Bridges](#chapter-13-the-constitution-of-statistics-one-language-three-bridges)
 - [Chapter 14 — Three Futures for Process Digital Twins](#chapter-14-three-futures-for-process-digital-twins)
 - [Chapter 15 — Special: If Navier-Stokes Were Solved](#chapter-15-special-if-navier-stokes-were-solved)
@@ -117,14 +117,15 @@ keep up with the plant and stay visible.
   commercial loop, which breaks in different places than the technical one.
 
 - **Ch. 12 — Emergence and Organicity.** What the emergence debate in large
-  models does and does not say about AGI; a five-layer test for emergence in a
-  twin's own world; a scorecard for asking whether a twin is alive; and
-  running a twin the way you would run an organism, by its vital signs.
+  models does and does not say about artificial general intelligence (AGI); a
+  five-layer test for emergence in a twin's own world; a scorecard for asking
+  whether a twin is alive; and running a twin the way you would run an
+  organism, by its vital signs.
 - **Ch. 13 — The Constitution of Statistics.** Is chemistry reducible to
-  physics (Dirac against Anderson); Onsager's unification of heat, mass and
-  reaction; why every rate an engineer reports is an ensemble average; and
-  why "AI cracked the Navier–Stokes equations" is a misreport — acceleration
-  is not proof.
+  physics (Dirac against Anderson); Onsager's unification of the three
+  transports and the reaction; why every rate an engineer reports is an
+  ensemble average; and why "AI cracked the Navier–Stokes equations" is a
+  misreport — acceleration is not proof.
 
 **Futures (Ch. 14–15): rehearsal and contingency**
 
@@ -142,7 +143,7 @@ keep up with the plant and stay visible.
 
 ## Three ways through
 
-- **Straight through** (about 65,000 words). Ch. 1 → 15. The book moves
+- **Straight through** (about 42,000 words). Ch. 1 → 15. The book moves
   concept → foundations → industry → technology → imagination → worldview →
   futures.
 - **Process engineer** — 1 → 2 → 4 → 5 → 8 → 14. The discriminators, the
@@ -247,8 +248,8 @@ From the 1940s the PID controller turned the logic of measure, compare and
 adjust into something an engineer could build. In the mid-1970s the
 **distributed control system** (DCS), typified by the Honeywell TDC 2000
 (1975), unified distributed field control with centralised supervision, while
-**SCADA** carried data acquisition and remote monitoring over a much wider
-area.
+**SCADA (supervisory control and data acquisition)** carried data acquisition
+and remote monitoring over a much wider area.
 
 The inheritance that matters from this layer is the engineering paradigm of
 closed-loop control: the system stops merely watching and starts
@@ -344,8 +345,9 @@ a setpoint.
 
 **The constraint on the model.** Because simulation has no real-time
 requirement, a simulation model can be very heavy, a full-plant
-three-dimensional CFD case if you like. A twin model has to be computable
-online, producing answers within seconds or fractions of a second, so it
+three-dimensional computational fluid dynamics (CFD) case if you like. A
+twin model has to be computable online, producing answers within seconds or
+fractions of a second, so it
 usually needs reduction, a surrogate, or a blend of mechanism and data.
 That is the hardest engineering problem in twin modelling, and §1.6 takes it
 up properly.
@@ -625,8 +627,8 @@ time.
 **Algorithms.** Uncertainty quantification (Bayesian, or ensembles), so that
 predictions carry a confidence interval. Physics-informed networks and
 hybrid modelling. Reduced-order surrogates, squeezing a heavy model down to
-something computable online. Online optimisation such as MPC, and what-if
-rehearsals.
+something computable online. Online optimisation such as model predictive
+control (MPC), and what-if rehearsals.
 
 **Compute.** Edge and cloud working together, with the fast work at the edge
 and the heavy work in the cloud. Real-time solvers. Operator learning and
@@ -1357,14 +1359,16 @@ The thermodynamic method governs how physical properties are computed: the
 vapour-liquid equilibrium, the enthalpy, the entropy. There are two schools.
 
 - **The equation of state (EOS)** describes the P-V-T relationship with a
-  single equation. The representatives are **SRK** (Soave's modification of
-  the Redlich-Kwong equation, published in *Chemical Engineering Science* in
-  1972) and **Peng-Robinson** (published in *I&EC Fundamentals* in 1976).
+  single equation. The representatives are **SRK** (Soave-Redlich-Kwong,
+  Soave's modification of the Redlich-Kwong equation, published in
+  *Chemical Engineering Science* in 1972) and **Peng-Robinson** (published in
+  *I&EC Fundamentals* in 1976).
   They have few parameters and extrapolate well, which makes them the
   default choice for **hydrocarbons, oil and gas, and refining systems**.
 - **The activity coefficient method** models liquid-phase non-ideality to
   get activities. The representatives are **Wilson** (1964, *JACS*),
-  **NRTL** (Renon and Prausnitz, 1968, *AIChE Journal*) and **UNIFAC**
+  **NRTL** (non-random two-liquid; Renon and Prausnitz, 1968, *AIChE
+  Journal*) and **UNIFAC**
   (a group-contribution method, Fredenslund, Jones and Prausnitz, 1975,
   *AIChE Journal*). They handle **strongly polar, azeotropic and
   liquid-liquid systems**: alcohols, ketones and aqueous solutions, which
@@ -1421,13 +1425,14 @@ both closes the mass balance and stays as close as possible to the original
 readings. Once the data has been reconciled, parameter identification is
 much less likely to learn measurement error as if it were physical drift.
 
-**4. Real-time optimisation and advanced control (RTO and APC/MPC).** The
-end of going online is the closed loop. RTO uses a steady-state mechanistic
-model to search globally for the economic optimum and returns an optimal
-operating point; MPC uses a dynamic model to optimise in a rolling fashion
-within constraints and translates that operating point into valve
-positions. DMC3 from AspenTech and GDOT are the commercial forms of this
-layer.
+**4. Real-time optimisation and advanced control (RTO, APC and MPC).** The
+end of going online is the closed loop. RTO, real-time optimisation, uses a
+steady-state mechanistic model to search globally for the economic optimum
+and returns an optimal operating point; MPC, model predictive control, uses a
+dynamic model to optimise in a rolling fashion within constraints and
+translates that operating point into valve positions. APC, advanced process
+control, is the name of the layer, and DMC3 from AspenTech and GDOT are the
+commercial forms of it.
 
 Together the four make a standard pipeline: offline high fidelity, then a
 reduced-order surrogate, then online parameter identification, reconcile
@@ -1869,9 +1874,9 @@ sensing, for condition classification, and for estimating the remaining
 life of equipment.
 
 Tree models have an underrated second advantage: a compromise on
-interpretability. Feature importance and SHAP values are not physical
-causality, but they do at least tell a process engineer which variables
-the model leans on. In a safety-critical situation where a black box is
+interpretability. Feature importance and SHAP values (SHAPley additive
+explanations) are not physical causality, but they do at least tell a
+process engineer which variables the model leans on. In a safety-critical situation where a black box is
 not acceptable, that often decides whether the model can go into service
 more than a percentage point of accuracy does.
 
@@ -2177,7 +2182,7 @@ small molecules and to calibrate DFT results.
 energy (enthalpy of formation, reaction energy, binding energy), **transition
 states and reaction paths** (activation barriers and the intrinsic reaction
 coordinate, the single most valuable thing quantum chemistry hands to
-process engineering), spectral properties (IR, NMR, UV, used to
+process engineering), spectral properties (infrared (IR), NMR, UV, used to
 cross-check against experiment), and charge and orbital distributions,
 which explain reactivity and selectivity.
 
@@ -2345,7 +2350,7 @@ against Crossref or DataCite.*
 > reaches its waist: reaction kinetics. How an elementary reaction network
 > is lumped into a macroscopic rate an engineer can use. Why kinetics is the
 > part of a reaction twin with the highest value density and the fastest
-> drift. And how heat, mass, reaction and momentum fold chemical law into
+> drift. And how reaction, heat, mass and momentum fold chemical law into
 > industrial reality inside a piece of equipment. Two names are settled
 > first: kinetics is not a reaction twin, and it is not a universal core.
 
@@ -2437,7 +2442,7 @@ are the parameter that tells a twin from a static simulation.** In a
 simulation the kinetics are a constant; in a twin they are a state
 variable that needs a regular check-up.
 
-## 8.4 Heat, mass and reaction: four layers of coupling inside a unit
+## 8.4 The three transports and the reaction: four layers of coupling inside a unit
 
 The apparent rate in an industrial reactor is the chemical rate multiplied
 by the transport efficiency. Intrinsic kinetics holds only when transport
@@ -2472,7 +2477,7 @@ loop. Strongly exothermic systems therefore carry **hot spots** and
 **parameter sensitivity**: a half-degree difference in feed temperature
 can move the position of the bed hot spot and its peak by tens of degrees.
 The heat exchanger design (area, medium temperature, flow rate) sets the
-safety boundary of the reactor and the runaway risk directly. **The
+safety boundary of the reactor and the thermal runaway risk directly. **The
 physical root of the operating discipline in the four parts of process, the
 interlock settings, the alarm limits and the emergency cooling procedures,
 is exactly this.** Discipline is not a matter of opinion; it is the
@@ -2495,7 +2500,7 @@ to work.
 
 ## 8.5 The code of equipment type, and the scale-up effect
 
-Heat, mass and reaction explain the physical basis of the engineering
+The three transports and the reaction explain the physical basis of the
 solution in the four parts of process: **the same chemistry in a different
 kind of equipment behaves in a different way.** A fixed bed has poor heat
 transfer and forms hot spots but gives good conversion. A fluidised bed
@@ -3245,7 +3250,7 @@ such in the text.*
 
 ---
 
-# Chapter 12 — Emergence and Organicity: The Mirror LLMs Hold Up to Twins
+# Chapter 12 — Emergence and Organicity: LLMs Hold Up a Mirror to the Twin
 
 > Chapter 11 dealt with truth and ecology. This chapter asks a more
 > fundamental pair of questions. How do simple rules give rise to complex
@@ -3554,7 +3559,7 @@ is the lowest foundation of the mechanism guardrail: however freely the
 data is fitted, it cannot break the boundary set by statistical mechanics.
 The first brick of a twin's credibility is fired in statistics.
 
-## 13.3 The unification of irreversibility: Onsager and the grammar underneath heat, mass and reaction
+## 13.3 The unification of irreversibility: Onsager and the grammar underneath the three transports and the reaction
 
 The growth of entropy in thermodynamics and the net rate in kinetics are
 both the emergence of an arrow of time at the statistical level.
@@ -3570,9 +3575,10 @@ symmetric, so that thermal diffusion and diffusion of heat, and
 electrocaloric and thermoelectric effects, are mirror images of one
 another.
 
-That is the deep reason why the heat, mass and reaction of Chapter 8 can
-be modelled together: **heat transfer, mass transfer and chemical
-reaction share one non-equilibrium statistical grammar**. There is also an
+That is the deep reason why the three transports and the reaction of
+Chapter 8 can be modelled together: **heat transfer, mass transfer and
+momentum transfer, together with the chemical reaction, share one
+non-equilibrium statistical grammar**. There is also an
 engineering consequence for the twin. Since every irreversible process
 produces entropy, **the entropy production rate is the common currency of
 the unit models**: heat transfer is irreversible, mixing is irreversible,
@@ -3752,7 +3758,7 @@ literature (retrieved 2026-09-10). DOIs were checked against Crossref.*
 
 ## 14.1 Introduction: no timetable, and no single path
 
-Almost every piece of future-casting wants a timetable. Within three
+Almost every piece of forecasting wants a timetable. Within three
 years it will be widespread; within five years it will be autonomous. No
 timetable is given here, because the bottlenecks are released in different
 ways. Some wait for the technology to mature, some for a standard to
@@ -4743,8 +4749,9 @@ text.*
 
 1. Beale J.T., Kato T., Majda A., "Remarks on the breakdown of smooth
    solutions for the 3-D Euler equations", Communications in Mathematical
-   Physics, 1984-03 (the BKM criterion: blowup if and only if the time
-   integral of the maximum modulus of the vorticity diverges; Crossref, DOI
+   Physics, 1984-03 (the BKM criterion, named after Beale, Kato and Majda:
+   blowup if and only if the time integral of the maximum modulus of the
+   vorticity diverges; Crossref, DOI
    10.1007/BF01212349)
 2. Isett P., "A proof of Onsager's conjecture", Annals of Mathematics,
    2018-11-01 (Onsager's conjecture proved, a milestone for the

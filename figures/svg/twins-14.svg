@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
   <rect width="900" height="560" fill="#ffffff"/>
-  <text x="450" y="34" text-anchor="middle" font-size="8.3" font-weight="700" fill="#22313F">Heat, mass and reaction: four layers of coupling inside a unit</text>
+  <text x="450" y="34" text-anchor="middle" font-size="6.8" font-weight="700" fill="#22313F">The three transports and the reaction: four layers of coupling inside a unit</text>
   <text x="450" y="58" text-anchor="middle" font-size="5.0" fill="#566573">Apparent rate = chemical rate x transport efficiency. Theoretical basis: Bird, Stewart and Lightfoot, Transport Phenomena (1960)</text>
 
   <!-- left: four concentric layers (particle to bed) -->
