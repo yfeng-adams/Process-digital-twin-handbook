@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <defs>
+    <marker id="up" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#909497"/></marker>
+  </defs>
+  <rect width="900" height="470" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="9.1" font-weight="700" fill="#22313F">Common capability levels in twin products (for reference)</text>
+  <text x="450" y="58" text-anchor="middle" font-size="5.3" fill="#566573">Arranged from shallow to deep coverage. A definition of the levels only, not a ranking of vendors.</text>
+
+  <!-- ① 监视 -->
+  <rect x="60" y="300" width="190" height="110" rx="10" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
+  <text x="155" y="330" text-anchor="middle" font-size="15.0" font-weight="700" fill="#5D6D7E">1. Monitor</text>
+  <text x="155" y="356" text-anchor="middle" font-size="7.2" fill="#566573">Live data acquisition and display</text>
+  <text x="155" y="376" text-anchor="middle" font-size="12.0" fill="#909497">SCADA, realtime database</text>
+  <text x="155" y="396" text-anchor="middle" font-size="8.2" fill="#909497">3D visualisation</text>
+
+  <!-- ② 分析 -->
+  <rect x="280" y="250" width="190" height="160" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
+  <text x="375" y="280" text-anchor="middle" font-size="15.0" font-weight="700" fill="#2E8B6E">2. Analyse</text>
+  <text x="375" y="306" text-anchor="middle" font-size="11.3" fill="#566573">Trends, anomalies, diagnosis</text>
+  <text x="375" y="326" text-anchor="middle" font-size="12.0" fill="#566573">What-if rehearsal</text>
+  <text x="375" y="352" text-anchor="middle" font-size="8.2" fill="#909497">Needs a data base and context</text>
+
+  <!-- ③ 优化 -->
+  <rect x="500" y="200" width="190" height="210" rx="10" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+  <text x="595" y="230" text-anchor="middle" font-size="13.6" font-weight="700" fill="#34618E">3. Optimise</text>
+  <text x="595" y="256" text-anchor="middle" font-size="6.6" fill="#566573">Advanced control</text>
+  <text x="595" y="276" text-anchor="middle" font-size="6.6" fill="#566573">Global dynamic optimisation</text>
+  <text x="595" y="296" text-anchor="middle" font-size="6.6" fill="#566573">Online rolling optimisation</text>
+  <text x="595" y="322" text-anchor="middle" font-size="7.3" fill="#909497">Needs a model core computable online</text>
+
+  <!-- ④ 自主 -->
+  <rect x="720" y="140" width="150" height="270" rx="10" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
+  <text x="795" y="170" text-anchor="middle" font-size="13.6" font-weight="700" fill="#D35400">4. Autonomy</text>
+  <text x="795" y="196" text-anchor="middle" font-size="6.6" fill="#566573">Closed-loop execution</text>
+  <text x="795" y="216" text-anchor="middle" font-size="6.6" fill="#566573">Autonomous operation</text>
+  <text x="795" y="248" text-anchor="middle" font-size="12.0" fill="#909497">Examples:</text>
+  <text x="795" y="268" text-anchor="middle" font-size="12" fill="#909497">AOP · IA2IA</text>
+  <text x="795" y="288" text-anchor="middle" font-size="12.0" fill="#909497">products such as AutonomyX</text>
+
+  <!-- 上行虚线箭头 -->
+  <line x1="120" y1="290" x2="770" y2="128" stroke="#909497" stroke-width="2" stroke-dasharray="8,6" marker-end="url(#up)"/>
+  <text x="430" y="176" text-anchor="middle" font-size="9.2" font-weight="700" fill="#5D6D7E" transform="rotate(-15 430 176)">Coverage, shallow to deep</text>
+
+  <text x="450" y="440" text-anchor="middle" font-size="5.0" fill="#566573">The four levels are a common way of dividing the capability range of a product. Level 4 covers products whose vendors publicly speak of autonomous operation.</text>
+</svg>

@@ -1,0 +1,57 @@
+# Figures
+
+The 54 figures in this book were drawn once, in Chinese, as editable SVG.
+Each is reproduced here with English labels.
+
+- `*.png` — the version the book links to. PNG is used rather than SVG
+  because an SVG rendered inline does not carry its own fonts: a reader
+  without a CJK font installed would see empty boxes where the Chinese
+  labels are. The PNG is already rasterised, so it renders identically
+  everywhere.
+- `svg/*.svg` — the editable sources, with English labels applied and the
+  font stack changed to a Latin one.
+
+## Naming
+
+Figures are named by the part of the book they belong to and their original
+number in that part:
+
+| Prefix | Part |
+|---|---|
+| `core-` | Chapter 1 |
+| `foundations-` | Chapter 2 |
+| `industry-` | Chapter 3 |
+| `twins-` | Chapters 4–8 (the technical line) |
+| `micro-` | Chapter 9 |
+| `worldmodels-` | Chapter 10 |
+| `worldview-` | Chapter 11 |
+| `worldview2-` | Chapter 12 |
+| `worldview3-` | Chapter 13 |
+| `futures-` | Chapter 14 |
+| `special-` | Chapter 15 |
+| `guide-` | The preface |
+
+## Labels
+
+Every label in the English figures is listed in
+[`../build/figure-labels.txt`](../build/figure-labels.txt) as
+`Chinese label||English label`, with per-figure overrides in
+[`../build/figure-label-overrides.txt`](../build/figure-label-overrides.txt)
+as `figure||Chinese label||English label`. The overrides exist because
+English is roughly twice as wide as Chinese for the same content, so a label
+that fits in one figure may not fit in another.
+
+## Regenerating
+
+```
+python3 build/make_figures.py
+```
+
+The script reads the Chinese SVG sources, replaces every label found in
+`build/fig_map.txt` with its English rendering, applies any per-figure
+overrides from `build/fig_map_ovr.txt`, and re-renders the PNG.
+
+`TRANSLATION-WORKLIST.md` lists every label that still needs an English
+rendering, grouped by figure. Adding a line to the map and re-running the
+script resolves it. The labels that are still Chinese in the PNGs are visible
+as such; they are not silently dropped.

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this book, please cite it as below."
+title: "Process Digital Twins: What They Are, How They Break, and What It Costs to Build Them"
+abstract: >-
+  A practitioner book in fifteen chapters on process digital twins, written
+  from twenty years in the chemical industry. Originally serialised in
+  Chinese on WeChat; this repository is the continuous English edition.
+type: book
+version: 0.1.0
+date-released: "2026-01-01"
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/OWNER/REPO"
+url: "https://github.com/OWNER/REPO"
+keywords:
+  - digital twin
+  - process simulation
+  - chemical engineering
+  - mechanistic modelling
+  - industrial software
+  - model predictive control
+  - reinforcement learning
+  - world models
+authors:
+  - family-names: "AUTHOR"
+    given-names: "NAME"

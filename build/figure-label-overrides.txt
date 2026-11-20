@@ -1,0 +1,1227 @@
+guide-01||机理技术||Mechanistic
+guide-01||数据技术||Data Tech.
+guide-01||数据建模||Modelling
+guide-01||量子化学||Quantum Chem.
+guide-01||动力学三传||Kinetics
+guide-01||微观孪生||Micro-Twins
+guide-01||真实与生态||Truth & Ecology
+guide-01||涌现与有机性||Emergence
+guide-01||统计的宪法||The Constitution
+guide-01||未来篇||Three Futures
+guide-01||特别篇||If N-S Solved
+core-01||三条技术脉络的合流||Three technical strands converge
+core-01||过程控制 · 过程仿真 · 实时数据 → 21 世纪初交汇成“活体”孪生||Process control . Process simulation . Live data, converging into a living twin
+core-01||地层一 · 过程控制（闭环的胚）||Stratum 1 . Process control (the control germ)
+core-01||地层二 · 过程仿真（会算的脑）||Stratum 2 . Process simulation (the computing brain)
+core-01||地层三 · 实时数据（会感知的神经）||Stratum 3 . Live data (the sensing nerves)
+core-01||“活着的”虚拟镜像||A living virtual mirror
+core-01||数据够密 · 算力够强||Data dense enough . compute strong enough
+core-01||模型够准且够快||Model accurate enough, and fast enough
+core-02||仿真 vs 孪生：耦合方向之辨||Simulation vs twin: the direction of coupling
+core-02||虚拟仿真（“影子”）||Virtual simulation (a shadow)
+core-02||装置 / 图纸||Plant / drawings
+core-02||虚拟模型||Virtual model
+core-02||设计 / 推演||Design / what-if
+core-02||只读 · 单向||Read-only . one-way
+core-02||事前 · 离线 · 设计期||Beforehand . offline . design phase
+core-02||装置变了，模型不自动跟||If the plant changes, the model does not follow
+core-02||精度优先，可重、可理想化||Accuracy first; heavy and idealised are fine
+core-02||工艺数字孪生（“活体”）||Process digital twin (alive)
+core-02||运行中的装置||The running plant
+core-02||虚拟镜像||Virtual mirror
+core-02||实时 · 在线可算||Real time . computable online
+core-02||感知 · 同步||Sense . synchronise
+core-02||反控 · 优化||Control back . optimise
+core-02||事中 · 实时 · 运行期||During operation . real time . running phase
+core-02||读写 · 双向闭环||Read/write . bidirectional loop
+core-02||精度与实时性兼顾||Accuracy and real time, both
+core-02||一句话：仿真是“设计期的沙盘推演”，孪生是“运行期的活体镜像”||In one line: simulation is the sandbox of design time; a twin is the living mirror of running time
+core-02||孪生 = 仿真模型内核 + 实时数据血脉 + 双向闭环 + 在线可计算||Twin = simulation model core + live-data bloodline + bidirectional loop + online computability
+core-03||工艺数字孪生的四层软件架构||The four-layer software architecture of a process digital twin
+core-03||数据 ↑||Data up
+core-03||指令 ↓||Commands down
+core-03||可视化与交互层（脸面）||Visualisation and interaction (the face)
+core-03||Unity / Unreal · 3D 场景 · 仪表盘 · 报告||Unity / Unreal . 3D scenes . dashboards . reports
+core-03||把模型状态与决策结果转译成人可读的界面||Turns model state and decisions into an interface a person can read
+core-03||核心计算与模型层（大脑）· 价值核心，须在线可计算||Core compute and model layer (the brain) . where the value is . must be computable online
+core-03||仿真/机理平台（Aspen Plus · gPROMS）· 离散事件仿真（Simio · AnyLogic）||Simulation and mechanistic platforms (Aspen Plus . gPROMS) . discrete-event (Simio . AnyLogic)
+core-03||AI 框架（XGBoost · LSTM）· 多物理场语言（Modelica）· 机理-数据融合引擎||AI frameworks (XGBoost . LSTM) . multiphysics languages (Modelica) . mechanism-data fusion engine
+core-03||数据交互与集成层（神经）||Data interaction and integration (the nerves)
+core-03||协议：OPC UA · MQTT ｜ 中间件：InfluxDB · Kafka · Redis ｜ 打通 ERP / MES||Protocols: OPC UA . MQTT | Middleware: InfluxDB . Kafka . Redis | ERP and MES integration
+core-03||采集 · 传输 · 清洗 · 存储 · 系统集成||Acquire . transmit . clean . store . integrate
+core-03||物理设备层（身体）||Physical equipment layer (the body)
+core-03||传感器 · PLC · DCS · 执行器||Sensors . PLC . DCS . actuators
+core-03||与物理世界唯一的物理接口：采集数据 · 执行指令||The only physical interface to the plant: acquire data . execute commands
+core-04||多尺度金字塔：微观机理 → 工业尺度（离线固化 / 在线求解）||The multi-scale pyramid: microscopic mechanism to industrial scale (frozen offline / solved online)
+core-04||工艺孪生（应用层）||Process twin (application layer)
+core-04||“装置运行得如何？如何优化？”||How is the plant running, and how should it be optimised?
+core-04||反应动力学（传递层）||Reaction kinetics (translation layer)
+core-04||“给定工况，反应有多快？”||At these conditions, how fast is the reaction?
+core-04||量子化学（探源层）||Quantum chemistry (source layer)
+core-04||“反应为何能发生？极限效率多少？”||Why can the reaction happen at all, and what limits the efficiency?
+core-04||在线（实时）↑ ／ 离线（设计期）↓||Online (real time) up / offline (design phase) down
+core-04||降维放大 → 工业尺度||Reduce dimension, then upscale to industrial scale
+core-04||① 离线固化||1. Freeze offline
+core-04||集总 → 参数化动力学||Lump into parametric kinetics
+core-04||② 在线紧凑求解||2. Solve the compact model online
+core-04||集总 ODE · 毫秒级||Lumped ODE . millisecond scale
+core-04||③ 在线参数辨识||3. Identify parameters online
+core-04||实测校准 · 贴住现实||Calibrate against measurements . stay on reality
+core-05||让孪生更准：五位一体的持续咬合||Making a twin more accurate: five parts, continuously meshed
+core-05||虚实一致性||Twin fidelity
+core-05||持续咬合 · 长期监测||Continuously meshed . monitored over time
+core-05||机理+数据+多物理场||Mechanism + data + multiphysics
+core-05||传感·软测量·治理||Sensing . soft sensors . governance
+core-05||在线辨识·状态估计||Online identification . state estimation
+core-05||边缘-云·实时求解||Edge and cloud . real-time solvers
+core-06||工艺数字孪生的未来：五个方向||The future of process digital twins: five directions
+core-06||“今生”之后||After the present
+core-06||单装置→全厂→供应链||Unit -> plant -> supply chain
+core-06||辅助→人在回路→自主||Assist -> human in the loop -> autonomous
+core-06||机理+数据深度融合||Mechanism and data deeply fused
+core-06||数字主线+孪生工厂||Digital thread + twin factory
+core-06||看见→预见→干预→自演化||See -> anticipate -> intervene -> self-evolve
+core-07||实时与精度的化解：离线精算 × 在线快算 × 数据校正||Resolving real time against accuracy: offline precision x online speed x data correction
+core-07||实时性靠在线快模型；准确性靠“模型 + 数据校正 + 后台精算”的组合||Real time comes from the fast online model; accuracy comes from model + data correction + background refinement
+core-07||运行中的装置||The running plant
+core-07||在线核心（毫秒~秒级）||Online core (millisecond to second)
+core-07||紧凑快模型||Compact fast model
+core-07||代理 / 降阶 / 集总 ODE||Surrogate / ROM / lumped ODE
+core-07||传感器 · 毫秒级||Sensors . millisecond
+core-07||状态估计 · 数据同化||State estimation . data assimilation
+core-07||卡尔曼 / 粒子滤波 / 软测量||Kalman / particle filter / soft sensor
+core-07||离线 · 后台环（分钟~小时级）||Offline . background loop (minute to hour)
+core-07||高保真模型||High-fidelity model
+core-07||详细机理 / CFD / 全物理||Detailed mechanism / CFD / full physics
+core-07||参数辨识 · 校准||Parameter identification . calibration
+core-07||夜间 / 云端精算||Nightly / cloud refinement
+core-07||感知 · 同步||Sense . synchronise
+core-07||决策 · 反控（秒级）||Decide . control back (seconds)
+core-07||校正 · 拉回||Correct . pull back
+core-07||定期喂回 / 校准||Fed back and calibrated periodically
+core-07||实时性 = 在线快模型 ｜ 准确性 = 模型 + 实时数据校正 + 后台精算兜底 ｜ 输出 = 决策级精度（带可信度）||Real time = the fast online model | Accuracy = model + live-data correction + background refinement | Output = decision-grade accuracy, with a confidence
+core-02||只读 · 单向||Read-only, one-way
+core-02||实时 · 在线可算||Real time . online
+core-02||感知 · 同步||Sense . sync
+core-03||核心计算与模型层（大脑）· 价值核心，须在线可计算||Core compute and model layer (the brain) . must be computable online
+core-07||决策 · 反控（秒级）||Decide . control back (s)
+core-07||定期喂回 / 校准||Fed back . calibrated
+core-07||状态估计 · 数据同化||State estimation . data fusion
+core-05||机理+数据+多物理场||Mechanism+data
+core-05||传感·软测量·治理||Sensing+soft
+core-05||在线辨识·状态估计||ID+state est.
+core-05||边缘-云·实时求解||Edge+cloud
+core-05||twin fidelity||how closely it tracks the plant
+foundations-01||孪生的基本单元：四位一体与粒度谱||The basic unit of a twin: the four-part atom and the granularity spectrum
+foundations-01||基本单元||Basic unit
+foundations-01||四位一体||The four-part unit
+foundations-01||实物对象||Physical object
+foundations-01||数据通道||Data channel
+foundations-01||同步机制||Synchronisation
+foundations-01||有物无模＝影子||Object, no model = shadow
+foundations-01||有模无物＝仿真||Model, no object = simulation
+foundations-01||有物有模无数据＝标本||Object and model, no data = specimen
+foundations-01||有数据无同步＝录像||Data, no sync = recording
+foundations-01||AAS 资产管理壳||AAS, the Asset Administration Shell
+foundations-01||设备级基本单元的标准化容器||A standardised container for the equipment-level basic unit
+foundations-01||测点·漂移||Point . drift
+foundations-01||部件/设备·模型||Part or equipment . model
+foundations-01||装置·耦合||Unit . coupling
+foundations-01||工厂·边界||Plant . boundary
+foundations-01||供应链·主权||Supply chain . sovereignty
+foundations-01||粒度谱：测点 → 部件 → 设备 → 单元/装置 → 工厂 → 供应链（每层失效模式不同）||Granularity: point -> part -> equipment -> unit -> plant -> supply chain. Each level fails differently.
+foundations-02||时间从哪来：热力学是动力学的渐近态||Where time comes from: thermodynamics as the asymptote of kinetics
+foundations-02||时间 t →||Time t ->
+foundations-02||速||Rate
+foundations-02||率||
+foundations-02||正向速率（趋近平衡衰减）||Forward rate (decays towards equilibrium)
+foundations-02||逆向速率（相向上升）||Reverse rate (rises the other way)
+foundations-02||细致平衡点（正=逆，t→∞）||Detailed balance (forward = reverse, t -> infinity)
+foundations-02||热力学的世界（无时间）||The thermodynamic world (no time)
+foundations-02||只问"往哪去、停在哪"||Asks only where it goes and where it stops
+foundations-02||＝稳态仿真的家（t→∞ 渐近点）||= the home of steady-state simulation
+foundations-02||动力学的世界（有时间）||The kinetic world (with time)
+foundations-02||回答"多快到、走哪条路"||Answers how fast, and by which route
+foundations-02||＝动态仿真与孪生的实时轴||= the real-time axis of dynamic simulation and twins
+foundations-02||TST＝两者之间的分号||TST = the semicolon between them
+foundations-02||用平衡态货币给过垒定价，按时间计数穿越||Prices the barrier in equilibrium currency, then counts the crossings per unit time
+foundations-02||稳态仿真活在无时间的世界；孪生被锁进动力学的时间轴——"实时-精度顶牛"的物理根源||Steady-state simulation lives in a world without time; a twin is locked to the kinetic time axis. This is the physical root of real time against accuracy.
+foundations-03||化工工艺地基清单：已覆盖 · 未展开 · 未触||The foundation list of chemical process technology: covered, named only, untouched
+foundations-03||已覆盖（系列五块）||Covered (five blocks, one chapter each)
+foundations-03||① 量子化学（补篇二）||1. Quantum chemistry (Ch. 7)
+foundations-03||② 反应动力学（补篇三）||2. Reaction kinetics (Ch. 8)
+foundations-03||③ 化学热力学（双璧·上）||3. Chemical thermodynamics (Ch. 4)
+foundations-03||④ 传递过程（补篇三）||4. Transport processes (Ch. 8)
+foundations-03||⑤ 流体力学（思辨篇III）||5. Fluid mechanics (Ch. 13)
+foundations-03||＋ 数据技术 / 数据建模 /||+ Data technology / data modelling /
+foundations-03||控制与计算（系列主线）||control and compute, throughout the book
+foundations-03||这半壁江山已各有专篇||Every one of these has a chapter of its own
+foundations-03||未系统展开（五块基础）||Named but not expanded (five foundations)
+foundations-03||① 分离工程（40–50% 能耗）||1. Separation engineering (40-50% of the energy)
+foundations-03||② 过程系统工程 PSE/pinch||2. Process systems engineering (PSE, pinch)
+foundations-03||③ 过程安全 HAZOP/LOPA/SIL||3. Process safety (HAZOP, LOPA, SIL)
+foundations-03||④ 颗粒粉体与结晶（DEM/CNT）||4. Powders, granules, crystallisation (DEM, CNT)
+foundations-03||⑤ 测量与分析化学 PAT||5. Measurement and analytical chemistry (PAT)
+foundations-03||能耗孪生·群体孪生·安全孪生·||Energy twins, plant twins, safety twins,
+foundations-03||离散孪生·软测量物理的母体||discrete twins; the physical basis of soft sensing
+foundations-03||未触的七个领域||Seven domains not yet touched
+foundations-03||① 电化学（Butler-Volmer）||1. Electrochemistry (Butler-Volmer)
+foundations-03||② 辐射传热与光谱||2. Radiative heat transfer and spectroscopy
+foundations-03||③ 多相流（流化/鼓泡）||3. Multiphase flow (fluidised, bubbled)
+foundations-03||④ 非牛顿流变||4. Non-Newtonian rheology
+foundations-03||⑤ 生物化工（酶/发酵）||5. Bioprocessing (enzymes, fermentation)
+foundations-03||⑥ 固体力学/振动||6. Solid mechanics and vibration
+foundations-03||⑦ 多孔介质（Darcy 1856）||7. Porous media (Darcy, 1856)
+foundations-03||能源·材料·生物·装备·资源||Energy, materials, biology, equipment, resources
+foundations-03||五套方言，一部语法||Five dialects, one grammar
+foundations-03||地基清单 ＝ 下一个五年的投资地图：每一块空地都是立项机会||The foundation list is the investment map for the next five years. Every empty plot is a project waiting to be started.
+foundations-02||细致平衡点（正=逆，t→∞）||Detailed balance (t -> infinity)
+foundations-02||用平衡态货币给过垒定价，按时间计数穿越||Prices the barrier, then counts crossings per unit time
+foundations-02||正向速率（趋近平衡衰减）||Forward rate (decays to equilibrium)
+foundations-02||逆向速率（相向上升）||Reverse rate (rises the other way)
+foundations-01||设备级基本单元的标准化容器||A standard container for the equipment-level unit
+foundations-01||部件/设备·模型||Part or equip . model
+foundations-01||供应链·主权||Chain . sovereignty
+foundations-01||工厂·边界||Plant . bounds
+foundations-03||能源·材料·生物·装备·资源||Energy, materials, bio, equipment, resources
+industry-01||海外主要厂商 × 主要产品层||Overseas vendors x major product layers
+industry-01||厂商||Vendor
+industry-01||控制||Control
+industry-01||仿真 · 模型||Simulation . model
+industry-01||AI · 自主化||AI . autonomy
+industry-01||UniSim 动态仿真||UniSim dynamic simulation
+industry-01||AspenTech（控股）||AspenTech (controlled)
+industry-01||K-Spice 动态模拟||K-Spice dynamic simulation
+industry-01||数字孪生平台||Digital twin platform
+industry-01||E3D 三维设计||E3D 3D design
+industry-01||明确不碰控制||explicitly no control
+industry-01||明确不建模型||explicitly no model
+industry-01||Seeq 时序分析||Seeq time-series analytics
+industry-01||格内为该产品层下的代表产品　·　据各企业官网公开资料（2026.09）　·　空格＝该层无公开对应产品||Each cell lists a representative product in that layer. From vendor websites (2026.09). A blank cell means no publicly listed product in that layer.
+industry-01||海外厂商统一以钢蓝色标注　·　格内产品名据各企业官网　·　"控股 / 全资"等归属关系见并购谱系（图 2）||Overseas vendors in steel blue. Product names from vendor sites. Ownership relationships are set out in the acquisition lineage (Fig. 2).
+industry-02||并购谱系：技术资产的归属流转||Acquisition lineage: how technical assets changed hands
+industry-02||SimSci（仿真鼻祖）||SimSci (the simulation pioneer)
+industry-02||约 1998||c. 1998
+industry-02||施耐德||Schneider
+industry-02||2023 全资||wholly owned, 2023
+industry-02||OSIsoft（实时数据库）||OSIsoft (the realtime database pioneer)
+industry-02||2021 约 50 亿美元||2021, about $5bn
+industry-02||PSE（严格机理）||PSE (strictly mechanistic)
+industry-02||2019 收购||acquired 2019
+industry-02||流程模拟||Process simulation
+industry-02||2025 控股||majority stake, 2025
+industry-02||鸿鹄||Honghu
+industry-02||圣泰 SimTech||SimTech
+industry-02||康吉森股份||Kangjisen
+industry-02||旗下（SIS 起家）||a subsidiary (began in SIS)
+industry-02||Wonderware 等||Wonderware and others
+industry-02||经手||handled by
+industry-02||传承品牌||heritage brands
+industry-02||左＝原属 / 中间＝经手 / 右＝今属　·　据公开报道（见参考资料）　·　金额为报道口径　·　2026.09||Left = original owner, middle = intermediaries, right = current owner. From public reporting (see references). Amounts as reported. 2026.09
+industry-02||钢蓝＝海外 · 橙＝中国　·　"今属"以浅色底强调　·　全部为公开报道事实，不含作者评价||Steel blue = overseas, orange = China. The current owner is highlighted. Public reporting only; no author assessment.
+industry-03||中国主要厂商 × 主要产品层||Chinese vendors x major product layers
+industry-03||厂商||Vendor
+industry-03||控制||Control
+industry-03||仿真 · 模型||Simulation . model
+industry-03||AI · 自主化||AI . autonomy
+industry-03||中控 SUPCON||Supcon
+industry-03||APEX 流程模拟||APEX process simulation
+industry-03||圣泰 SimTech||SimTech
+industry-03||康吉森 SIS||Kangjisen SIS
+industry-03||鸿鹄 Simulator||Honghu Simulator
+industry-03||蓝卓||Lanzhuo
+industry-03||石化盈科||PetroYingke
+industry-03||ProMACE 石化智云||ProMACE
+industry-03||昆仑数智||Kunlun Digit
+industry-03||梦想云||Dream Cloud
+industry-03||雪浪云||Xuelang Cloud
+industry-03||雪浪 OS||SnowWave OS
+industry-03||华为||Huawei
+industry-03||工业软件云||Industrial software cloud
+industry-03||盘古大模型||Pangu model
+industry-03||阿里||Alibaba
+industry-03||和利时||HollySys
+industry-03||力控 / 亚控||Leadsoft / AsiaControls
+industry-03||实时数据库||Realtime database
+industry-03||安世亚太||安世亚太
+industry-03||卡奥斯 / 树根||COSMOPlat / Rootcloud
+industry-03||双跨平台||cross-sector platforms
+industry-03||格内为该产品层下的代表产品　·　据各企业官网 / 公开报道（2026.09）　·　空格＝该层无公开对应产品||Each cell lists a representative product in that layer. From vendor sites and public reporting (2026.09). A blank cell means no publicly listed product in that layer.
+industry-03||中国厂商统一以橙色标注　·　格内产品名据各企业官网 / 公开报道　·　"康吉森 SIS"指母公司康吉森股份的安全控制系统||Chinese vendors in orange. Product names from vendor sites and public reporting. "Kangjisen SIS" means the safety control system of the parent company.
+industry-04||孪生产品常见能力层级（概念参考）||Common capability levels in twin products (for reference)
+industry-04||① 监视||1. Monitor
+industry-04||实时数据采集与展示||Live data acquisition and display
+industry-04||SCADA · 实时数据库||SCADA, realtime database
+industry-04||三维可视化||3D visualisation
+industry-04||② 分析||2. Analyse
+industry-04||趋势 · 异常 · 诊断||Trends, anomalies, diagnosis
+industry-04||what-if 推演||What-if rehearsal
+industry-04||需数据底座与上下文||Needs a data base and context
+industry-04||③ 优化||3. Optimise
+industry-04||先进控制||Advanced control
+industry-04||全局动态优化||Global dynamic optimisation
+industry-04||在线滚动寻优||Online rolling optimisation
+industry-04||需在线可算的模型内核||Needs a model core computable online
+industry-04||④ 自主||4. Autonomy
+industry-04||闭环执行||Closed-loop execution
+industry-04||自主运行||Autonomous operation
+industry-04||代表（示例）：||Examples:
+industry-04||AutonomyX 类产品||products such as AutonomyX
+industry-04||覆盖能力由浅到深||Coverage, shallow to deep
+industry-04||按产品覆盖能力由浅到深排列　·　仅为层级定义　·　非厂商排序，不点名落位||Arranged from shallow to deep coverage. A definition of the levels only, not a ranking of vendors.
+industry-04||四层级为产品能力范围的常见划分；"④ 自主"指厂商对外使用"自主运行 / 自主化"口径的同类产品||The four levels are a common way of dividing the capability range of a product. Level 4 covers products whose vendors publicly speak of autonomous operation.
+industry-01||海外厂商统一以钢蓝色标注　·　格内产品名据各企业官网　·　“控股 / 全资”等归属关系见并购谱系（图 2）||Overseas vendors in steel blue. Product names from vendor sites. Ownership relationships are set out in the acquisition lineage (Fig. 2).
+industry-02||钢蓝＝海外 · 橙＝中国　·　“今属”以浅色底强调　·　全部为公开报道事实，不含作者评价||Steel blue = overseas, orange = China. The current owner is highlighted. Public reporting only; no author assessment.
+industry-03||中国厂商统一以橙色标注　·　格内产品名据各企业官网 / 公开报道　·　“康吉森 SIS”指母公司康吉森股份的安全控制系统||Chinese vendors in orange. Product names from vendor sites and public reporting. "Kangjisen SIS" means the safety control system of the parent company.
+industry-04||四层级为产品能力范围的常见划分；“④ 自主”指厂商对外使用“自主运行 / 自主化”口径的同类产品||The four levels are a common way of dividing the capability range of a product. Level 4 covers products whose vendors publicly speak of autonomous operation.
+twins-01||机理技术栈：从物理定律到在线可算||The mechanistic technology stack: from physical law to online computability
+twins-01||地基：热力学 ＋ 动力学||Foundation: thermodynamics + kinetics
+twins-01||状态方程 SRK(1972)·PR(1976)　|　活度系数 Wilson(1964)·NRTL(1968)·UNIFAC(1975)　|　微观机理集总||EOS: SRK (1972), PR (1976) | Activity coefficients: Wilson (1964), NRTL (1968), UNIFAC (1975) | Lumping of microscopic mechanism
+twins-01||选错热力学方法，全流程白算||Get the thermodynamic method wrong and the whole flowsheet is wasted
+twins-01||单元模型库：塔 · 反应器 · 换热器 · 机泵||Unit model library: columns, reactors, exchangers, pumps
+twins-01||守恒律（质量/能量/动量）＋ 传递与速率方程 → 可复用模块||Conservation laws (mass, energy, momentum) + transport and rate equations -> reusable modules
+twins-01||模型资产：时间堆出来的护城河||Model assets: a moat built out of time
+twins-01||全流程求解：两条路线||Whole-plant solving: two routes
+twins-01||序贯模块法 SM||Sequential modular (SM)
+twins-01||PRO/II · Aspen Plus｜稳态核算||PRO/II, Aspen Plus | steady-state
+twins-01||联立方程法 EO||Equation-oriented (EO)
+twins-01||SPEEDUP→gPROMS · 中控 APEX｜动态·优化·在线||SPEEDUP->gPROMS, Supcon APEX | dynamic, optimisation, online
+twins-01||在线化四件套 → 实时环||Four pieces of kit for going online -> the real-time loop
+twins-01||＋ 可信工程：敏感性分析 · 不确定性量化 UQ · 验证与确认 V&V||+ Trustworthy engineering: sensitivity analysis, UQ, V&V
+twins-01||顶牛点：高保真 vs 实时 → 神经算子（DeepONet 2021 · FNO 2020）||The hard point: high fidelity against real time -> neural operators (DeepONet 2021, FNO 2020)
+twins-01||机理技术管"算得准、敢外推"——数据技术管"跟得上"，见下篇||Mechanistic technology makes it compute accurately and extrapolate; data technology makes it keep up. See the next chapter.
+twins-01||① 降阶/代理 ROM　② 在线参数辨识　③ 数据整定 Reconciliation　④ RTO + MPC||1. ROM / surrogate   2. Online parameter identification   3. Data reconciliation   4. RTO + MPC
+twins-02||机理模型在线化流水线||The pipeline that brings a mechanistic model online
+twins-02||离线重模型 → 在线轻模型 → 闭环执行；所有"优化级"孪生的共同骨架||Offline heavy model -> online light model -> closed-loop execution. The backbone of every optimisation-grade twin.
+twins-02||离线高保真||Offline high fidelity
+twins-02||全机理 / CFD 级||Full mechanism or CFD class
+twins-02||跑千个工况建数据集||Run a thousand conditions to build the data set
+twins-02||慢、重、准||Slow, heavy, accurate
+twins-02||① 降阶代理||1. Reduced-order surrogate
+twins-02||响应面 / Kriging / NN||Response surface / Kriging / neural net
+twins-02||毫秒级前向计算||Millisecond forward pass
+twins-02||精度损失可控||Controllable loss of accuracy
+twins-02||②③ 整定＋辨识||2 and 3. Reconcile, then identify
+twins-02||数据整定：守恒约束下||Data reconciliation: under conservation constraints
+twins-02||校正测量（先整定）||Corrects the measurements (reconcile first)
+twins-02||在线参数辨识：||Online parameter identification:
+twins-02||更新活性系数等（后辨识）||Updates activity coefficients and the rest (identify second)
+twins-02||让轻模型始终贴住现实||Keeps the light model on reality
+twins-02||RTO：经济目标寻优||RTO: economic objective optimisation
+twins-02||定最优操作点||Sets the optimal operating point
+twins-02||MPC：约束内滚动优化||MPC: rolling optimisation within constraints
+twins-02||翻译成阀门动作||Translated into valve actions
+twins-02||物理装置||The physical plant
+twins-02||实时数据 ↑　指令 ↓||Live data up, commands down
+twins-02||指令 ↓||Commands down
+twins-02||实时数据 ↑（喂回整定与辨识）||Live data up (fed back for reconciliation and identification)
+twins-02||实时性由轻模型保证，准确性由"整定＋辨识"兜底，价值由 RTO/MPC 闭环兑现||Real time is guaranteed by the light model, accuracy is backstopped by reconciliation and identification, value is delivered by the RTO/MPC loop
+twins-03||两种求解哲学：序贯模块 vs 联立方程||Two solving philosophies: sequential modular against equation-oriented
+twins-03||序贯模块法 SM||Sequential modular (SM)
+twins-03||按物流拓扑，逐单元迭代||Iterate unit by unit along the stream topology
+twins-03||混合器||Mixer
+twins-03||反应器||Reactor
+twins-03||精馏塔||Column
+twins-03||循环回路：撕裂流股，迭代至收敛||Recycle loop: tear the stream, iterate to convergence
+twins-03||✓ 好上手 · 误差定位到单元 · 稳健||easy to pick up, errors locate to a unit, robust
+twins-03||✗ 回路慢 · 动态弱 · 优化低效||slow with recycles, weak on dynamics, poor for optimisation
+twins-03||代表：PRO/II · Aspen Plus||Examples: PRO/II, Aspen Plus
+twins-03||主战场：设计期稳态核算||Home ground: steady-state design studies
+twins-03||工程师思维：像开装置一样算||The engineer's way of thinking: compute it like running the plant
+twins-03||联立方程法 EO||Equation-oriented (EO)
+twins-03||全方程组，一把联立求解||One equation system, solved as one
+twins-03||数万～数十万方程 · 巨型稀疏系统||Tens of thousands to hundreds of thousands of equations, a huge sparse system
+twins-03||牛顿类方法 · 一次收敛||Newton-type methods, one convergence
+twins-03||✓ 动态/优化/参数估计同框架||dynamics, optimisation and parameter estimation in one framework
+twins-03||✗ 初值门槛高 · 不收敛难排查||hard initial values, hard to debug a failure to converge
+twins-03||代表：SPEEDUP→gPROMS · 中控 APEX||Examples: SPEEDUP->gPROMS, Supcon APEX
+twins-03||主战场：运行期动态、优化、在线||Home ground: running-phase dynamics, optimisation, online
+twins-03||数学家思维：像解方程一样算||The mathematician's way of thinking: solve it like an equation
+twins-03||分工而非替代：设计期稳态以序贯为主，运行期动态与在线向联立倾斜——孪生要"活"，联立升温||Division of labour, not replacement: sequential leads in steady-state design, equation-oriented takes the running phase. A twin has to be alive, and that is why EO is heating up.
+twins-01||＋ 可信工程：敏感性分析 · 不确定性量化 UQ · 验证与确认 V&amp;V||+ Trustworthy engineering: sensitivity analysis, UQ, V&V
+twins-04||数据技术栈五层：从物理世界到模型决策||The five layers of the data technology stack: from the physical world to model decisions
+twins-04||孪生项目的工作量：七成在数据，三成在模型||On a twin project, seven tenths of the work is data and three tenths is model
+twins-04||L1 采集接入：DCS/PLC/传感器 → historian / OPC UA / MQTT / 边缘||L1 Acquisition and access: DCS, PLC, sensors -> historian, OPC UA, MQTT, edge
+twins-04||关键坑：时间同步与对齐（错拍的数据算出"假不平衡"）||The trap: time synchronisation and alignment. Mismatched clocks compute a false imbalance
+twins-04||高频就地预处理，低频特征再上云||Preprocess high-frequency data on site, send low-frequency features to the cloud
+twins-04||L2 存储传输：时序库 · 数据湖 · 消息队列 · 边缘-云分工||L2 Storage and transport: time-series stores, data lakes, message queues, edge and cloud division of labour
+twins-04||旋转门压缩 SDT（OSIsoft PI）：慢变抽稀、拐点全留、误差锁进死区||Swinging-door compression (OSIsoft PI): slow signals thinned, turning points kept, error locked inside the deadband
+twins-04||压缩参数是业务决策——死区设大了，缓慢漂移会被滤掉||The compression parameters are a business decision. A large deadband filters out slow drift
+twins-04||L3 治理与语义（主战场）||L3 Governance and semantics (the main battleground)
+twins-04||质量：缺失/异常/漂移——"标记优于删除"　|　主数据：位号·单位·量纲一致||Quality: missing, abnormal, drift. Mark rather than delete. | Master data: tag, unit and dimension consistency
+twins-04||上下文化：P&ID 位号 × 时序测点 × 工单设备 → 知识网络（找得到、看得懂）||Contextualisation: P&ID tag x time-series point x work-order equipment -> a knowledge network (findable, understandable)
+twins-04||UNS 统一命名空间（蓝卓 Open supOS）· 数据空间 Catena-X||UNS unified namespace (Lanzhuo Open supOS), and the Catena-X data space
+twins-04||L4 信息提取：软测量 · 状态估计 · 工况识别||L4 Information extraction: soft sensors, state estimation, condition recognition
+twins-04||软测量：易测估难测｜状态估计：卡尔曼滤波（1960）= 模型预测 × 测量校正||Soft sensor: estimate the hard from the easy. State estimation: Kalman filtering (1960) = model prediction x measurement correction
+twins-04||工况识别：先判"什么工况"，再定"用哪个模型"||Condition recognition: first decide what condition it is, then which model to use
+twins-04||L5 模型与决策（接上篇机理技术栈）||L5 Model and decisions (continues the mechanistic stack of the previous chapter)
+twins-04||新变量：时序基础模型（TimesFM/Chronos/TPT）· LLM 语义桥（text-to-query、图纸理解）||New variables: time-series foundation models (TimesFM, Chronos, TPT), and LLM semantic bridges (text-to-query, drawing understanding)
+twins-04||数据技术管"跟得上、看得见"——机理技术管"算得准"，见上篇||Data technology makes it keep up and be visible; mechanistic technology makes it compute accurately. See the previous chapter.
+twins-05||上下文化：三源数据关联成一张知识网络||Contextualisation: three sources of data joined into one knowledge network
+twins-05||工程图纸 P&ID||Engineering drawings (P&ID)
+twins-05||位号 TE-1031||Tag TE-1031
+twins-05||设备·管线·连接关系||Equipment, lines, connections
+twins-05||时序数据库||Time-series database
+twins-05||测点 TI-1031 曲线||Curve for point TI-1031
+twins-05||秒级·带时间戳与质量位||Second by second, with timestamps and quality flags
+twins-05||工单 / 文档||Work orders and documents
+twins-05||"3#炉出口温度"检修单||Maintenance order: "3# furnace outlet temperature"
+twins-05||规程·报告·台账||Procedures, reports, logs
+twins-05||实体对齐||Entity alignment
+twins-05||＋图数据库||+ graph database
+twins-05||＋LLM 抽取||+ LLM extraction
+twins-05||知识网络||Knowledge network
+twins-05||同一物理实体：||The same physical entity:
+twins-05||位号·测点·工单·规程 全部挂接||tag, point, work order and procedure all linked
+twins-05||问"这台泵"||Ask about "this pump"
+twins-05||= 实体＋测点＋维修史||= entity + points + maintenance history
+twins-05||自然语言查询||Natural language query
+twins-05||text-to-query 直达数据||Text-to-query straight to the data
+twins-05||孪生与 AI 应用||Twin and AI applications
+twins-05||在语料就绪的网络上生长||Grow on a network whose corpus is ready
+twins-05||Agent 编排||Agent orchestration
+twins-05||查状态→跑仿真→下工单||Check state -> run simulation -> raise work order
+twins-05||数据治理管"干净"，上下文化管"找得到、看得懂"——没有索引的图书馆，不是知识资产||Governance makes data clean; contextualisation makes it findable and understandable. A library with no index is not a knowledge asset
+twins-06||旋转门压缩（SDT）：工业数据的"保鲜术"||Swinging-door compression: keeping industrial data fresh
+twins-06||OSIsoft 研发 · 应用于 PI 实时数据库（1980 年问世）· 流式压缩的工程原型||Developed by OSIsoft and applied in the PI realtime database, which appeared in 1980. The engineering prototype of streaming compression
+twins-06||时间 →||Time
+twins-06||值||Value
+twins-06||原始数据点（全部采集）||Raw data points (all acquired)
+twins-06||存档点 A||Archive point A
+twins-06||死区（门）||Deadband (the door)
+twins-06||门内 → 丢弃||Inside the door -> discard
+twins-06||超门 → 存档点 B（拐点）||Outside the door -> archive point B (a turning point)
+twins-06||存档点 C||Archive point C
+twins-06||重建曲线（绿）：||Reconstructed curve (green):
+twins-06||误差锁定在死区内||the error stays locked inside the deadband
+twins-06||● 存档点（橙）　○ 丢弃点（白）||Filled dots are archive points (orange); open dots are discarded points (white)
+twins-06||效果：慢变大幅抽稀，拐点一个不漏||Effect: slow signals are thinned hard, and no turning point is lost
+twins-06||警示：死区设大 → 缓慢漂移被滤掉||Warning: a large deadband filters out slow drift
+twins-06||压缩比可达十倍至数十倍（随死区与工况波动）——压缩参数是业务决策，不是技术默认值||Compression ratios of ten to several hundred times, depending on the deadband and on how much the process moves. The compression parameters are a business decision, not a technical default
+twins-04||上下文化：P&amp;ID 位号 × 时序测点 × 工单设备 → 知识网络（找得到、看得懂）||Contextualisation: P&amp;ID tag x time-series point x work-order equipment -> a knowledge network (findable, understandable)
+twins-05||工程图纸 P&amp;ID||Engineering drawings (P&amp;ID)
+twins-07||数据建模谱系：不用方程的建模||The data-modelling lineage: modelling without equations
+twins-07||知识来源三极中的"数据极"· 技术职能上的"大脑层"：机理解释为什么，ML 拟合是什么||The data pole of the three sources of knowledge, at the brain layer: mechanism explains why, ML fits what
+twins-07||① 特征工程||1. Feature engineering
+twins-07||温差 · 端差 · 配比||Temperature difference, approach, ratio
+twins-07||滑窗统计 · 滞后对齐||Sliding-window statistics, lag alignment
+twins-07||工况标签||Condition labels
+twins-07||灵魂工序||The vital operation
+twins-07||工艺知识进入||Process knowledge enters
+twins-07||数据模型的唯一通道||the only channel into the data model
+twins-07||好特征胜过好模型||Good features beat good models
+twins-07||② 树模型||2. Tree models
+twins-07||随机森林 · SHAP||Random forest, SHAP
+twins-07||表格数据王者||The champion of tabular data
+twins-07||质量预测（软测量）||Quality prediction (soft sensing)
+twins-07||工况分类 · 寿命估计||Condition classification, remaining life
+twins-07||先跑 XGBoost 基线||Run an XGBoost baseline first
+twins-07||深度模型须赢过它||A deep model has to beat it
+twins-07||③ 时序深度学习||3. Deep learning for sequences
+twins-07||自编码器（重构误差）||Autoencoder (reconstruction error)
+twins-07||时间结构是关键时||When the time structure is the point
+twins-07||动态软测量 · 序列预测||Dynamic soft sensing, sequence forecasting
+twins-07||无标签异常预警||Unlabelled anomaly warning
+twins-07||代价：数据量大一个量级||Cost: an order of magnitude more data
+twins-07||可解释性更弱||Weaker interpretability
+twins-07||④ 强化学习||4. Reinforcement learning
+twins-07||从"会预测"到"会决策"||From predicting to deciding
+twins-07||离线学策略，在线一次前向||Learn the policy offline, one forward pass online
+twins-07||护栏 Shielding||Shielding
+twins-07||危险动作出不了门||Dangerous actions cannot leave
+twins-07||现状：示范多、闭环少||Today: many demonstrations, few closed loops
+twins-07||试错数据从哪来？||Where does the trial-and-error data come from?
+twins-07||→ 世界模型（专篇）||-> the world model chapter
+twins-07||边界：插值之内是神器，分布之外会静默地错||Boundary: inside the interpolation range it is a tool; outside it fails silently
+twins-07||→ 永远需要机理护栏||-> a mechanism guardrail is always needed
+twins-08||RL 与 MPC：两种决策路径，一道安全门||RL and MPC: two decision paths, one safety gate
+twins-08||MPC（模型预测控制）||MPC (model predictive control)
+twins-08||每次在线求解一个优化问题：用动态模型向前滚动预测 N 步，在约束内求最优动作序列，执行第一步，下一秒重新求解||Solve an optimisation problem online each time: roll the dynamic model forward N steps, find the best action sequence within the constraints, execute the first step, solve again next second
+twins-08||在线：要模型 · 要算力 · 约束明确||Online: needs a model, needs compute, needs explicit constraints
+twins-08||优势：约束天然内置 · 工程成熟（DMC3）||Strengths: constraints built in, mature in practice (DMC3)
+twins-08||RL（强化学习）＋ 护栏||RL (reinforcement learning) plus shielding
+twins-08||离线在与环境（或世界模型）的交互中以奖励为导向学策略；在线只做一次前向推理——快，但训练时试错昂贵且可能危险||Learn a reward-driven policy offline, by interacting with the environment or a world model; online, one forward pass. Fast, but the trial and error during training is expensive and can be dangerous
+twins-08||策略网络||Policy network
+twins-08||离线学好的||learned offline
+twins-08||护栏 Shielding||Shielding
+twins-08||形式化安全规范 · 逐动作安检||Formal safety specification, action by action
+twins-08||执行器||Actuator
+twins-08||装置||Plant
+twins-08||危险动作||Dangerous action
+twins-08||出不了门||cannot get out
+twins-08||分工：MPC 在线求解（要模型要算力），RL 离线学习在线前向（快）——进安全回路，护栏是门票||Division of labour: MPC solves online (model and compute), RL learns offline and runs forward online (fast). To enter the safety loop, shielding is the ticket
+twins-09||深度强化学习十年谱系与工业适配||Ten years of deep reinforcement learning, and how it fits industry
+twins-09||蓝=学界里程碑　橙=对流程工业的关键适配点||Blue = academic milestone. Orange = the adaptation point that matters for process industry
+twins-09||深度+Q学习开山||Deep Q-learning opens the field
+twins-09||封闭世界超人类||Superhuman in a closed world
+twins-09||连续控制三剑客||The three musketeers of continuous control
+twins-09||SAC 2018（最大熵）||SAC 2018 (maximum entropy)
+twins-09||Dreamer 系列||The Dreamer family
+twins-09||model-based 样本高效||model-based, sample-efficient
+twins-09||→ 世界模型专篇||-> the world model chapter
+twins-09||SAC 连续动作||SAC continuous actions
+twins-09||＝阀门开度的语言||= the language of valve position
+twins-09||工艺调节的天然接口||the natural interface for process control
+twins-09||离线 RL：工业现实路径||Offline RL: the realistic route for industry
+twins-09||历史数据即策略金矿||History is the policy gold mine
+twins-09||闭环组合：离线 RL ＋ 世界模型演兵场 ＋ Shielding 护栏 ＋ MPC 基本盘||The combination: offline RL + world model as rehearsal ground + shielding + MPC as the base
+twins-09||学界成熟||Mature in academia
+twins-09||工业：离散决策试点||Industry: pilots in discrete decisions
+twins-09||学界里程碑||Academic milestone
+twins-09||工业：叙事锚点||Industry: the anchor of the narrative
+twins-09||学界前沿||Academic frontier
+twins-09||工业：流程侧早期||Industry: early on the process side
+twins-07||边界：插值之内是神器，分布之外会静默地错 → 永远需要机理护栏||Boundary: inside the interpolation range it is a tool; outside it fails silently -> a mechanism guardrail is always needed
+foundations-02||细致平衡点（正=逆，t→∞）||Detailed balance
+foundations-02||正向速率（趋近平衡衰减）||Forward rate
+foundations-02||逆向速率（相向上升）||Reverse rate
+core-07||实时性 = 在线快模型 ｜ 准确性 = 模型 + 实时数据校正 + 后台精算兜底 ｜ 输出 = 决策级精度（带可信度）||Real time = the fast online model | Accuracy = model + data correction + background refinement
+core-07||离线 · 后台环（分钟~小时级）||Offline . background loop
+twins-06||压缩比可达十倍至数十倍（随死区与工况波动）——压缩参数是业务决策，不是技术默认值||Compression ratios of ten to several hundred times, depending on the deadband and the process. The parameters are a business decision, not a technical default
+industry-03||中国厂商统一以橙色标注　·　格内产品名据各企业官网 / 公开报道　·　“康吉森 SIS”指母公司康吉森股份的安全控制系统||Chinese vendors in orange. Product names from vendor sites and public reporting. "Kangjisen SIS" is the parent's safety control system.
+twins-10||参数长征：从电子到全厂孪生||The parameter long march: from electrons to the plant twin
+twins-10||每一站做一次"降维放大"：丢掉细节，保住规律||Every station performs one round of dimension reduction and upscaling: drop the detail, keep the law
+twins-10||① 电子结构||1. Electronic structure
+twins-10||② 分子能量||2. Molecular energy
+twins-10||生成焓/反应能||Enthalpy of formation, reaction energy
+twins-10||结合能/光谱||Binding energy, spectra
+twins-10||③ 过渡态||3. Transition state
+twins-10||活化能垒||Activation barrier
+twins-10||④ 基元网络||4. Elementary network
+twins-10||速率常数||Rate constants
+twins-10||⑤ 集总动力学||5. Lumped kinetics
+twins-10||数百基元→||Hundreds of elementary
+twins-10||几个表观反应||to a few apparent reactions
+twins-10||⑥ 单元模型||6. Unit model
+twins-10||反应器/塔||Reactor, column
+twins-10||换热器||Exchanger
+twins-10||⑦ 全厂孪生||7. Plant twin
+twins-10||镜像装置||Mirror of the plant
+twins-10||实时数据锚定||Anchored by live data
+twins-10||地基偏一度||A foundation out by one degree
+twins-10||塔尖歪千丈||and the spire leans a thousand
+twins-10||Å–nm · 量子化学（离线固化）||angstrom to nm: quantum chemistry (frozen offline)
+twins-10||nm–m · 动力学与单元（离线集总）||nm to m: kinetics and units (lumped offline)
+twins-10||m–km · 工艺孪生（在线运行）||m to km: the process twin (running online)
+twins-10||← 离线（不进实时环）｜在线（实时数据锚定）→||<- offline (outside the real-time loop) | online (anchored by live data) ->
+twins-10||量子化学是源头：离工艺最远，却决定工艺孪生"可信"的下限||Quantum chemistry is the source: furthest from process, and it sets the lower limit of the twin's credibility
+twins-11||量子化学版图：五块与一咽喉||The landscape of quantum chemistry: five blocks and one throat
+twins-11||① 电子结构方法||1. Electronic structure methods
+twins-11||DFT（主力）：HK 1964 · KS 1965||DFT (the workhorse): Hohenberg-Kohn 1964, Kohn-Sham 1965
+twins-11||泛函权衡：PBE（固体/表面）· B3LYP（分子，1993）||Functional trade-off: PBE for solids and surfaces, B3LYP for molecules (1993)
+twins-11||波函数方法：HF · MP2 · CCSD(T)"金标准"||Wavefunction methods: HF, MP2, CCSD(T) as the gold standard
+twins-11||精度-算力权衡是工程问题||The accuracy against compute trade-off is an engineering question
+twins-11||② 计算对象||2. What is computed
+twins-11||几何结构 · 能量（生成焓/反应能/结合能）||Geometry; energy (formation enthalpy, reaction energy, binding energy)
+twins-11||过渡态与反应路径（活化能垒/IRC）★关键交付物||Transition states and reaction paths (barrier, IRC). The key deliverable
+twins-11||光谱（IR/NMR/UV，与实验互验）||Spectra (IR, NMR, UV), cross-checked against experiment
+twins-11||电荷与轨道分布（反应性与选择性）||Charge and orbital distributions (reactivity and selectivity)
+twins-11||③ 尺度扩展||3. Scale extension
+twins-11||周期性体系（VASP：催化表面吸附/扩散）||Periodic systems (VASP: adsorption and diffusion on catalyst surfaces)
+twins-11||溶剂效应（隐式溶剂模型）||Solvent effects (implicit solvation models)
+twins-11||QM/MM（大体系分区）· AIMD（反应"现场直播"）||QM/MM partitioning; AIMD, the reaction live
+twins-11||④ 软件与平台||4. Software and platforms
+twins-11||分子：Gaussian · ORCA · Q-Chem · ADF||Molecules: Gaussian, ORCA, Q-Chem, ADF
+twins-11||周期：VASP · CP2K（开源）||Periodic: VASP, CP2K (open source)
+twins-11||高通量+开放库：Materials Project（2013）||High throughput plus open databases: Materials Project (2013)
+twins-11||⑤ 与动力学的接口（咽喉要道）||5. The interface with kinetics (the throat)
+twins-11||过渡态理论 TST（Eyring 1935）· RRKM · 变分 TST||Transition state theory (Eyring 1935), RRKM, variational TST
+twins-11||k = (k_BT/h)·exp(-ΔG‡/RT)：能量 → 速率常数||k = (kB T/h) exp(-dG/RT): energy to rate constant
+twins-11||打包进 Chemkin/Cantera 基元反应网络 → 集总 → 宏观动力学||Packed into a Chemkin or Cantera elementary network, then lumped, then macroscopic kinetics
+twins-11||工业落地||Industrial deployment
+twins-11||六场景||Six scenarios
+twins-11||① 催化剂研发||1. Catalyst development
+twins-11||（d 带 1995）||(d-band, 1995)
+twins-11||② 新材料物性||2. New material properties
+twins-11||③ 副反应控制||3. Side-reaction control
+twins-11||④ 安全与泄放||4. Safety and relief
+twins-11||⑤ 腐蚀与材料||5. Corrosion and materials
+twins-11||⑥ 药物精细化工||6. Pharma and fine chemicals
+twins-11||三条路径||Three routes
+twins-11||工艺包继承||Inherited through the process package
+twins-11||研发高通量筛选||High-throughput screening in R&D
+twins-11||材料基因组（MGI 2011）||Materials genome (MGI, 2011)
+twins-11||量子化学不进在线环：离线产出参数，被孪生继承——"基因"与"生命体"的关系||Quantum chemistry stays out of the online loop: it produces parameters offline, and the twin inherits them. Genome and organism.
+twins-12||多尺度自相似：同一个"离线高保真 → 在线快代理"||Multi-scale self-similarity: the same offline high fidelity to online fast surrogate
+twins-12||相差十几个数量级的两个尺度，解题结构完全同构||Two scales ten orders of magnitude apart, with exactly the same structure
+twins-12||量子化学层（Å–nm）||Quantum chemistry layer (angstrom to nm)
+twins-12||DFT 高保真||DFT high fidelity
+twins-12||几天/次 · 离线跑||Days per run, offline
+twins-12||MLIP 势函数||MLIP potential
+twins-12||神经网络拟合能量面：量子精度 × 百万倍提速||A neural network fits the energy surface: quantum accuracy, a million times faster
+twins-12||分子动力学：皮秒 → 纳秒/微秒||Molecular dynamics: picoseconds to nanoseconds and microseconds
+twins-12||量子精度第一次有望进在线环||Quantum accuracy may enter the online loop for the first time
+twins-12||工艺孪生层（m–km）||Process twin layer (m to km)
+twins-12||高保真模型||High-fidelity model
+twins-12||机理/CFD 级 · 离线跑||Mechanism or CFD class, offline
+twins-12||ROM 降阶代理||ROM surrogate
+twins-12||响应面/Kriging/NN||Response surface, Kriging, neural net
+twins-12||离线千工况建数据集 → 在线毫秒级前向||A thousand offline conditions build the data set, then a millisecond forward pass online
+twins-12||（《机理技术篇》第三章 · 在线化四件套）||(Chapter 4, the four pieces of kit that go online)
+twins-12||实时性由轻模型保证，准确性由后台兜底||Real time from the light model, accuracy backstopped in the background
+twins-12||同构||isomorphic
+twins-12||离线高保真 → 在线快代理：多尺度世界的每一层都在用同一种方式解题||Offline high fidelity to online fast surrogate: every layer of the multi-scale world solves it the same way
+twins-12||《思辨篇 II》"简单规则分形复现"的技术实证||The technical evidence for the recursive fractals of Chapter 12
+twins-10||← 离线（不进实时环）｜在线（实时数据锚定）→||offline (outside the real-time loop)  |  online (anchored by live data)
+twins-11||DFT（主力）：HK 1964 · KS 1965||DFT: Hohenberg-Kohn 1964, Kohn-Sham 1965
+twins-11||泛函权衡：PBE（固体/表面）· B3LYP（分子，1993）||Functional trade-off: PBE, B3LYP (1993)
+twins-11||波函数方法：HF · MP2 · CCSD(T)"金标准"||Wavefunction methods: HF, MP2, CCSD(T) gold standard
+twins-11||几何结构 · 能量（生成焓/反应能/结合能）||Geometry; energy (enthalpy, reaction energy, binding)
+twins-11||过渡态与反应路径（活化能垒/IRC）★关键交付物||Transition states and paths (barrier, IRC). Key deliverable
+twins-11||光谱（IR/NMR/UV，与实验互验）||Spectra (IR, NMR, UV), checked against experiment
+twins-11||周期性体系（VASP：催化表面吸附/扩散）||Periodic systems (VASP: adsorption, diffusion)
+twins-11||QM/MM（大体系分区）· AIMD（反应"现场直播"）||QM/MM partitioning; AIMD, live reaction
+twins-11||高通量+开放库：Materials Project（2013）||High throughput + open databases (2013)
+twins-11||打包进 Chemkin/Cantera 基元反应网络 → 集总 → 宏观动力学||Packed into a Chemkin or Cantera network, then lumped
+twins-11||材料基因组（MGI 2011）||Materials genome (2011)
+twins-11||量子化学不进在线环：离线产出参数，被孪生继承——"基因"与"生命体"的关系||Quantum chemistry stays out of the online loop: it produces parameters offline and the twin inherits them. Genome and organism.
+twins-10||← 离线（不进实时环）｜在线（实时数据锚定）→||offline, outside the real-time loop  |  online, anchored by live data
+twins-10||← 离线（不进实时环）｜在线（实时数据锚定）→||offline  |  online (anchored by live data)
+twins-13||参数长征的腰：基元网络 → 集总 → 单元模型||The waist of the parameter long march: elementary network to lumped kinetics to unit model
+twins-13||腰不强则两头断：量子精度传不到工厂，多半断在腰上||A weak waist breaks both ends: when quantum accuracy fails to reach the plant, it breaks at the waist
+twins-13||④ 基元反应网络||4. Elementary reaction network
+twins-13||数百个基元步骤||Hundreds of elementary steps
+twins-13||几十种中间体||Dozens of intermediates
+twins-13||价值在"方向"：选择性由网络结构决定||The value is in the direction: selectivity is set by the structure of the network
+twins-13||⑤ 集总 Lumping||5. Lumping
+twins-13||数百基元 → 几个表观反应||Hundreds of elementary steps to a few apparent reactions
+twins-13||石蜡基/环烷基/芳烃基||Paraffinic, naphthenic, aromatic
+twins-13||或 反应物→中间体→产物||or reactant to intermediate to product
+twins-13||幂律 / Arrhenius 拟合||Power-law or Arrhenius fit
+twins-13||丢细节，保速率与选择性||Drop the detail, keep the rate and the selectivity
+twins-13||及对 T/P 的响应形状||and the shape of the response to T and P
+twins-13||丢错=地基偏||Lump wrongly and the foundation is off
+twins-13||上层再精也救不回||and no refinement above can recover it
+twins-13||⑥ 单元设备模型||6. Unit equipment model
+twins-13||反应器 = 四件套乘积||The reactor is the product of four things
+twins-13||动力学（化学）||Kinetics (chemistry)
+twins-13||× 传递（三传物理）||times transport (the physics of the three transports)
+twins-13||× 设备几何（约束）||times equipment geometry (the constraints)
+twins-13||× 实时数据（锚定）||times live data (the anchoring)
+twins-13||"活"的动力学：活性 = 本征速率 × a(失活函数)||Living kinetics: activity = intrinsic rate x a(deactivation function)
+twins-13||结焦·烧结·中毒 → a(t) 靠实时数据持续辨识（孪生区别于仿真的关键参数）||Coking, sintering, poisoning: a(t) is identified continuously from live data. The parameter that tells a twin from a simulation.
+twins-13||四件套乘积结构：没有核心，只有短板——精度由最弱项决定||A product of four things has no core, only weak links: accuracy is set by the weakest
+twins-14||三传一反：单元设备里的四层耦合||Heat, mass and reaction: four layers of coupling inside a unit
+twins-14||表观速率 = 化学速率 × 传递效率（理论根基：Bird/Stewart/Lightfoot《Transport Phenomena》1960）||Apparent rate = chemical rate x transport efficiency. Theoretical basis: Bird, Stewart and Lightfoot, Transport Phenomena (1960)
+twins-14||活性位||Active site
+twins-14||催化剂颗粒||Catalyst particle
+twins-14||流体膜||Fluid film
+twins-14||床层（温度场/流场）· m||Bed (temperature and flow fields)
+twins-14||① 颗粒内扩散||1. Intraparticle diffusion
+twins-14||Thiele 模数 φ（1939）＋ 效率因子 η||Thiele modulus phi (1939) and effectiveness factor eta
+twins-14||快反应＋大颗粒 → 内扩散控制，η≈1/φ||Fast reaction plus a large particle means internal diffusion control, eta ~ 1/phi
+twins-14||动力学再好，钻不进去就用不满||Good kinetics are wasted if the reactant cannot get in
+twins-14||② 外扩散/膜传递||2. External diffusion and film transfer
+twins-14||Damköhler 数 Da = 反应速率/传递速率||Damkohler number Da = reaction rate over transport rate
+twins-14||Da≫1 传递控制（动力学退居次要）｜Da≪1 化学控制||Da much greater than 1: transport controls. Da much less than 1: chemistry controls.
+twins-14||③ 传热耦合（最危险）||3. Heat transfer coupling, the most dangerous
+twins-14||放热 → 温度场 → Arrhenius 指数正反馈||Heat release raises the temperature field, and the Arrhenius term feeds it back exponentially
+twins-14||热点 · 参数敏感性 · 飞温风险||Hot spots, parameter sensitivity, runaway risk
+twins-14||联锁/报警/SOP 的物理根源＝热耦合边界||The physical root of interlocks, alarms and procedures is the boundary of the thermal coupling
+twins-14||④ 动量与流型||4. Momentum and flow pattern
+twins-14||RTD（Danckwerts 1953）：PFR 平推流 vs CSTR 全混流||RTD (Danckwerts 1953): plug flow against complete mixing
+twins-14||短路 · 死区 · 轴向扩散——动力学落地的最后一公里||Bypass, dead zone, axial dispersion: the last mile of putting kinetics to work
+twins-14||放大效应的根源：烧杯无传递限制，工业装置传递主导——中试校准的不是化学，是传递||The root of the scale-up effect: a beaker has no transport limitation, an industrial plant is transport-dominated. Pilot scale calibrates the transport, not the chemistry.
+micro-01||基本单元的溶解：从个体镜像到分布镜像||The dissolution of the basic unit: from an individual mirror to a distribution mirror
+micro-01||宏观孪生的基本单元||The basic unit of a macro twin
+micro-01||物||Object
+micro-01||实物对象 × 模型 × 数据通道 × 同步机制||Physical object x model x data channel x synchronisation
+micro-01||锚：DCS 测点（每点有实物对应）||Anchor: DCS points, each with a physical counterpart
+micro-01||节拍：秒级，连续在线||Beat: seconds, continuously online
+micro-01||微观孪生的基本单元（溶解）||The basic unit of a micro twin (dissolved)
+micro-01||分布（不是"物"）||A distribution, not an object
+micro-01||粒径/晶型/活性位占据/能量——的分布||The distributions of size, crystal form, site occupancy and energy
+micro-01||锚：operando 原位光谱与成像（快照）||Anchor: operando spectroscopy and imaging, in snapshots
+micro-01||节拍：分钟–小时级，准在线||Beat: minutes to hours, quasi-online
+micro-01||没有"分子级 DCS"——你无法给每个分子装传感器||There is no molecular-level DCS. You cannot fit a sensor on every molecule.
+micro-02||嵌套式多尺度孪生：三层与海关||Nested multi-scale twins: three layers and one customs house
+micro-02||微观层（Å–nm）：以参数与分布形式活着||Microscopic layer (angstrom to nm): alive as parameters and distributions
+micro-02||量子化学 / MD / 微动力学 → 速率常数·活化能·吸附扩散参数·分布特征（粒径/晶型）||Quantum chemistry, MD, microkinetics to rate constants, activation energies, adsorption and diffusion parameters, distribution features
+micro-02||引擎可换：DFT → MLIP（提速百万倍）||The engine can be swapped: DFT for MLIP, a million times faster
+micro-02||介观层（μm–mm）：以结构形式活着||Mesoscopic layer (micron to mm): alive as structure
+micro-02||催化剂颗粒 · 晶粒 · 液滴：内扩散 · 成核生长 · 传递场||Catalyst particles, crystallites, droplets: internal diffusion, nucleation and growth, transport fields
+micro-02||引擎可换：CFD-DEM · 微流动模拟||The engine can be swapped: CFD-DEM, microfluidics
+micro-02||宏观层（m–km）：以镜像形式活着||Macroscopic layer (m to km): alive as a mirror
+micro-02||单元模型 × 流程组合 × 实时数据锚定（我们熟悉的工艺孪生）||Unit model x flowsheet x anchoring by live data: the process twin we know
+micro-02||引擎可换：ROM · 时序模型 · 世界模型||The engine can be swapped: ROM, sequence model, world model
+micro-02||统计海关（配分函数 · Boltzmann 因子 · 不可逆性）||The statistical customs house: partition function, Boltzmann factor, irreversibility
+micro-02||统计海关（分布与区间 → 参数与不确定性）||The customs house turns distributions and intervals into parameters and uncertainties
+micro-02||operando 神经（瓶颈所在）||The operando nerve, where the bottleneck is
+micro-02||原位光谱/成像：微观孪生的"分子级 DCS"||In-situ spectroscopy and imaging: the molecular-level DCS of a micro twin
+micro-02||快照更新（准活体）→ 实时分布锚定（真活体）||Snapshot updates (quasi-alive) to real-time distribution anchoring (truly alive)
+micro-02||两层进化路线：参数化嵌套（现实主线，已在走）｜分布式孪生群（远期，需观测密度革命）||Two routes: parametric nesting, the realistic main line, already under way; or a distributed swarm of twins, the long-term form, which needs a revolution in observation density
+worldmodels-01||世界模型的两支血脉||The two bloodlines of world models
+worldmodels-01||血脉一：RL 系（从交互学动力学）||Bloodline one: reinforcement learning, learning dynamics from interaction
+worldmodels-01||VAE 压缩观测 ＋ RNN 学潜空间动力学||A VAE compresses the observation, an RNN learns the latent dynamics
+worldmodels-01||Dream to Control：试错全部发生在"梦"里||Dream to Control: all the trial and error happens inside a dream
+worldmodels-01||一套算法跨域通用：泛用性里程碑||One algorithm across domains: a milestone in generality
+worldmodels-01||长项：动作条件下的可控推演||Strong at: controllable rollout conditioned on actions
+worldmodels-01||血脉二：生成系（从观测学生成先验）||Bloodline two: the generative school, learning priors from observation
+worldmodels-01||LLM（第三极：先验知识）||LLMs, the third pole: prior knowledge
+worldmodels-01||人类文本世界的动力学 · 提供"常识"||The dynamics of the human textual world, which supplies common sense
+worldmodels-01||视频生成模型（Sora 叙事，2024）||Video generation models (the Sora narrative, 2024)
+worldmodels-01||从海量视频学"物理直觉"||Learning physical intuition from vast amounts of video
+worldmodels-01||世界基础模型平台 · 对准"物理 AI"||A world foundation model platform, pointed at physical AI
+worldmodels-01||长项：观感逼真 · 通用先验||Strong at: visual plausibility, general priors
+worldmodels-01||合流：物理 AI 的想象引擎||The confluence: an imagination engine for physical AI
+worldmodels-02||锚定 ↔ 解缰：数字孪生与世界模型||Anchored and untethered: the digital twin and the world model
+worldmodels-02||数字孪生||Digital twin
+worldmodels-02||被现实拴住||Held by reality
+worldmodels-02||实物||Physical plant
+worldmodels-02||世界模型||World model
+worldmodels-02||解开缰绳||Untethered
+worldmodels-02||自由生成 · 无实物之锚||Freely generated, with no physical anchor
+worldmodels-02||连续谱||A continuum
+worldmodels-02||互化||Turn into one another
+worldmodels-02||接实时数据＋持续同化 → 变孪生||Connect live data and assimilate continuously, and it becomes a twin
+worldmodels-02||用于"没发生过的工况" → 扮演世界模型||Use it for conditions that never happened, and it is playing a world model
+worldmodels-02||目的：监控—预测—优化—控制||Purpose: monitor, predict, optimise, control
+worldmodels-02||验证：虚实一致性 fidelity||Validation: fidelity to the plant
+worldmodels-02||知识：机理＋装置数据||Knowledge: mechanism and plant data
+worldmodels-02||目的：想象—推演—训练||Purpose: imagine, rehearse, train
+worldmodels-02||验证：推演有用性 usefulness||Validation: usefulness of the rehearsal
+worldmodels-02||知识：数据＋生成先验||Knowledge: data and generative priors
+worldmodels-02||绑定性是分水岭：是否绑定具体实物并被实时数据持续锚定||Binding is the dividing line: whether a specific physical plant is bound and continuously anchored by live data
+worldmodels-03||RL 的演兵场：在"梦"里学控制||The rehearsal ground for RL: learning control inside a dream
+worldmodels-03||真实环境只校准世界模型，试错全部发生在想象里（Dreamer 范式）||The real environment only calibrates the world model; all trial and error happens in the imagination (the Dreamer paradigm)
+worldmodels-03||真实装置||The real plant
+worldmodels-03||有限历史数据||Limited history
+worldmodels-03||（正常工况为主）||Mostly normal operation
+worldmodels-03||试错成本：万元/次＋风险||Cost of a trial: tens of thousands, plus risk
+worldmodels-03||校准||Calibrate
+worldmodels-03||世界模型（想象空间）||World model, the imagination space
+worldmodels-03||从有限数据学动力学||Learn the dynamics from limited data
+worldmodels-03||想象轨迹 ×N||N imagined trajectories
+worldmodels-03||异常工况 · 开停车 · 事故演化||Abnormal conditions, start-up and shutdown, accident evolution
+worldmodels-03||试错成本：电费/次||Cost of a trial: the electricity bill
+worldmodels-03||RL 策略在想象轨迹上训练（Dreamer）||The RL policy trains on the imagined trajectories (Dreamer)
+worldmodels-03||训好的策略||The trained policy
+worldmodels-03||护栏审查||Shielding review
+worldmodels-03||部署到真实装置||Deployed to the real plant
+worldmodels-03||人在回路 → 受控自主||Human in the loop, then controlled autonomy
+worldmodels-03||在线数据持续校准世界模型（同化）||Live data keeps calibrating the world model (assimilation)
+worldmodels-03||冷静评估：物理幻觉 · 误差复利 · 验证标准缺位 · 安全论证无先例||The cold assessment: physical hallucination, compounding error, no validation standard, no precedent for safety cases
+worldmodels-03||先用于训练与演练（容错高），后用于在线决策（容错低）||Training and rehearsal first, where errors are cheap; online decisions later, where they are not
+worldview-01||因果阶梯：数据建模 · 机理模型 · 世界模型||The ladder of causation: data-driven, mechanistic, world model
+worldview-01||Judea Pearl《The Book of Why》（2018）：相关 → 干预 → 反事实||Judea Pearl, The Book of Why (2018): seeing, doing, imagining
+worldview-01||L1 相关（seeing）||L1 Seeing
+worldview-01||学历史分布的关联||Learns associations in the historical distribution
+worldview-01||XGBoost · LSTM · 时序模型||XGBoost, LSTM, sequence models
+worldview-01||失效：分布外静默地错||Fails: silently, out of distribution
+worldview-01||L2 干预（doing）||L2 Doing
+worldview-01||方程里有杠杆：||There is leverage in the equations:
+worldview-01||改进料改参数算后果||change the feed or a parameter, compute the consequence
+worldview-01||机理模型||Mechanistic model
+worldview-01||流程模拟 · 动态模型||Process simulation, dynamic models
+worldview-01||＋残差补偿（谦逊声明）||Plus residual correction, a declaration of humility
+worldview-01||外推能力的因果学本质||The causal essence of extrapolability
+worldview-01||错误"带身份证"：||Errors that carry an identity:
+worldview-01||假设可审查·可证伪·可划界||the assumptions can be inspected, falsified and bounded
+worldview-01||L3 反事实（imagining）||L3 Imagining
+worldview-01||推演"如果当初不同"||Rehearses what if it had been different
+worldview-01||世界模型||World model
+worldview-01||合成异常工况||Synthetic abnormal conditions
+worldview-01||预演没发生过的世界||Rehearses a world that never happened
+worldview-01||验证难题：||The validation problem:
+worldview-01||"想象有多可信"无公认度量||there is no accepted measure of how credible an imagination is
+worldview-01||辛普森悖论警示：||The Simpson's paradox warning:
+worldview-01||分布忠实 ≠ 因果正确||fidelity to the distribution is not causal correctness
+worldview-01||数据建模 → 机理模型 → 世界模型 ＝ 因果阶梯的三级||Data-driven, then mechanistic, then world models: the three rungs of the ladder
+worldview-01||不是三代替代品，而是"看见—干预—想象"的三级能力：各占其位，不可互替||Not three substitutes for one another, but three levels of capability: seeing, doing, imagining, each in its place and not interchangeable
+worldview-02||涌现与反身：系统对模型的两种"报复"||Emergence and reflexivity: the two ways a system takes revenge on a model
+worldview-02||涌现：牛鞭效应||Emergence: the bullwhip effect
+worldview-02||零售端||Retailer
+worldview-02||分销商||Distributor
+worldview-02||制造商||Manufacturer
+worldview-02||供应商||Supplier
+worldview-02||每个环节都"理性补货"，系统却剧烈振荡||Every level restocks rationally, and the system oscillates violently
+worldview-02||行为不在个体里，行为在结构里||The behaviour is in no individual; the behaviour is in the structure
+worldview-02||反身性：孪生是参与者||Reflexivity: a twin is a participant
+worldview-02||孪生的预测||The twin's prediction
+worldview-02||改变人的行为||changes people's behaviour
+worldview-02||行为改变数据分布||which changes the data distribution
+worldview-02||数据再喂模型||which feeds the model again
+worldview-02||模型逐渐在学||and the model gradually learns
+worldview-02||"自己的影子"||its own shadow
+worldview-02||古德哈特定律（Strathern 1997）：||Goodhart's law (Strathern, 1997):
+worldview-02||测量一旦成为目标，便失效||once a measure becomes a target it stops working
+worldview-02||一致性评估须覆盖"模型最难看"的工况||Consistency assessment must cover the conditions the model handles worst
+worldview-02||涌现=结构产生模型没有的行为；反身=模型介入后改变了被建模的对象||Emergence: the structure produces behaviour the model never had. Reflexivity: the model changes the thing it models once it intervenes.
+worldview-03||技术闭环 ≠ 商业闭环：四条断裂带||The technical loop is not the commercial loop: four breaks
+worldview-03||技术闭环（必要非充分）||Technical loop (necessary, not sufficient)
+worldview-03||感知||Sense
+worldview-03||预测||Predict
+worldview-03||优化||Optimise
+worldview-03||执行||Execute
+worldview-03||数据与指令的循环||The loop of data and commands
+worldview-03||① 收益断裂||1. The benefit break
+worldview-03||省下的钱算谁的？||Whose money is the saving?
+worldview-03||② 责任断裂||2. The accountability break
+worldview-03||出事故谁签字？||Who signs when there is an accident?
+worldview-03||③ 主权断裂||3. The sovereignty break
+worldview-03||数据藏着工艺机密||The data holds process secrets
+worldview-03||④ 梅特卡夫陷阱||4. The Metcalfe trap
+worldview-03||网络效应需要连接自由||Network effects need free connection
+worldview-03||商业闭环（规模化的闸门）||Commercial loop (the gate to scale)
+worldview-03||投入||Invest
+worldview-03||产出||Produce
+worldview-03||分配||Distribute
+worldview-03||再投入||Reinvest
+worldview-03||价值与信任的循环（制度问题，不是技术问题）||The loop of value and trust, which is a question of institutions and not of technology
+worldview-03||Catena-X 类数据空间的本质：制度实验——缝合主权断裂与鸡生蛋困境||What a data space such as Catena-X really is: an experiment in institutions, stitching the sovereignty break to the chicken-and-egg dilemma
+worldview2-01||孪生世界的涌现排查：L0 → L4||A sweep for emergence in the twin's world: L0 to L4
+worldview2-01||两条检验：宏观不能从微观直接读出（不可预测）＋ 拆解后行为消失（不可还原）||Two tests: the macro cannot be read straight off the micro, and the behaviour vanishes when taken apart
+worldview2-01||L0 单元模型||L0 Unit model
+worldview2-01||全显式编码||Everything explicitly coded
+worldview2-01||无涌现||No emergence
+worldview2-01||L1 装置组合||L1 Arrangement of units
+worldview2-01||回路振荡·耦合失稳||Recycle oscillation, coupling instability
+worldview2-01||弱涌现||Weak emergence
+worldview2-01||可追溯方程||Traceable to the equations
+worldview2-01||只是"难算"||Only hard to compute
+worldview2-01||L2 群体孪生||L2 Collective twin
+worldview2-01||牛鞭效应·结构行为||Bullwhip, structural behaviour
+worldview2-01||中涌现||Moderate emergence
+worldview2-01||无单一模型||No single model
+worldview2-01||拥有此行为||has this behaviour
+worldview2-01||L3 反身环||L3 Reflexivity loop
+worldview2-01||装置+孪生+操作员||Plant plus twin plus operator
+worldview2-01||强涌现||Strong emergence
+worldview2-01||模型学自己的影子||The model learns its own shadow
+worldview2-01||指标被化妆||The metrics get made up
+worldview2-01||无人设计·拆开即消失||Nobody designed it; take it apart and it is gone
+worldview2-01||L4 智能体生态||L4 An ecosystem of agents
+worldview2-01||多 Agent 分工·协商·调度||Several agents dividing, negotiating, scheduling
+worldview2-01||最接近 LLM 式涌现||The closest to LLM-style emergence
+worldview2-01||群体行为没有总设计师||The collective behaviour has no chief designer
+worldview2-01||瞭望口：||A place to watch from:
+worldview2-01||最值得警惕||most worth watching for
+worldview2-01||也最值得期待||and most worth looking forward to
+worldview2-01||真涌现不在模型内部，而在模型与环境的接口上——L3/L4 才是孪生世界的"涌现栖息地"||True emergence is not inside the model but at the interface between model and environment. L3 and L4 are where emergence lives in the twin's world.
+worldview2-02||有机性判据打分卡：孪生 · DNN · 人脑 · 元胞机||The organicity scorecard: twin, DNN, human brain, cellular automaton
+worldview2-02||判据（Maturana &amp; Varela, autopoiesis, 1972 + 热力学视角）：✓满足　△部分　✗缺失||Criteria (Maturana and Varela, autopoiesis, 1972, plus a thermodynamic reading): tick satisfied, triangle partial, cross missing
+worldview2-02||判据 ＼ 对象||Criteria by object
+worldview2-02||工艺孪生||Process twin
+worldview2-02||深度学习 DNN||Deep network
+worldview2-02||人脑||Human brain
+worldview2-02||元胞机图案||Cellular automaton
+worldview2-02||代谢（吞吐）||Metabolism, throughput
+worldview2-02||物质/能量/数据持续流经||Matter, energy and data flow through continuously
+worldview2-02||✓ 数据吞吐||Data throughput
+worldview2-02||✓ 训练期梯度流||Gradient flow during training
+worldview2-02||✓ 生化代谢||Biochemical metabolism
+worldview2-02||✗ 无吞吐||No throughput
+worldview2-02||自适应||Adaptation
+worldview2-02||随环境调整自身||Adjusts itself to the environment
+worldview2-02||✓ 在线辨识||Online identification
+worldview2-02||✓ 权重可塑||Plastic weights
+worldview2-02||✓ 神经可塑||Plastic neurons
+worldview2-02||△ 图案演化||Pattern evolves
+worldview2-02||自维持（边界）||Self-maintenance, the boundary
+worldview2-02||维护自身一致性边界||Maintains its own boundary of consistency
+worldview2-02||△ 靠人运维||Maintained by people
+worldview2-02||✗ 部署即冻结||Frozen at deployment
+worldview2-02||✓ 细胞边界||Cell membrane
+worldview2-02||△ 图案自持||Pattern sustains itself
+worldview2-02||自创生||Autopoiesis
+worldview2-02||自产组件与结构||Produces its own components and structure
+worldview2-02||✗→△ AGI 建模||From no to partial, with AGI-assisted modelling
+worldview2-02||✗ 架构由人定||Architecture set by a person
+worldview2-02||✗ 规则在外||The rules are outside it
+worldview2-02||自复制||Self-replication
+worldview2-02||带变异的繁殖||Reproduction with variation
+worldview2-02||△ 情景 C 引信||A fuse lit by scenario C
+worldview2-02||△ 权重可拷贝||Weights can be copied
+worldview2-02||✓ 繁殖遗传||Reproduction and inheritance
+worldview2-02||△ 图案可复制||Pattern can be copied
+worldview2-02||孪生正在谱系上移动：被造物 →（AGI 辅助建模 / 孪生生孪生）→ 自造物||The twin is moving along a spectrum: made thing, to self-made thing
+worldview2-02||情景 C 的本质：孪生获得自创生与自复制，跨过无机-有机门槛||What scenario C means: the twin gains autopoiesis and self-replication and crosses the line between the inorganic and the organic
+worldview2-02||有机性不在材料，在是否保持"过程性"：交付即冻结=无机，持续学习=准有机||Organicity is not a property of the material but of whether the process is kept alive. Frozen at delivery is inorganic; continuously learning is quasi-organic.
+worldview3-01||三座桥，一个底座||Three bridges, one base
+worldview3-01||Dirac 1929：化学所必需的物理定律已完全知晓||Dirac, 1929: the physical laws chemistry needs are now fully known
+worldview3-01||还原方向：参数长征（补篇二）||The reduction direction: the parameter long march (Chapter 7)
+worldview3-01||多即不同：每层有自己的基本规律 → 翻译链而非还原链||More is different: every level has its own laws, so a chain of translation rather than of reduction
+worldview3-01||电子结构 → 分子能量||Electronic structure to molecular energy
+worldview3-01||桥 1：薛定谔 → DFT||Bridge 1: Schrodinger to DFT
+worldview3-01||化学动力学||Chemical kinetics
+worldview3-01||分子事件 → 宏观速率||Molecular events to macroscopic rates
+worldview3-01||桥 2：TST＝统计在反应坐标上的投影||Bridge 2: TST is statistics projected onto the reaction coordinate
+worldview3-01||流体力学||Fluid mechanics
+worldview3-01||分子碰撞 → N-S 方程||Molecular collisions to the Navier-Stokes equations
+worldview3-01||桥 3：μ 的微观表达式||Bridge 3: the microscopic expression for viscosity
+worldview3-01||字典：配分函数 Z＝Σe^(-Ei/kT)　|　语法：Boltzmann 因子　|　标点：不可逆性||Dictionary: the partition function. Grammar: the Boltzmann factor. Punctuation: irreversibility
+worldview3-01||熵 S＝k_B ln W　·　细致平衡　·　Onsager 倒易（1931）　·　涨落定理（Jarzynski 1997）||Entropy, detailed balance, the Onsager relations of 1931, the fluctuation theorem of 1997
+worldview3-01||多尺度世界的每一层，都在用同一套"微观态数 → 宏观律"的翻译器||Every layer of the multi-scale world uses the same translator, from a count of microstates to a macroscopic law
+worldview3-02||确定性演化 ＋ 概率性观测 ＝ 世界的双层结构||Deterministic evolution plus probabilistic observation: the two-layer structure of the world
+worldview3-02||确定性律层（越深入越确定）||The deterministic layer, the deeper the more certain
+worldview3-02||Newton 力学 · Maxwell 电磁 · Schrödinger 幺正演化||Newtonian mechanics, Maxwell's electromagnetism, Schrodinger's unitary evolution
+worldview3-02||时间对称 · 无方向 · 可逆||Time-symmetric, without a direction, reversible
+worldview3-02||但可观测量＝概率幅的模方（Born 规则）||But the observable is the modulus squared of the amplitude, by Born's rule
+worldview3-02||统计律层（越浅出越统计）||The statistical layer, the shallower the more statistical
+worldview3-02||热力学第二定律 · 扩散耗散 · 系综平均||The second law, diffusive dissipation, ensemble averages
+worldview3-02||时间之矢在此涌现：微观可逆 → 宏观不可逆||The arrow of time emerges here: micro reversibility to macro irreversibility
+worldview3-02||工程师的"率"层（工艺孪生几乎全住这里）||The engineer's layer of rates, where a process twin almost entirely lives
+worldview3-02||速率 · 效率 · 收率 · 转化率 · 选择性 —— 全是系综平均||Rate, efficiency, yield, conversion, selectivity: all ensemble averages
+worldview3-02||孪生的"87%"完整写法：87%±2%（带置信度）——统计宪法规定的写法||The full form of the twin's 87%: 87% plus or minus 2%, with a confidence. It is the form the constitution requires.
+worldview3-02||统计 ≠ 大概||Statistics is not vagueness
+worldview3-02||涨落 ~1/√N：宏观确定性由统计给出||Fluctuations go as one over the square root of N: macroscopic determinism is given by statistics
+worldview3-02||小 N 前沿||The small-N frontier
+worldview3-02||微反应/单颗粒：均值失真 → 带分布的孪生||Microreactions and single particles: the mean misleads, so the twin has to carry distributions
+worldview3-03||"AI 破译 N-S"？证明与加速之间隔着整个"仿真 vs 定理"||Did AI crack N-S? Between proof and acceleration lies the whole distance between simulation and theorem
+worldview3-03||定理证明（数学）||Theorem proving (mathematics)
+worldview3-03||Clay 千禧难题：N-S 存在性与光滑性||The Clay Millennium problem: existence and smoothness for N-S
+worldview3-03||claymath.org 在册 · 至今未解（2026.09 核查）||Listed on claymath.org and still unsolved, checked September 2026
+worldview3-03||AI 给出的被接受证明||Accepted proofs given by AI
+worldview3-03||零||None
+worldview3-03||"Claude 破译 N-S"＝误传||The story that Claude cracked N-S is a misreport
+worldview3-03||混淆源：AI 加速流体求解被误读||The source of the confusion: AI acceleration of fluid solvers, misread
+worldview3-03||工程加速（计算）||Engineering acceleration (computation)
+worldview3-03||ML 天气预报超数值预报——加速，非证明||Machine-learned weather forecasting beats numerical forecasting: acceleration, not proof
+worldview3-03||神经算子（FNO/DeepONet）||Neural operators (FNO, DeepONet)
+worldview3-03||N-S 求解提速数量级——加速，非证明||N-S solved orders of magnitude faster: acceleration, not proof
+worldview3-03||LLM 生成 PDE 求解代码||An LLM writes the PDE solver
+worldview3-03||工程辅助——加速，非证明||Engineering assistance: acceleration, not proof
+worldview3-03||对工艺孪生：CFD-机理耦合成本数量级下降||For a process twin: CFD-mechanism coupling drops in cost by orders of magnitude
+worldview3-03||鉴别清单：能算出一条轨迹 ≠ 证明了所有轨迹||The checklist: computing one trajectory is not proving all of them
+worldview3-03||加速得到的解，可信度仍要过 V&amp;V · UQ · 虚实一致性这杆秤||An accelerated solution still has to be weighed on V and V, UQ and fidelity to the plant
+futures-01||通往未来的技术主线：成熟度落位||The main technical lines towards the future, placed on the maturity curve
+futures-01||定性判断（2026.09）· 位置代表成熟度阶段，不代表时间承诺||A qualitative judgement, September 2026. The position is a stage of maturity, not a promise about timing.
+futures-01||期||Period
+futures-01||望||Hype
+futures-01||值||Value
+futures-01||萌芽期||Germination
+futures-01||过热峰顶||Hype peak
+futures-01||幻灭谷底||Trough of disillusionment
+futures-01||爬升复苏||Recovery on the rise
+futures-01||成熟 plateau||Mature plateau
+futures-01||Agent × 孪生||Agent times twin
+futures-01||时序基础模型||Time-series foundation models
+futures-01||神经算子||Neural operators
+futures-01||PINN（出谷）||PINN, past the trough
+futures-01||深度 RL（示范期）||Deep RL, in the demonstration phase
+futures-01||离线 RL（萌芽）||Offline RL, germinating
+futures-01||世界模型（快速上升）||World models, rising fast
+futures-01||AAS / 互操作||AAS and interoperability
+futures-01||LLM 工程（爬升）||LLM engineering, on the rise
+futures-01||自主化（示范期）||Autonomy, in the demonstration phase
+futures-01||经典 ML / MPC（成熟）||Classical ML and MPC, mature
+futures-01||先过热、再幻灭、最后在合适的位置扎根——位置即瓶颈所在||First overheated, then disillusioned, and finally rooted in the right place. The position is where the bottleneck is.
+futures-02||流程工业自治分级：能力、门槛与责任||Autonomy grading in the process industries: capability, threshold, accountability
+futures-02||L1 辅助||L1 Assist
+futures-02||监视与报警||Monitor and alarm
+futures-02||门槛：数据接入||Threshold: data access
+futures-02||责任：全在人||Accountability: all human
+futures-02||L2 建议||L2 Advise
+futures-02||诊断与操作建议||Diagnosis and operating advice
+futures-02||门槛：数据上下文化||Threshold: data contextualisation
+futures-02||L3 人在回路||L3 Human in the loop
+futures-02||人审批关键指令||A person approves the critical instructions
+futures-02||门槛：在线可算模型||Threshold: a model computable online
+futures-02||＋审计回放||plus audit and replay
+futures-02||责任：人签认||Accountability: a person signs
+futures-02||L4 受控自主||L4 Controlled autonomy
+futures-02||安全边界内自优化||Self-optimising inside a safety boundary
+futures-02||门槛：护栏/shielding||Threshold: shielding
+futures-02||＋SIL 体系接纳||plus acceptance by the SIL regime
+futures-02||责任：人机共担||Accountability: shared by person and machine
+futures-02||L5 自主运行||L5 Autonomous operation
+futures-02||异常工况亦自主||Autonomous even under abnormal conditions
+futures-02||门槛：异常工况数据||Threshold: data on abnormal conditions
+futures-02||＋责任立法与保险||plus liability legislation and insurance
+futures-02||责任：制度兜底||Accountability: carried by the institutions
+futures-02||今天的头部企业：L2–L3||Where the leading firms are today: L2 to L3
+futures-02||缺分级标准 → "自主化"只能停在示范装置||Without a grading standard, autonomy can only stop at demonstration plants
+futures-02||每一级的跨越，技术门槛之外都是责任归属的重新谈判||Every level crossed is a renegotiation of where accountability sits, on top of the technical threshold
+futures-03||五道坎：未来按闸门到来||Five gaps: the future arrives at whichever gate opens
+futures-03||今天的产线||Today's production line
+futures-03||监视为主 · 人在决策||Mostly monitoring, a person deciding
+futures-03||工艺孪生的||The process twin's
+futures-03||未来||future
+futures-03||可信 · 自主 · 生态||Trustworthy, autonomous, ecological
+futures-03||数据坎||The data gap
+futures-03||上下文化||Contextualisation
+futures-03||与治理||and governance
+futures-03||模型坎||The model gap
+futures-03||可信泛化||Trustworthy generalisation
+futures-03||误差界||Error bounds
+futures-03||闭环坎||The loop gap
+futures-03||分级标准||Grading standards
+futures-03||责任归属||Accountability
+futures-03||生态坎||The ecosystem gap
+futures-03||数据主权||Data sovereignty
+futures-03||与信任||and trust
+futures-03||账本坎||The ledger gap
+futures-03||ROI归因||Attributing the return
+futures-03||人才组织||People and organisation
+futures-03||闸门开在哪里，未来就先在哪里发生||Wherever the gate opens, the future happens there first
+futures-03||数据坎先开的行业（石化、电力）先活起来 · 闭环坎先开的场景（辅助决策）先自主||Industries that open the data gap first, such as refining and power, come alive first. Scenarios that open the loop gap first, such as advisory decisions, become autonomous first.
+futures-03||五道坎分别对应正文各章的瓶颈分析||Each of the five gaps maps onto the bottleneck analysis in the corresponding chapter
+futures-04||工业智能体的四层赋能||Four levels of empowerment for industrial agents
+futures-04||与自治分级同一架梯子：越往上，容错越低，责任越重||The same ladder as the autonomy grading: the higher you go, the less tolerance there is and the heavier the accountability
+futures-04||① 聊天 Copilot||1. Chat Copilot
+futures-04||知识问答 · 报告生成||Question answering, report generation
+futures-04||已在售：AVA / 智小控||Already on sale: AVA, Zhixiaokong
+futures-04||容错：高 · 不触回路||Tolerance: high, does not touch the loop
+futures-04||② 工具调用||2. Tool use
+futures-04||自然语言查数据||Query data in natural language
+futures-04||调仿真 · 读图纸建网||Call simulations, read drawings, build the graph
+futures-04||给 contextualization 装引擎||It puts an engine under contextualisation
+futures-04||容错：中高 · 只读为主||Tolerance: medium to high, mostly read-only
+futures-04||③ 受控编排||3. Controlled orchestration
+futures-04||多步拆解目标||Break a goal into steps
+futures-04||生成方案 · 人审批||Produce a plan, a person approves
+futures-04||政策点名：1000 个工业智能体||Named in policy: 1,000 industrial agents
+futures-04||容错：低 · 对应 L3||Tolerance: low, corresponds to L3
+futures-04||④ 自主闭环||4. Autonomous closed loop
+futures-04||直接执行调节||Execute the adjustment directly
+futures-04||瓶颈：幻觉×安全||Bottleneck: hallucination times safety
+futures-04||评测基准缺失||No evaluation benchmark
+futures-04||容错：零 · 对应 L4–L5||Tolerance: zero, corresponds to L4 and L5
+futures-04||从"问它一句"到"听它调"：没有技术屏障，只有管理屏障||From asking it a question to letting it adjust: no technical barrier, only a management one
+futures-04||今天绝大多数工业智能体停在 ①② 层——不碰安全回路，所以渗透最快||Most industrial agents today sit at levels 1 and 2. They do not touch the safety loop, which is why they penetrate fastest.
+futures-05||三波兑现：工艺孪生技术的 2026 坐标||Three waves of delivery: the 2026 coordinates of process twin technology
+futures-05||学界成熟度 × 工业闭环位置　·　闭环门槛从来不在算法新旧，而在可信与责任||Academic maturity against industrial closed-loop position. The threshold for a loop has never been about how new the algorithm is, but about trust and accountability.
+futures-05||第一波 · 已兑现（闭环早已发生）||First wave, delivered: the loop happened long ago
+futures-05||优化级闭环 · 炼化数十年||Optimisation-grade loops, decades in refining
+futures-05||卡尔曼滤波 / 软测量||Kalman filtering, soft sensors
+futures-05||闭环内状态层（1960 起）||The state layer inside the loop, from 1960
+futures-05||数据整定||Data reconciliation
+futures-05||守恒约束下校正测量||Corrects measurements under conservation constraints
+futures-05||第二波 · 正在兑现（试点 → 推广）||Second wave, being delivered: pilot to rollout
+futures-05||经典 ML||Classical ML
+futures-05||XGBoost/LSTM/自编码器||XGBoost, LSTM, autoencoders
+futures-05||建议级 L2 部分落地||Advisory level L2, partly landed
+futures-05||AVA/Atlas AI/智小控||AVA, Atlas AI, Zhixiaokong
+futures-05||已落地 · 编排级试点||Landed, with orchestration pilots
+futures-05||时序基础模型||Time-series foundation models
+futures-05||建议级至部分闭环||Advisory level to partial loop
+futures-05||离线 RL / 深度 RL||Offline RL and deep RL
+futures-05||CQL/DT · SAC · 示范装置||CQL, DT, SAC, demonstration plants
+futures-05||最现实的闭环候选||The most realistic candidate for a closed loop
+futures-05||第三波 · 预期（学界固化 · 工业早期）||Third wave, expected: academic consolidation, early industry
+futures-05||神经算子 / PINN||Neural operators, PINN
+futures-05||误差界与验证数据未解||Error bounds and validation data unsolved
+futures-05||世界模型||World models
+futures-05||改能力边界：合成异常工况||Changes the boundary of capability: synthetic abnormal conditions
+futures-05||AGI 外溢||AGI spillover
+futures-05||改成本结构：建模成本崩塌||Changes the cost structure: the collapse of modelling cost
+futures-05||两个新变量性质不同：一个改能力边界（世界模型），一个改成本结构（AGI）——未来不止一个方向的技术根源||The two new variables are different in kind: one changes what is possible, the other changes what it costs. That is the technical root of there being more than one future.
+futures-06||世界模型进入工艺孪生的三阶段||Three stages of the world model entering the process twin
+futures-06||兑现顺序由容错度决定：从高到低逐级推进||The order of delivery is set by tolerance, from high to low
+futures-06||阶段一 · 演练场||Stage one: the rehearsal ground
+futures-06||合成异常轨迹用于培训||Synthetic abnormal trajectories for training
+futures-06||方案评审 · 反事实演练||Scheme review, counterfactual rehearsal
+futures-06||容错高：不碰执行权||Tolerance: high, no execution rights
+futures-06||最先兑现||Delivered first
+futures-06||阶段二 · 策略孵化器||Stage two: the policy incubator
+futures-06||离线 RL 在想象轨迹里训练||Offline RL trains on imagined trajectories
+futures-06||护栏审查后部署||Deployed after the shielding review
+futures-06||容错中：解"数据最少"悖论||Tolerance: medium, it answers the paradox of too little data
+futures-06||卡在两个验证：||Stuck on two validations:
+futures-06||想象可信度量化 ·||quantifying the credibility of an imagination, and
+futures-06||SIL/HAZOP 接纳学习控制器||the SIL and HAZOP regimes accepting learning controllers
+futures-06||正在试点||Being piloted
+futures-06||阶段三 · 可想象孪生||Stage three: the imaginable twin
+futures-06||世界模型融入孪生内核||The world model becomes part of the twin's core
+futures-06||机理（守恒）＋数据（锚定）||Mechanism (conservation) plus data (anchoring)
+futures-06||＋LLM（常识）＋想象（推演）||plus an LLM (common sense) plus imagination (rehearsal)
+futures-06||镜像现实 · 推算未来||Mirror the present, calculate the future
+futures-06||预演未见，三位一体||Rehearse the unseen, all three at once
+futures-06||容错低：远期形态||Tolerance: low, a long-term form
+futures-06||四个硬伤决定节奏||Four problems set the pace
+futures-06||物理幻觉：看着合理 ≠ 守恒成立||Physical hallucination: looking reasonable is not the same as conserving
+futures-06||误差复利：长时推演可信度指数衰减||Compounding error: credibility of a long rehearsal decays exponentially
+futures-06||验证标准缺位："想象有多可信"无度量||No validation standard: there is no measure of how credible an imagination is
+futures-06||安全论证无先例||No precedent for a safety case
+futures-06||判断：世界模型不取代孪生，而作为"想象模块"被集成——先演练、后孵化、最后才是内核||The judgement: the world model does not replace the twin, it is integrated as an imagination module. Rehearsal first, incubation second, core last.
+futures-07||三种未来：触发条件与观察信号||Three futures: trigger conditions and observation signals
+futures-07||不互斥：A 是底盘，B 与 C 是可能先后点亮的断裂点；C 大概率先于 B（不碰安全闭环，容错高）||Not mutually exclusive: A is the base, B and C are discontinuities that may light in turn, and C probably comes first because it does not touch the safety loop
+futures-07||方向 A · 渐进兑现||Direction A: gradual delivery
+futures-07||更聪明的助手（连续路径）||A smarter assistant, the continuous path
+futures-07||逻辑||Logic
+futures-07||容错度从高到低渗透：||Penetration runs from high tolerance to low:
+futures-07||监视→建议→优化；||monitoring, advice, optimisation;
+futures-07||长期人在回路（L3）||and stays with a human in the loop for a long time (L3)
+futures-07||世界形态||The shape of the world
+futures-07||孪生=更聪明的助手；||the twin becomes a smarter assistant;
+futures-07||中小装置靠订阅制普及||smaller plants spread it by subscription
+futures-07||触发条件||Trigger
+futures-07||无需触发（默认路径）||None needed, this is the default path
+futures-07||观察信号||Observation signals
+futures-07||① Copilot 从问答进入编排层||Copilot moving from question answering into orchestration
+futures-07||② 卓越级工厂孪生要素占比||The share of twin elements in top-grade smart factories
+futures-07||方向 B · 想象驱动||Direction B: imagination-driven
+futures-07||可预演的自主（技术断裂点）||Rehearsable autonomy, the technical discontinuity
+futures-07||逻辑||Logic
+futures-07||离线 RL＋世界模型＋护栏||Offline RL plus world model plus shielding
+futures-07||跑通 → 异常工况可合成||working means abnormal conditions can be synthesised
+futures-07||→ 自主化越过 L3 进 L4||and autonomy jumps past L3 into L4
+futures-07||世界形态||The shape of the world
+futures-07||"可想象孪生"：镜像现实||The imaginable twin: it mirrors the present
+futures-07||＋预演未见工况||and rehearses conditions never seen
+futures-07||触发条件||Trigger
+futures-07||想象可信度可量化（科学）||A quantifiable credibility for imaginations, a scientific question
+futures-07||＋安全体系接纳学习控制器（制度）||and the safety regimes accepting learning controllers, a question of institutions
+futures-07||观察信号||Observation signals
+futures-07||③ 世界模型训练的策略通过||a public case of a policy trained by a world model passing
+futures-07||安全审查并闭环运行的案例||the safety review and running in closed loop
+futures-07||方向 C · AGI 断裂||Direction C: the AGI rupture
+futures-07||孪生民主化（成本颠覆点）||Democratisation of twins, the cost discontinuity
+futures-07||逻辑||Logic
+futures-07||AI 辅助建模兑现 →||AI-assisted modelling delivers, so
+futures-07||建模工时数量级下降 →||modelling hours fall by an order of magnitude, so
+futures-07||孪生从项目制到按需生成||twins move from projects to generation on demand
+futures-07||世界形态||The shape of the world
+futures-07||孪生大众化；壁垒从||Twins become mass market, and the moat moves from
+futures-07||"建得起"转向"运营得好"||being able to build it to being able to run it
+futures-07||触发条件||Trigger
+futures-07||AI 生成模型通过 V&amp;V 的||The share of AI-generated models passing V and V reaching
+futures-07||比例达可用阈值（工程）||a usable threshold, an engineering question
+futures-07||观察信号||Observation signals
+futures-07||④ 建模工时数量级下降实测||Measured falls in modelling hours by an order of magnitude
+futures-07||⑤ "按需生成"商业模式出现||A generation-on-demand business model appears
+futures-07||真实未来 = A 为底，B/C 先后点亮的组合||The real future is A as the base with B and C lighting in turn
+futures-08||AGI 不直接开工厂，但走三条通道外溢||AGI does not run factories, but it spills over through three channels
+futures-08||AGI 前沿||The AGI frontier
+futures-08||通用推理 · 多步编排||General reasoning, multi-step orchestration
+futures-08||AI 辅助科研与编程||AI-assisted research and programming
+futures-08||边界：幻觉×安全关键||The boundary: hallucination times safety critical
+futures-08||不接受"通用的强"进回路||General strength is not admitted into the loop
+futures-08||① 能力外溢||1. Capability spillover
+futures-08||通用推理 → 工业 Agent 编排||General reasoning into industrial agent orchestration
+futures-08||证据：SWE-bench 2023 可量化评测||The evidence: SWE-bench 2023, a quantifiable evaluation
+futures-08||② 成本外溢||2. Cost spillover
+futures-08||开源生态＋推理降价 → 私有化部署||Open ecosystem and cheaper inference make private deployment possible
+futures-08||数据不出厂：流程工业的解锁项||Data that never leaves the plant: the unlocking item for process industry
+futures-08||③ 工具外溢（最深）||3. Tool spillover, the deepest channel
+futures-08||AI 参与"生产模型"：建模成本崩塌||AI joins the production of models, and modelling cost collapses
+futures-08||孪生四层落点||Where it lands in the four layers of a twin
+futures-08||交互层||Interaction layer
+futures-08||① 编排与母语直达||1. Orchestration and native-language access
+futures-08||部署层||Deployment layer
+futures-08||② 私有化、数据不出厂||2. Private deployment, data stays inside
+futures-08||模型层||Model layer
+futures-08||③ AI 辅助建模||3. AI-assisted modelling
+futures-08||执行层（不变）||Execution layer, unchanged
+futures-08||安全回路仍要"可靠的窄"||The safety loop still wants reliable narrowness
+futures-08||③ 兑现 → 情景 C 引信||When the third channel delivers, it is the fuse for scenario C
+futures-08||判断：AGI 对孪生最深的影响不在模型层，而在建模成本的崩塌——模型资产从手工艺品变半自动生产品||The judgement: AGI's deepest effect on the twin is not in the model layer but in the collapse of modelling cost, which turns model assets from handicrafts into semi-automatic products
+futures-09||因果阶梯上的三波兑现与三种未来||Three waves of delivery and three futures on the ladder of causation
+futures-09||横轴：因果层级（Pearl 认识论层级，本文引申为时间坐标，见"方法论自觉"）· 纵轴：工业兑现度||Horizontal: causal level, Pearl's epistemic levels extended here into a time coordinate, see the note on method. Vertical: degree of industrial delivery
+futures-09||L1 相关（seeing）||L1 Seeing
+futures-09||L2 干预（doing）||L2 Doing
+futures-09||L3 反事实（imagining）||L3 Imagining
+futures-09||已兑现：机理＋MPC/RTO||Delivered: mechanism with MPC and RTO
+futures-09||干预级闭环已站稳数十年||The intervention-grade loop has stood for decades
+futures-09||卡尔曼/软测量/数据整定||Kalman, soft sensors, reconciliation
+futures-09||闭环内状态层||The state layer inside the loop
+futures-09||经典 ML / LLM / 时序模型||Classical ML, LLMs, time-series models
+futures-09||相关级规模化渗透（建议级 L2）||Correlation-level penetration at scale, advisory level L2
+futures-09||离线 RL / 深度 RL||Offline RL and deep RL
+futures-09||借历史数据逼近干预（示范装置）||Using history to approach intervention, on demonstration plants
+futures-09||世界模型（Dreamer/Cosmos）||World models (Dreamer, Cosmos)
+futures-09||反事实能力获取中（流程早期）||Counterfactual capability being acquired, early on the process side
+futures-09||神经算子 / AGI 辅助建模||Neural operators, AGI-assisted modelling
+futures-09||求解加速 × 成本崩塌||Solving accelerated, costing collapsed
+futures-09||兑||Deli
+futures-09||现||very
+futures-09||度||ed
+futures-09||方向 A · 渐进兑现||Direction A, gradual delivery
+futures-09||风险镜像：古德哈特指标化妆||Risk mirror: Goodhart, the metric dressed up
+futures-09||L1 规模化 → 渗透 L2||L1 at scale, penetrating L2
+futures-09||方向 B · 想象驱动||Direction B, imagination-driven
+futures-09||风险镜像：反身环失控||Risk mirror: the reflexivity loop out of control
+futures-09||L1/L2 → 借想象跃 L3||L1 and L2 jumping to L3 by borrowing imagination
+futures-09||方向 C · AGI 断裂||Direction C, the AGI rupture
+futures-09||风险镜像：有机性失控＋梅特卡夫陷阱||Risk mirror: organicity out of control, and the Metcalfe trap
+futures-09||建模成本崩塌 · 跨过有机门槛||Modelling cost collapses, crossing the organic threshold
+futures-09||三波 = 阶梯爬升史||The three waves are the history of climbing the ladder
+futures-09||闭环深度的天花板 = 模型的因果等级：相关级模型撑不起干预级执行权||The ceiling on loop depth is the causal level of the model. A correlational model cannot carry the authority to intervene.
+futures-09||瓶颈迁移律：知识→数据→算力→评估/治理——每波兑现一半，瓶颈搬家不消失||The law of bottleneck migration: knowledge, data, compute, evaluation and governance. Each wave delivers half, and the bottleneck moves house instead of disappearing.
+futures-10||智能体孪生的装配图：四层运行时与三方分工||The assembly drawing of an agent twin: a four-layer runtime and a three-way division of labour
+futures-10||智能体是调度者，不是第二求解器——世界模型可以猜，大型软件负责判，人签字||The agent is the scheduler, not a second solver: the world model guesses, the industrial software judges, a person signs
+futures-10||物理装置||The physical plant
+futures-10||传感器 / 执行器||Sensors and actuators
+futures-10||（实物·控制·数据源）||the object, the control, the source of the data
+futures-10||被镜像的"实物"||The mirrored object
+futures-10||感知↑||Sense upward
+futures-10||回写↓||Write back downward
+futures-10||执行层 · 回写||Execution layer, write back
+futures-10||护栏（Shielding）→ 验证闸门 → 人签认 → 回写 DCS / 工单 / 调度||Shielding, then the verification gate, then a person signs, then the write-back to the DCS, the work order or the schedule
+futures-10||授权范围内行动；越界指令在到达执行器之前被拦下||It acts inside its authority; out-of-range instructions are intercepted before they reach the actuator
+futures-10||认知层 · 推理（双核）||Cognition layer, reasoning, two cores
+futures-10||LLM：管"怎么做"||The LLM handles how to do it
+futures-10||意图·分解·编排（语义 plausibility）||Intent, decomposition, orchestration, on semantic plausibility
+futures-10||世界模型：管"能不能"||The world model handles whether it can be done
+futures-10||物理预演·反事实（想象模块）||Physical rehearsal and counterfactuals, the imagination module
+futures-10||能力层 · 工具（管"对不对"＝最终仲裁）||Capability layer, the tools, which judge whether it is right and arbitrate
+futures-10||工业软件：流程模拟 / CFD / 单元模型——精确求解，知识固化，参数可溯源||Industrial software: process simulation, CFD, unit models. Exact solutions, knowledge frozen in, parameters traceable.
+futures-10||skill 注册表 ＋ 工具插座（MCP 类协议）——智能体按需调用，不重造求解器||A skill registry and tool sockets, of the MCP kind, so that the agent calls what it needs instead of rebuilding a solver
+futures-10||感知层 · 数据（前提，不是配件）||Sensing layer, the data: a precondition, not an accessory
+futures-10||DCS / OPC UA / historian ＋ 上下文化（主数据·位号·知识网络）||DCS, OPC UA, historian, plus contextualisation: master data, tags, knowledge network
+futures-10||七成工作量在这一层——没有上下文化，上面的层建在沙上||Seven tenths of the work is in this layer. Without contextualisation, the layers above are built on sand.
+futures-10||状态/参数上行||State and parameters go up
+futures-10||验证闸门||The verification gate
+futures-10||V&V：解得对 / 建得对||V and V: solved right, built right
+futures-10||UQ：输出带不确定性区间||UQ: the output carries an uncertainty interval
+futures-10||虚实一致性：镜像像不像实物||Fidelity: does the mirror look like the plant
+futures-10||编排审计：调用序列可回放||Audit of the orchestration: the sequence of calls can be replayed
+futures-10||瓶颈已迁到这里||The bottleneck has moved here
+futures-10||知识→数据→算力→评估/治理||Knowledge, data, compute, evaluation and governance
+futures-10||"声称的证明"≠||A claimed proof is not
+futures-10||"被接受的证明"||an accepted proof
+futures-10||L1 镜像 → L5 自主运行：每上一级 ＝ 接通一层 ＋ 一道制度闸（自治分级与点亮条件见 7.4 表）||From L1 mirroring to L5 autonomous operation: each level up connects one layer and adds one institutional gate
+special-01||假如 N-S 被解决：四个分支的预期||If N-S were solved: four branches of expectation
+special-01||基准事实：工程湍流从不等待这个定理——可计算性瓶颈在尺度与混沌，不在正则性||The baseline fact: engineering turbulence has never waited for the theorem. The computability bottleneck is scale and chaos, not regularity.
+special-01||分支 A · 光滑性得证||Branch A: smoothness proved
+special-01||学界：||Academia:
+special-01||Clay 奖＋新技术结构外溢整个 PDE||The Clay prize, and new technical structures spilling into the whole of PDE
+special-01||（参照 Perelman/Ricci 流先例）||(by analogy with the Perelman and Ricci flow precedent)
+special-01||耗散反常研究转向弱解粗糙性||Research on dissipative anomaly turns to the roughness of weak solutions
+special-01||工程/孪生：||Engineering and twins:
+special-01||几乎无感——实践获合法性补发||Almost nothing changes; long-standing practice is handed its certificate of legitimacy
+special-01||分支 B · 爆破得证（PDF 瞄准 D）||Branch B: blowup proved, which is what the PDF targets
+special-01||学界：||Academia:
+special-01||教科书改写 · 奇点分类学纲领||The textbooks are rewritten and a programme of singularity taxonomy begins
+special-01||湍流理论绕"近奇点动力学"重建||Turbulence theory is rebuilt around near-singularity dynamics
+special-01||新问题：工程流动离爆破流形多远？||A new question: how far is engineering flow from the blowup manifold?
+special-01||工程/孪生：||Engineering and twins:
+special-01||唯一有"新增品"的分支——||The only branch that adds something new:
+special-01||奇异性哨兵入生命体征（BKM 1984）||a singularity sentinel joins the vital signs, on the strength of BKM 1984
+special-01||分支 C · 继续悬置（最可能）||Branch C: still open, the most likely
+special-01||学界：||Academia:
+special-01||进入费马式文化万神殿||It joins the cultural pantheon of Fermat's last theorem
+special-01||周期性宣称与周期性拆解||Periodic claims and periodic takings-down
+special-01||工程/孪生：||Engineering and twins:
+special-01||瓶颈迁移律新数据：最深瓶颈在||One more data point for the law of bottleneck migration: the deepest bottleneck lies in
+special-01||评估与验证，不在计算||evaluation and verification, not in computation
+special-01||分支 D · 证明出自 AI（与答案无关）||Branch D: the proof comes from AI, independently of the answer
+special-01||学界：||Academia:
+special-01||"AI 破译"从误传变事实，情景 C 提前||"AI cracked it" turns from misreport to fact, and scenario C arrives early
+special-01||预测：首个被接受的 AI 证明将||Prediction: the first accepted AI proof will be required to carry
+special-01||强制要求形式化验证附件（Lean/Coq）||a machine-checkable formalised attachment, in Lean or Coq
+special-01||工程/孪生：||Engineering and twins:
+special-01||验证体系从工程审慎→知识生产地基||Verification moves from engineering prudence to the foundation of knowledge production
+special-01||技术可以等待定理，验证不能等待||Technology can wait for a theorem. Verification cannot.
+special-02||三条判定信号：这份 PDF 走到第几步？||Three signals for judgement: how far has this PDF got?
+special-02||信号 ① 作者与机构||Signal one: the authors and the institution
+special-02||署名 · 单位 · arXiv||Signature, affiliation, arXiv
+special-02||真实顺序：arXiv→验证→媒体||The real order: arXiv, then verification, then the media
+special-02||本 PDF：无（仅"OPENAI"）||This PDF: none, only "OPENAI"
+special-02||信号 ② 形式化验证附件||Signal two: a formalised verification attachment
+special-02||Lean / Coq 机器可检版本||A machine-checkable version in Lean or Coq
+special-02||分支 D 时代的入场券||The ticket for the age of branch D
+special-02||本 PDF：无||This PDF: none
+special-02||信号 ③ 关键节同行复核||Signal three: peer review of the critical sections
+special-02||本 PDF 的生死穴：||The two places where this PDF lives or dies:
+special-02||第 3 节 outline ＋ 第 10 节转移||section 3, the outline, and section 10, the transfer
+special-02||当前：待 PDE 专家复核||Currently: awaiting review by a PDE specialist
+special-02||这份 PDF 当前位置：第 0 步——"声称的证明"||Where this PDF stands: step zero, a claimed proof
+special-02||判定规则：三条信号满足几条，就给几成信任；全部满足前，一律按"声称的证明"处理||The rule: the more of the three signals that hold, the more trust you give. Until all three hold, treat it as a claimed proof.
+futures-10||V&amp;V：解得对 / 建得对||V and V: solved right, built right
+futures-10||V&amp;V：解得对 / 建得对||V and V: solved, built
+futures-10||意图·分解·编排（语义 plausibility）||Intent, decomposition, orchestration
+futures-10||（实物·控制·数据源）||the object, the control, the data
+futures-10||状态/参数上行||State and parameters go up
+futures-10||知识→数据→算力→评估/治理||Knowledge, data, compute, evaluation
+special-01||奇异性哨兵入生命体征（BKM 1984）||a singularity sentinel joins the vital signs (BKM 1984)

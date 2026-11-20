@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="560" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="6.4" font-weight="700" fill="#22313F">Autonomy grading in the process industries: capability, threshold, accountability</text>
+
+  <!-- 五级阶梯 -->
+  <g font-size="12">
+    <rect x="50" y="380" width="150" height="120" rx="8" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
+    <text x="125" y="406" text-anchor="middle" font-size="15.0" font-weight="700" fill="#5D6D7E">L1 Assist</text>
+    <text x="125" y="428" text-anchor="middle" fill="#566573" font-size="7.8">Monitor and alarm</text>
+    <text x="125" y="448" text-anchor="middle" fill="#909497" font-size="8.4">Threshold: data access</text>
+    <text x="125" y="474" text-anchor="middle" font-weight="700" fill="#5D6D7E" font-size="6.6">Accountability: all human</text>
+
+    <rect x="210" y="330" width="150" height="170" rx="8" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
+    <text x="285" y="356" text-anchor="middle" font-size="15.0" font-weight="700" fill="#2E8B6E">L2 Advise</text>
+    <text x="285" y="378" text-anchor="middle" fill="#566573" font-size="6.6">Diagnosis and operating advice</text>
+    <text x="285" y="398" text-anchor="middle" fill="#909497" font-size="7.2">Threshold: data contextualisation</text>
+    <text x="285" y="424" text-anchor="middle" font-weight="700" fill="#2E8B6E" font-size="6.6">Accountability: all human</text>
+
+    <rect x="370" y="280" width="150" height="220" rx="8" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+    <text x="445" y="306" text-anchor="middle" font-size="11.6" font-weight="700" fill="#34618E">L3 Human in the loop</text>
+    <text x="445" y="328" text-anchor="middle" fill="#566573" font-size="6.6">A person approves the critical instructions</text>
+    <text x="445" y="348" text-anchor="middle" fill="#909497" font-size="6.6">Threshold: a model computable online</text>
+    <text x="445" y="366" text-anchor="middle" fill="#909497" font-size="6.6">plus audit and replay</text>
+    <text x="445" y="392" text-anchor="middle" font-weight="700" fill="#34618E" font-size="6.6">Accountability: a person signs</text>
+
+    <rect x="530" y="220" width="150" height="280" rx="8" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
+    <text x="605" y="246" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7A5C99">L4 Controlled autonomy</text>
+    <text x="605" y="268" text-anchor="middle" fill="#566573" font-size="6.6">Self-optimising inside a safety boundary</text>
+    <text x="605" y="288" text-anchor="middle" fill="#909497" font-size="12.0">Threshold: shielding</text>
+    <text x="605" y="306" text-anchor="middle" fill="#909497" font-size="7.2">plus acceptance by the SIL regime</text>
+    <text x="605" y="332" text-anchor="middle" font-weight="700" fill="#7A5C99" font-size="6.6">Accountability: shared by person and machine</text>
+
+    <rect x="690" y="160" width="160" height="340" rx="8" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
+    <text x="770" y="186" text-anchor="middle" font-size="10.0" font-weight="700" fill="#D35400">L5 Autonomous operation</text>
+    <text x="770" y="208" text-anchor="middle" fill="#566573" font-size="6.6">Autonomous even under abnormal conditions</text>
+    <text x="770" y="228" text-anchor="middle" fill="#909497" font-size="6.6">Threshold: data on abnormal conditions</text>
+    <text x="770" y="246" text-anchor="middle" fill="#909497" font-size="6.6">plus liability legislation and insurance</text>
+    <text x="770" y="272" text-anchor="middle" font-weight="700" fill="#D35400" font-size="6.6">Accountability: carried by the institutions</text>
+  </g>
+
+  <!-- 现实位置标记 -->
+  <line x1="230" y1="310" x2="600" y2="140" stroke="#D35400" stroke-width="2.5" stroke-dasharray="8,6" marker-end="url(#arr3)"/>
+  <defs>
+    <marker id="arr3" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#D35400"/></marker>
+  </defs>
+  <text x="330" y="200" text-anchor="middle" font-size="8.6" font-weight="700" fill="#D35400" transform="rotate(-21 330 200)">Where the leading firms are today: L2 to L3</text>
+
+  <!-- 顶部横幅 -->
+  <rect x="180" y="60" width="540" height="44" rx="22" fill="#22313F"/>
+  <text x="450" y="88" text-anchor="middle" font-size="7.0" font-weight="700" fill="#ffffff">Without a grading standard, autonomy can only stop at demonstration plants</text>
+
+  <text x="450" y="540" text-anchor="middle" font-size="5.1" fill="#566573">Every level crossed is a renegotiation of where accountability sits, on top of the technical threshold</text>
+</svg>

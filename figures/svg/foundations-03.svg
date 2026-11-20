@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="560" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="6.3" font-weight="700" fill="#22313F">The foundation list of chemical process technology: covered, named only, untouched</text>
+
+  <!-- 三列 -->
+  <g font-size="11.5">
+    <!-- 已覆盖 -->
+    <rect x="40" y="75" width="265" height="420" rx="12" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2.5"/>
+    <text x="172" y="105" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2E8B6E">Covered (five blocks, one chapter each)</text>
+    <g fill="#566573">
+      <text x="172" y="145" text-anchor="middle" font-size="9.9">1. Quantum chemistry (Ch. 7)</text>
+      <text x="172" y="180" text-anchor="middle" font-size="10.8">2. Reaction kinetics (Ch. 8)</text>
+      <text x="172" y="215" text-anchor="middle" font-size="9.7">3. Chemical thermodynamics (Ch. 4)</text>
+      <text x="172" y="250" text-anchor="middle" font-size="9.3">4. Transport processes (Ch. 8)</text>
+      <text x="172" y="285" text-anchor="middle" font-size="11.5">5. Fluid mechanics (Ch. 13)</text>
+    </g>
+    <text x="172" y="330" text-anchor="middle" font-size="11.0" font-weight="700" fill="#2E8B6E">+ Data technology / data modelling /</text>
+    <text x="172" y="350" text-anchor="middle" font-size="7.3" font-weight="700" fill="#2E8B6E">control and compute, throughout the book</text>
+    <text x="172" y="400" text-anchor="middle" fill="#909497">Every one of these has a chapter of its own</text>
+
+    <!-- 未展开 -->
+    <rect x="325" y="75" width="265" height="420" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2.5"/>
+    <text x="457" y="105" text-anchor="middle" font-size="8.9" font-weight="700" fill="#34618E">Named but not expanded (five foundations)</text>
+    <g fill="#566573">
+      <text x="457" y="145" text-anchor="middle">1. Separation engineering (40-50% of the energy)</text>
+      <text x="457" y="180" text-anchor="middle">2. Process systems engineering (PSE, pinch)</text>
+      <text x="457" y="215" text-anchor="middle">3. Process safety (HAZOP, LOPA, SIL)</text>
+      <text x="457" y="250" text-anchor="middle">4. Powders, granules, crystallisation (DEM, CNT)</text>
+      <text x="457" y="285" text-anchor="middle">5. Measurement and analytical chemistry (PAT)</text>
+    </g>
+    <text x="457" y="340" text-anchor="middle" fill="#909497">Energy twins, plant twins, safety twins,</text>
+    <text x="457" y="360" text-anchor="middle" fill="#909497">discrete twins; the physical basis of soft sensing</text>
+
+    <!-- 未触 -->
+    <rect x="610" y="75" width="265" height="420" rx="12" fill="#FDF0E7" stroke="#D35400" stroke-width="2.5"/>
+    <text x="742" y="105" text-anchor="middle" font-size="8.2" font-weight="700" fill="#D35400">Seven domains not yet touched</text>
+    <g fill="#566573">
+      <text x="742" y="145" text-anchor="middle">1. Electrochemistry (Butler-Volmer)</text>
+      <text x="742" y="180" text-anchor="middle">2. Radiative heat transfer and spectroscopy</text>
+      <text x="742" y="215" text-anchor="middle">3. Multiphase flow (fluidised, bubbled)</text>
+      <text x="742" y="250" text-anchor="middle">4. Non-Newtonian rheology</text>
+      <text x="742" y="285" text-anchor="middle">5. Bioprocessing (enzymes, fermentation)</text>
+      <text x="742" y="320" text-anchor="middle">6. Solid mechanics and vibration</text>
+      <text x="742" y="355" text-anchor="middle">7. Porous media (Darcy, 1856)</text>
+    </g>
+    <text x="742" y="410" text-anchor="middle" fill="#B0754A" font-weight="700">Energy, materials, bio, equipment, resources</text>
+    <text x="742" y="430" text-anchor="middle" fill="#909497">Five dialects, one grammar</text>
+  </g>
+
+  <rect x="150" y="510" width="600" height="38" rx="19" fill="#22313F"/>
+  <text x="450" y="534" text-anchor="middle" font-size="5.0" font-weight="700" fill="#ffffff">The foundation list is the investment map for the next five years. Every empty plot is a project waiting to be started.</text>
+</svg>

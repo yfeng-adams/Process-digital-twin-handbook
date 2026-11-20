@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="7.1" font-weight="700" fill="#22313F">Emergence and reflexivity: the two ways a system takes revenge on a model</text>
+
+  <!-- 左：牛鞭效应 -->
+  <rect x="40" y="80" width="400" height="360" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+  <text x="240" y="112" text-anchor="middle" font-size="8.8" font-weight="700" fill="#34618E">Emergence: the bullwhip effect</text>
+  <text x="240" y="134" text-anchor="middle" font-size="11" fill="#566573">Forrester《Industrial Dynamics》1961</text>
+
+  <!-- 波动放大示意 -->
+  <g font-size="11">
+    <text x="70" y="170" fill="#566573" font-size="9.1">Retailer</text>
+    <path d="M 130 165 Q 160 158 190 165 Q 220 172 250 165" stroke="#2E8B6E" stroke-width="2.5" fill="none"/>
+    <text x="70" y="220" fill="#566573" font-size="6.6">Distributor</text>
+    <path d="M 130 215 Q 160 195 190 215 Q 220 235 250 215" stroke="#B0754A" stroke-width="2.5" fill="none"/>
+    <text x="70" y="270" fill="#566573" font-size="6.1">Manufacturer</text>
+    <path d="M 130 265 Q 160 230 190 265 Q 220 300 250 265" stroke="#D35400" stroke-width="2.5" fill="none"/>
+    <text x="70" y="320" fill="#566573" font-size="9.1">Supplier</text>
+    <path d="M 130 315 Q 160 255 190 315 Q 220 375 250 315" stroke="#7A5C99" stroke-width="2.5" fill="none"/>
+  </g>
+  <text x="240" y="360" text-anchor="middle" font-size="7.4" fill="#566573">Every level restocks rationally, and the system oscillates violently</text>
+  <rect x="80" y="380" width="320" height="44" rx="8" fill="#34618E"/>
+  <text x="240" y="407" text-anchor="middle" font-size="6.9" font-weight="700" fill="#ffffff">The behaviour is in no individual; the behaviour is in the structure</text>
+
+  <!-- 右：反身环 -->
+  <rect x="460" y="80" width="400" height="360" rx="12" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
+  <text x="660" y="112" text-anchor="middle" font-size="9.8" font-weight="700" fill="#D35400">Reflexivity: a twin is a participant</text>
+
+  <!-- 循环 -->
+  <circle cx="660" cy="240" r="85" fill="none" stroke="#B0754A" stroke-width="2" stroke-dasharray="6,4"/>
+  <g font-size="11" font-weight="700">
+    <rect x="605" y="140" width="110" height="36" rx="18" fill="#ffffff" stroke="#D35400" stroke-width="2"/>
+    <text x="660" y="163" text-anchor="middle" fill="#D35400" font-size="6.1">The twin's prediction</text>
+    <rect x="745" y="222" width="110" height="36" rx="18" fill="#ffffff" stroke="#D35400" stroke-width="2"/>
+    <text x="800" y="245" text-anchor="middle" fill="#D35400" font-size="6.1">changes people's behaviour</text>
+    <rect x="605" y="305" width="110" height="36" rx="18" fill="#ffffff" stroke="#D35400" stroke-width="2"/>
+    <text x="660" y="328" text-anchor="middle" fill="#D35400" font-size="6.1">which changes the data distribution</text>
+    <rect x="465" y="222" width="110" height="36" rx="18" fill="#ffffff" stroke="#D35400" stroke-width="2"/>
+    <text x="520" y="245" text-anchor="middle" fill="#D35400" font-size="6.1">which feeds the model again</text>
+  </g>
+  <text x="660" y="240" text-anchor="middle" font-size="6.1" fill="#B0754A">and the model gradually learns</text>
+  <text x="660" y="256" text-anchor="middle" font-size="11.0" fill="#B0754A">its own shadow</text>
+
+  <text x="660" y="365" text-anchor="middle" font-size="12.0" fill="#566573">Goodhart's law (Strathern, 1997):</text>
+  <text x="660" y="385" text-anchor="middle" font-size="6.6" fill="#566573">once a measure becomes a target it stops working</text>
+  <rect x="500" y="400" width="320" height="30" rx="8" fill="#D35400"/>
+  <text x="660" y="420" text-anchor="middle" font-size="6.6" font-weight="700" fill="#ffffff">Consistency assessment must cover the conditions the model handles worst</text>
+
+  <text x="450" y="475" text-anchor="middle" font-size="5.0" fill="#566573">Emergence: the structure produces behaviour the model never had. Reflexivity: the model changes the thing it models once it intervenes.</text>
+</svg>

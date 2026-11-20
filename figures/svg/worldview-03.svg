@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="540" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="8.9" font-weight="700" fill="#22313F">The technical loop is not the commercial loop: four breaks</text>
+
+  <!-- 上环：技术闭环 -->
+  <rect x="100" y="80" width="700" height="150" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+  <text x="450" y="110" text-anchor="middle" font-size="8.6" font-weight="700" fill="#34618E">Technical loop (necessary, not sufficient)</text>
+  <g font-size="13" font-weight="700">
+    <rect x="130" y="130" width="130" height="44" rx="8" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
+    <text x="195" y="157" text-anchor="middle" fill="#34618E" font-size="11.4">Sense</text>
+    <line x1="260" y1="152" x2="300" y2="152" stroke="#34618E" stroke-width="2" marker-end="url(#c)"/>
+    <rect x="305" y="130" width="130" height="44" rx="8" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
+    <text x="370" y="157" text-anchor="middle" fill="#34618E" font-size="8.2">Predict</text>
+    <line x1="435" y1="152" x2="475" y2="152" stroke="#34618E" stroke-width="2" marker-end="url(#c)"/>
+    <rect x="480" y="130" width="130" height="44" rx="8" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
+    <text x="545" y="157" text-anchor="middle" fill="#34618E" font-size="7.2">Optimise</text>
+    <line x1="610" y1="152" x2="650" y2="152" stroke="#34618E" stroke-width="2" marker-end="url(#c)"/>
+    <rect x="655" y="130" width="130" height="44" rx="8" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
+    <text x="720" y="157" text-anchor="middle" fill="#34618E" font-size="8.2">Execute</text>
+  </g>
+  <path d="M 720 174 Q 720 210 195 210 Q 195 180 195 176" stroke="#34618E" stroke-width="2" fill="none" stroke-dasharray="6,4" marker-end="url(#c)"/>
+  <text x="455" y="206" text-anchor="middle" font-size="6.7" fill="#566573">The loop of data and commands</text>
+
+  <!-- 断裂带 -->
+  <g font-size="12" font-weight="700">
+    <line x1="200" y1="230" x2="200" y2="290" stroke="#D35400" stroke-width="3" stroke-dasharray="5,4"/>
+    <rect x="120" y="292" width="160" height="56" rx="8" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
+    <text x="200" y="315" text-anchor="middle" fill="#D35400" font-size="7.9">1. The benefit break</text>
+    <text x="200" y="335" text-anchor="middle" font-size="7.1" fill="#566573">Whose money is the saving?</text>
+
+    <line x1="370" y1="230" x2="370" y2="290" stroke="#D35400" stroke-width="3" stroke-dasharray="5,4"/>
+    <rect x="290" y="292" width="160" height="56" rx="8" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
+    <text x="370" y="315" text-anchor="middle" fill="#D35400" font-size="6.6">2. The accountability break</text>
+    <text x="370" y="335" text-anchor="middle" font-size="5.8" fill="#566573">Who signs when there is an accident?</text>
+
+    <line x1="540" y1="230" x2="540" y2="290" stroke="#D35400" stroke-width="3" stroke-dasharray="5,4"/>
+    <rect x="460" y="292" width="160" height="56" rx="8" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
+    <text x="540" y="315" text-anchor="middle" fill="#D35400" font-size="6.6">3. The sovereignty break</text>
+    <text x="540" y="335" text-anchor="middle" font-size="6.2" fill="#566573">The data holds process secrets</text>
+
+    <line x1="710" y1="230" x2="710" y2="290" stroke="#D35400" stroke-width="3" stroke-dasharray="5,4"/>
+    <rect x="630" y="292" width="160" height="56" rx="8" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
+    <text x="710" y="315" text-anchor="middle" fill="#D35400" font-size="10.6">4. The Metcalfe trap</text>
+    <text x="710" y="335" text-anchor="middle" font-size="6.4" fill="#566573">Network effects need free connection</text>
+  </g>
+
+  <!-- 下环：商业闭环 -->
+  <rect x="100" y="370" width="700" height="130" rx="12" fill="#FDF0E7" stroke="#B0754A" stroke-width="2"/>
+  <text x="450" y="400" text-anchor="middle" font-size="11.3" font-weight="700" fill="#B0754A">Commercial loop (the gate to scale)</text>
+  <g font-size="13" font-weight="700">
+    <rect x="130" y="420" width="130" height="44" rx="8" fill="#ffffff" stroke="#B0754A" stroke-width="2"/>
+    <text x="195" y="447" text-anchor="middle" fill="#B0754A" font-size="9.5">Invest</text>
+    <line x1="260" y1="442" x2="300" y2="442" stroke="#B0754A" stroke-width="2" marker-end="url(#d)"/>
+    <rect x="305" y="420" width="130" height="44" rx="8" fill="#ffffff" stroke="#B0754A" stroke-width="2"/>
+    <text x="370" y="447" text-anchor="middle" fill="#B0754A" font-size="8.2">Produce</text>
+    <line x1="435" y1="442" x2="475" y2="442" stroke="#B0754A" stroke-width="2" marker-end="url(#d)"/>
+    <rect x="480" y="420" width="130" height="44" rx="8" fill="#ffffff" stroke="#B0754A" stroke-width="2"/>
+    <text x="545" y="447" text-anchor="middle" fill="#B0754A" font-size="7.2">Distribute</text>
+    <line x1="610" y1="442" x2="650" y2="442" stroke="#B0754A" stroke-width="2" marker-end="url(#d)"/>
+    <rect x="655" y="420" width="130" height="44" rx="8" fill="#ffffff" stroke="#B0754A" stroke-width="2"/>
+    <text x="720" y="447" text-anchor="middle" fill="#B0754A" font-size="10.7">Reinvest</text>
+  </g>
+  <path d="M 720 464 Q 720 495 195 495 Q 195 470 195 466" stroke="#B0754A" stroke-width="2" fill="none" stroke-dasharray="6,4" marker-end="url(#d)"/>
+  <text x="455" y="491" text-anchor="middle" font-size="6.0" fill="#566573">The loop of value and trust, which is a question of institutions and not of technology</text>
+
+  <defs>
+    <marker id="c" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34618E"/></marker>
+    <marker id="d" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#B0754A"/></marker>
+  </defs>
+
+  <text x="450" y="527" text-anchor="middle" font-size="5.0" fill="#566573">What a data space such as Catena-X really is: an experiment in institutions, stitching the sovereignty break to the chicken-and-egg dilemma</text>
+</svg>

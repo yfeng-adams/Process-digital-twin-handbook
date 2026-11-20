@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="6.1" font-weight="700" fill="#22313F">The dissolution of the basic unit: from an individual mirror to a distribution mirror</text>
+
+  <!-- 左：宏观 -->
+  <rect x="50" y="80" width="390" height="330" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+  <text x="245" y="112" text-anchor="middle" font-size="10.6" font-weight="700" fill="#34618E">The basic unit of a macro twin</text>
+  <circle cx="245" cy="230" r="70" fill="#FDF6F0" stroke="#34618E" stroke-width="3"/>
+  <text x="245" y="226" text-anchor="middle" font-size="7.7" font-weight="700" fill="#34618E">Object</text>
+  <g font-size="11" fill="#566573">
+    <text x="245" y="330" text-anchor="middle" font-size="9.2">Physical object x model x data channel x synchronisation</text>
+    <text x="245" y="352" text-anchor="middle" font-size="7.9">Anchor: DCS points, each with a physical counterpart</text>
+    <text x="245" y="374" text-anchor="middle" font-size="7.1">Beat: seconds, continuously online</text>
+  </g>
+  <rect x="80" y="392" width="330" height="12" rx="6" fill="#34618E"/>
+
+  <!-- 右：微观 -->
+  <rect x="460" y="80" width="390" height="330" rx="12" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
+  <text x="655" y="112" text-anchor="middle" font-size="10.9" font-weight="700" fill="#D35400">The basic unit of a micro twin (dissolved)</text>
+  <!-- 分布曲线 -->
+  <path d="M 520 300 C 560 200 600 160 650 180 C 700 200 740 260 800 290" stroke="#D35400" stroke-width="3" fill="none"/>
+  <path d="M 520 300 C 560 240 600 220 650 235 C 700 250 740 280 800 295" stroke="#B0754A" stroke-width="2" fill="none" stroke-dasharray="5,4"/>
+  <text x="655" y="165" text-anchor="middle" font-size="8.9" font-weight="700" fill="#D35400">A distribution, not an object</text>
+  <g font-size="11" fill="#566573">
+    <text x="655" y="330" text-anchor="middle" font-size="7.0">The distributions of size, crystal form, site occupancy and energy</text>
+    <text x="655" y="352" text-anchor="middle" font-size="9.4">Anchor: operando spectroscopy and imaging, in snapshots</text>
+    <text x="655" y="374" text-anchor="middle" font-size="8.7">Beat: minutes to hours, quasi-online</text>
+  </g>
+  <rect x="490" y="392" width="330" height="12" rx="6" fill="#D35400"/>
+
+  <!-- 中间：无法锚定 -->
+  <rect x="330" y="440" width="240" height="44" rx="22" fill="#22313F"/>
+  <text x="450" y="468" text-anchor="middle" font-size="6.9" font-weight="700" fill="#ffffff">There is no molecular-level DCS. You cannot fit a sensor on every molecule.</text>
+</svg>

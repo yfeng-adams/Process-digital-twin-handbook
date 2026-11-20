@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="18.4" font-weight="700" fill="#22313F">Three bridges, one base</text>
+
+  <!-- 左：Dirac vs Anderson -->
+  <g font-size="12">
+    <rect x="40" y="70" width="400" height="66" rx="10" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+    <text x="240" y="96" text-anchor="middle" font-size="7.8" font-weight="700" fill="#34618E">Dirac, 1929: the physical laws chemistry needs are now fully known</text>
+    <text x="240" y="118" text-anchor="middle" fill="#566573" font-size="6.6">The reduction direction: the parameter long march (Chapter 7)</text>
+    <rect x="460" y="70" width="400" height="66" rx="10" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
+    <text x="660" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#D35400">Anderson 1972：More Is Different</text>
+    <text x="660" y="118" text-anchor="middle" fill="#566573" font-size="5.2">More is different: every level has its own laws, so a chain of translation rather than of reduction</text>
+  </g>
+
+  <!-- 三条翻译链 -->
+  <g font-size="12">
+    <rect x="80" y="170" width="220" height="110" rx="10" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
+    <text x="190" y="200" text-anchor="middle" font-size="7.7" font-weight="700" fill="#7A5C99">Quantum Chemistry</text>
+    <text x="190" y="224" text-anchor="middle" fill="#566573" font-size="7.3">Electronic structure to molecular energy</text>
+    <text x="190" y="244" text-anchor="middle" fill="#566573">（HK 1964 · KS 1965）</text>
+    <text x="190" y="264" text-anchor="middle" fill="#909497" font-size="12.0">Bridge 1: Schrodinger to DFT</text>
+
+    <rect x="340" y="170" width="220" height="110" rx="10" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+    <text x="450" y="200" text-anchor="middle" font-size="9.1" font-weight="700" fill="#34618E">Chemical kinetics</text>
+    <text x="450" y="224" text-anchor="middle" fill="#566573" font-size="7.8">Molecular events to macroscopic rates</text>
+    <text x="450" y="244" text-anchor="middle" fill="#566573">（Eyring TST 1935）</text>
+    <text x="450" y="264" text-anchor="middle" fill="#909497" font-size="7.6">Bridge 2: TST is statistics projected onto the reaction coordinate</text>
+
+    <rect x="600" y="170" width="220" height="110" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
+    <text x="710" y="200" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2E8B6E">Fluid mechanics</text>
+    <text x="710" y="224" text-anchor="middle" fill="#566573" font-size="6.7">Molecular collisions to the Navier-Stokes equations</text>
+    <text x="710" y="244" text-anchor="middle" fill="#566573">（Boltzmann 1872 → Chapman-Enskog）</text>
+    <text x="710" y="264" text-anchor="middle" fill="#909497" font-size="6.6">Bridge 3: the microscopic expression for viscosity</text>
+  </g>
+
+  <!-- 汇入底座 -->
+  <line x1="190" y1="280" x2="360" y2="360" stroke="#909497" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <line x1="450" y1="280" x2="450" y2="360" stroke="#909497" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <line x1="710" y1="280" x2="540" y2="360" stroke="#909497" stroke-width="2.5" stroke-dasharray="6,4"/>
+
+  <!-- 底座 -->
+  <rect x="150" y="360" width="600" height="110" rx="14" fill="#22313F"/>
+  <text x="450" y="392" text-anchor="middle" font-size="8.8" font-weight="700" fill="#ffffff">The Statistical Constitution</text>
+  <text x="450" y="418" text-anchor="middle" font-size="5.4" fill="#D5DBDB">Dictionary: the partition function. Grammar: the Boltzmann factor. Punctuation: irreversibility</text>
+  <text x="450" y="442" text-anchor="middle" font-size="5.8" fill="#D5DBDB">Entropy, detailed balance, the Onsager relations of 1931, the fluctuation theorem of 1997</text>
+
+  <text x="450" y="500" text-anchor="middle" font-size="5.0" fill="#566573">Every layer of the multi-scale world uses the same translator, from a count of microstates to a macroscopic law</text>
+</svg>

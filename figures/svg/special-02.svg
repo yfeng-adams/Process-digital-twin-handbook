@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="460" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="9.6" font-weight="700" fill="#22313F">Three signals for judgement: how far has this PDF got?</text>
+
+  <!-- 阶梯 -->
+  <g font-size="12">
+    <rect x="80" y="260" width="230" height="120" rx="10" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
+    <text x="195" y="290" text-anchor="middle" font-size="8.2" font-weight="700" fill="#5D6D7E">Signal one: the authors and the institution</text>
+    <text x="195" y="316" text-anchor="middle" fill="#566573" font-size="12.0">Signature, affiliation, arXiv</text>
+    <text x="195" y="336" text-anchor="middle" fill="#566573" font-size="7.5">The real order: arXiv, then verification, then the media</text>
+    <rect x="105" y="345" width="180" height="26" rx="13" fill="#D35400"/>
+    <text x="195" y="363" text-anchor="middle" font-size="11.0" font-weight="700" fill="#ffffff">This PDF: none, only "OPENAI"</text>
+
+    <rect x="335" y="190" width="230" height="120" rx="10" fill="#FDF0E7" stroke="#B0754A" stroke-width="2"/>
+    <text x="450" y="220" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B0754A">Signal two: a formalised verification attachment</text>
+    <text x="450" y="246" text-anchor="middle" fill="#566573" font-size="10.7">A machine-checkable version in Lean or Coq</text>
+    <text x="450" y="266" text-anchor="middle" fill="#566573" font-size="8.5">The ticket for the age of branch D</text>
+    <rect x="360" y="275" width="180" height="26" rx="13" fill="#D35400"/>
+    <text x="450" y="293" text-anchor="middle" font-size="11.0" font-weight="700" fill="#ffffff">This PDF: none</text>
+
+    <rect x="590" y="110" width="230" height="120" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
+    <text x="705" y="140" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2E8B6E">Signal three: peer review of the critical sections</text>
+    <text x="705" y="166" text-anchor="middle" fill="#566573" font-size="6.6">The two places where this PDF lives or dies:</text>
+    <text x="705" y="186" text-anchor="middle" fill="#566573" font-size="9.9">section 3, the outline, and section 10, the transfer</text>
+    <rect x="615" y="195" width="180" height="26" rx="13" fill="#B0754A"/>
+    <text x="705" y="213" text-anchor="middle" font-size="6.8" font-weight="700" fill="#ffffff">Currently: awaiting review by a PDE specialist</text>
+  </g>
+
+  <!-- 上行箭头与位置标记 -->
+  <line x1="160" y1="400" x2="740" y2="90" stroke="#D35400" stroke-width="2.5" stroke-dasharray="8,6" marker-end="url(#s)"/>
+  <defs>
+    <marker id="s" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#D35400"/></marker>
+  </defs>
+
+  <circle cx="120" cy="420" r="14" fill="#D35400"/>
+  <text x="120" y="426" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">0</text>
+  <text x="150" y="426" font-size="10.6" font-weight="700" fill="#D35400">Where this PDF stands: step zero, a claimed proof</text>
+
+  <text x="450" y="448" text-anchor="middle" font-size="5.0" fill="#566573">The rule: the more of the three signals that hold, the more trust you give. Until all three hold, treat it as a claimed proof.</text>
+</svg>

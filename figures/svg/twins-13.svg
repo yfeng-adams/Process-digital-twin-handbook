@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="5.7" font-weight="700" fill="#22313F">The waist of the parameter long march: elementary network to lumped kinetics to unit model</text>
+  <text x="450" y="58" text-anchor="middle" font-size="5.1" fill="#566573">A weak waist breaks both ends: when quantum accuracy fails to reach the plant, it breaks at the waist</text>
+
+  <!-- 左：基元网络 -->
+  <rect x="40" y="100" width="250" height="260" rx="12" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
+  <text x="165" y="132" text-anchor="middle" font-size="8.8" font-weight="700" fill="#7A5C99">4. Elementary reaction network</text>
+  <g font-size="11" fill="#566573">
+    <text x="165" y="162" text-anchor="middle" font-size="6.1">Hundreds of elementary steps</text>
+    <text x="165" y="182" text-anchor="middle" font-size="6.3">Dozens of intermediates</text>
+    <text x="165" y="202" text-anchor="middle">Chemkin / Cantera</text>
+  </g>
+  <!-- 网络示意 -->
+  <g stroke="#7A5C99" stroke-width="1.5">
+    <line x1="100" y1="230" x2="150" y2="260"/><line x1="150" y1="260" x2="120" y2="300"/>
+    <line x1="150" y1="260" x2="200" y2="290"/><line x1="200" y1="290" x2="230" y2="250"/>
+    <line x1="120" y1="300" x2="180" y2="320"/><line x1="200" y1="290" x2="180" y2="320"/>
+  </g>
+  <circle cx="100" cy="230" r="6" fill="#34618E"/><circle cx="150" cy="260" r="6" fill="#D35400"/>
+  <circle cx="120" cy="300" r="6" fill="#2E8B6E"/><circle cx="200" cy="290" r="6" fill="#D35400"/>
+  <circle cx="230" cy="250" r="6" fill="#34618E"/><circle cx="180" cy="320" r="6" fill="#B0754A"/>
+  <text x="165" y="345" text-anchor="middle" font-size="6.1" fill="#909497">The value is in the direction: selectivity is set by the structure of the network</text>
+
+  <!-- 中：集总 -->
+  <line x1="290" y1="230" x2="350" y2="230" stroke="#22313F" stroke-width="2.5" marker-end="url(#w)"/>
+  <rect x="355" y="100" width="190" height="260" rx="12" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
+  <text x="450" y="132" text-anchor="middle" font-size="15.0" font-weight="700" fill="#D35400">5. Lumping</text>
+  <g font-size="11" fill="#566573">
+    <text x="450" y="162" text-anchor="middle" font-size="6.1">Hundreds of elementary steps to a few apparent reactions</text>
+    <text x="450" y="182" text-anchor="middle" font-size="8.3">Paraffinic, naphthenic, aromatic</text>
+    <text x="450" y="202" text-anchor="middle" font-size="7.6">or reactant to intermediate to product</text>
+    <text x="450" y="228" text-anchor="middle" font-size="11.0">Power-law or Arrhenius fit</text>
+  </g>
+  <rect x="375" y="250" width="150" height="44" rx="8" fill="#D35400"/>
+  <text x="450" y="270" text-anchor="middle" font-size="6.6" font-weight="700" fill="#ffffff">Drop the detail, keep the rate and the selectivity</text>
+  <text x="450" y="288" text-anchor="middle" font-size="7.9" font-weight="700" fill="#ffffff">and the shape of the response to T and P</text>
+  <text x="450" y="322" text-anchor="middle" font-size="6.1" fill="#B0754A">Lump wrongly and the foundation is off</text>
+  <text x="450" y="342" text-anchor="middle" font-size="6.1" fill="#B0754A">and no refinement above can recover it</text>
+
+  <!-- 右：单元模型 -->
+  <line x1="545" y1="230" x2="605" y2="230" stroke="#22313F" stroke-width="2.5" marker-end="url(#w)"/>
+  <rect x="610" y="100" width="250" height="260" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+  <text x="735" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#34618E">6. Unit equipment model</text>
+  <text x="735" y="160" text-anchor="middle" font-size="7.1" fill="#566573">The reactor is the product of four things</text>
+  <g font-size="12" font-weight="700">
+    <rect x="635" y="180" width="200" height="36" rx="6" fill="#ffffff" stroke="#34618E" stroke-width="1.5"/>
+    <text x="735" y="203" text-anchor="middle" fill="#34618E" font-size="9.2">Kinetics (chemistry)</text>
+    <rect x="635" y="222" width="200" height="36" rx="6" fill="#ffffff" stroke="#2E8B6E" stroke-width="1.5"/>
+    <text x="735" y="245" text-anchor="middle" fill="#2E8B6E" font-size="6.6">times transport (the physics of the three transports)</text>
+    <rect x="635" y="264" width="200" height="36" rx="6" fill="#ffffff" stroke="#5D6D7E" stroke-width="1.5"/>
+    <text x="735" y="287" text-anchor="middle" fill="#5D6D7E" font-size="6.6">times equipment geometry (the constraints)</text>
+    <rect x="635" y="306" width="200" height="36" rx="6" fill="#ffffff" stroke="#D35400" stroke-width="1.5"/>
+    <text x="735" y="329" text-anchor="middle" fill="#D35400" font-size="8.5">times live data (the anchoring)</text>
+  </g>
+
+  <!-- 失活注记 -->
+  <rect x="250" y="390" width="400" height="70" rx="10" fill="#FDF6F0" stroke="#B0754A" stroke-width="2"/>
+  <text x="450" y="416" text-anchor="middle" font-size="7.5" font-weight="700" fill="#B0754A">Living kinetics: activity = intrinsic rate x a(deactivation function)</text>
+  <text x="450" y="438" text-anchor="middle" font-size="5.0" fill="#566573">Coking, sintering, poisoning: a(t) is identified continuously from live data. The parameter that tells a twin from a simulation.</text>
+
+  <defs>
+    <marker id="w" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#22313F"/></marker>
+  </defs>
+
+  <text x="450" y="488" text-anchor="middle" font-size="6.1" fill="#566573">A product of four things has no core, only weak links: accuracy is set by the weakest</text>
+</svg>

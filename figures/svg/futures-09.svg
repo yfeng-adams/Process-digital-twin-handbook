@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="560" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="7.6" font-weight="700" fill="#22313F">Three waves of delivery and three futures on the ladder of causation</text>
+  <text x="450" y="58" text-anchor="middle" font-size="5.0" fill="#566573">Horizontal: causal level, Pearl's epistemic levels extended here into a time coordinate, see the note on method. Vertical: degree of industrial delivery</text>
+
+  <!-- 三列：L1/L2/L3 -->
+  <g>
+    <rect x="60" y="90" width="250" height="380" rx="12" fill="#E7F3EF" opacity="0.5"/>
+    <text x="185" y="116" text-anchor="middle" font-size="15.0" font-weight="700" fill="#2E8B6E">L1 Seeing</text>
+    <rect x="325" y="90" width="250" height="380" rx="12" fill="#EAF1F8" opacity="0.5"/>
+    <text x="450" y="116" text-anchor="middle" font-size="15.0" font-weight="700" fill="#34618E">L2 Doing</text>
+    <rect x="590" y="90" width="250" height="380" rx="12" fill="#FDF0E7" opacity="0.5"/>
+    <text x="715" y="116" text-anchor="middle" font-size="15.0" font-weight="700" fill="#D35400">L3 Imagining</text>
+  </g>
+
+  <!-- 已兑现（高位） -->
+  <g font-size="11">
+    <rect x="340" y="140" width="220" height="64" rx="8" fill="#ffffff" stroke="#2E8B6E" stroke-width="2.5"/>
+    <text x="450" y="164" text-anchor="middle" font-size="10.4" font-weight="700" fill="#2E8B6E">Delivered: mechanism with MPC and RTO</text>
+    <text x="450" y="183" text-anchor="middle" fill="#566573" font-size="6.1">The intervention-grade loop has stood for decades</text>
+    <rect x="340" y="212" width="220" height="50" rx="8" fill="#ffffff" stroke="#2E8B6E" stroke-width="2"/>
+    <text x="450" y="233" text-anchor="middle" font-size="8.8" font-weight="700" fill="#2E8B6E">Kalman, soft sensors, reconciliation</text>
+    <text x="450" y="250" text-anchor="middle" fill="#566573" font-size="6.1">The state layer inside the loop</text>
+
+    <!-- 正在兑现（中位） -->
+    <rect x="75" y="212" width="220" height="64" rx="8" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
+    <text x="185" y="236" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34618E">Classical ML, LLMs, time-series models</text>
+    <text x="185" y="255" text-anchor="middle" fill="#566573" font-size="6.8">Correlation-level penetration at scale, advisory level L2</text>
+    <rect x="340" y="278" width="220" height="56" rx="8" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
+    <text x="450" y="299" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34618E">Offline RL and deep RL</text>
+    <text x="450" y="318" text-anchor="middle" fill="#566573" font-size="6.1">Using history to approach intervention, on demonstration plants</text>
+
+    <!-- 预期（低位） -->
+    <rect x="605" y="212" width="220" height="64" rx="8" fill="#ffffff" stroke="#D35400" stroke-width="2.5"/>
+    <text x="715" y="236" text-anchor="middle" font-size="12.5" font-weight="700" fill="#D35400">World models (Dreamer, Cosmos)</text>
+    <text x="715" y="255" text-anchor="middle" fill="#566573" font-size="6.1">Counterfactual capability being acquired, early on the process side</text>
+    <rect x="605" y="290" width="220" height="50" rx="8" fill="#ffffff" stroke="#D35400" stroke-width="2"/>
+    <text x="715" y="311" text-anchor="middle" font-size="9.9" font-weight="700" fill="#D35400">Neural operators, AGI-assisted modelling</text>
+    <text x="715" y="328" text-anchor="middle" fill="#566573" font-size="7.0">Solving accelerated, costing collapsed</text>
+  </g>
+
+  <!-- 兑现度纵轴 -->
+  <line x1="40" y1="440" x2="40" y2="120" stroke="#5D6D7E" stroke-width="2"/>
+  <polygon points="40,120 34,134 46,134" fill="#5D6D7E"/>
+  <text x="30" y="150" font-size="6.1" fill="#5D6D7E" text-anchor="middle">Deli</text>
+  <text x="30" y="166" font-size="6.1" fill="#5D6D7E" text-anchor="middle">very</text>
+  <text x="30" y="182" font-size="11.0" fill="#5D6D7E" text-anchor="middle">ed</text>
+
+  <!-- 三情景落位（底部） -->
+  <g font-size="12" font-weight="700">
+    <rect x="75" y="380" width="220" height="70" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2.5"/>
+    <text x="185" y="406" text-anchor="middle" fill="#2E8B6E" font-size="10.0">Direction A, gradual delivery</text>
+    <text x="185" y="426" text-anchor="middle" font-size="6.8" fill="#566573">Risk mirror: Goodhart, the metric dressed up</text>
+    <text x="185" y="444" text-anchor="middle" font-size="10.5" fill="#909497">L1 at scale, penetrating L2</text>
+
+    <rect x="340" y="380" width="220" height="70" rx="10" fill="#FDF0E7" stroke="#D35400" stroke-width="2.5"/>
+    <text x="450" y="406" text-anchor="middle" fill="#D35400" font-size="9.4">Direction B, imagination-driven</text>
+    <text x="450" y="426" text-anchor="middle" font-size="5.8" fill="#566573">Risk mirror: the reflexivity loop out of control</text>
+    <text x="450" y="444" text-anchor="middle" font-size="7.2" fill="#909497">L1 and L2 jumping to L3 by borrowing imagination</text>
+
+    <rect x="605" y="380" width="220" height="70" rx="10" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2.5"/>
+    <text x="715" y="406" text-anchor="middle" fill="#7A5C99" font-size="12.0">Direction C, the AGI rupture</text>
+    <text x="715" y="426" text-anchor="middle" font-size="6.4" fill="#566573">Risk mirror: organicity out of control, and the Metcalfe trap</text>
+    <text x="715" y="444" text-anchor="middle" font-size="6.2" fill="#909497">Modelling cost collapses, crossing the organic threshold</text>
+  </g>
+
+  <!-- 爬升箭头 -->
+  <line x1="185" y1="350" x2="450" y2="150" stroke="#909497" stroke-width="2" stroke-dasharray="7,5" marker-end="url(#z)"/>
+  <line x1="520" y1="350" x2="700" y2="220" stroke="#909497" stroke-width="2" stroke-dasharray="7,5" marker-end="url(#z)"/>
+  <defs>
+    <marker id="z" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#909497"/></marker>
+  </defs>
+  <text x="300" y="330" font-size="6.1" fill="#909497" transform="rotate(-38 300 330)">The three waves are the history of climbing the ladder</text>
+
+  <text x="450" y="505" text-anchor="middle" font-size="5.0" fill="#566573">The ceiling on loop depth is the causal level of the model. A correlational model cannot carry the authority to intervene.</text>
+  <text x="450" y="540" text-anchor="middle" font-size="5.0" fill="#909497">The law of bottleneck migration: knowledge, data, compute, evaluation and governance. Each wave delivers half, and the bottleneck moves house instead of disappearing.</text>
+</svg>

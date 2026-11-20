@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="540" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="5.6" font-weight="700" fill="#22313F">Deterministic evolution plus probabilistic observation: the two-layer structure of the world</text>
+
+  <!-- 上层：确定性律 -->
+  <rect x="60" y="80" width="780" height="120" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+  <text x="450" y="110" text-anchor="middle" font-size="8.8" font-weight="700" fill="#34618E">The deterministic layer, the deeper the more certain</text>
+  <g font-size="12" fill="#566573">
+    <text x="450" y="138" text-anchor="middle" font-size="6.5">Newtonian mechanics, Maxwell's electromagnetism, Schrodinger's unitary evolution</text>
+    <text x="450" y="160" text-anchor="middle" font-size="8.4">Time-symmetric, without a direction, reversible</text>
+    <text x="450" y="182" text-anchor="middle" font-weight="700" fill="#34618E" font-size="7.0">But the observable is the modulus squared of the amplitude, by Born's rule</text>
+  </g>
+
+  <!-- 箭头 -->
+  <line x1="450" y1="200" x2="450" y2="245" stroke="#5D6D7E" stroke-width="2.5" marker-end="url(#b)"/>
+
+  <!-- 下层：统计律 -->
+  <rect x="60" y="250" width="780" height="200" rx="12" fill="#FDF0E7" stroke="#D35400" stroke-width="3"/>
+  <text x="450" y="282" text-anchor="middle" font-size="8.8" font-weight="700" fill="#D35400">The statistical layer, the shallower the more statistical</text>
+  <g font-size="12" fill="#566573">
+    <text x="450" y="308" text-anchor="middle" font-size="9.2">The second law, diffusive dissipation, ensemble averages</text>
+    <text x="450" y="328" text-anchor="middle" font-size="6.8">The arrow of time emerges here: micro reversibility to macro irreversibility</text>
+  </g>
+  <!-- 率层高亮 -->
+  <rect x="180" y="345" width="540" height="88" rx="10" fill="#ffffff" stroke="#D35400" stroke-width="2.5"/>
+  <text x="450" y="372" text-anchor="middle" font-size="7.1" font-weight="700" fill="#D35400">The engineer's layer of rates, where a process twin almost entirely lives</text>
+  <text x="450" y="396" text-anchor="middle" font-size="7.3" fill="#566573">Rate, efficiency, yield, conversion, selectivity: all ensemble averages</text>
+  <text x="450" y="418" text-anchor="middle" font-size="5.0" fill="#B0754A">The full form of the twin's 87%: 87% plus or minus 2%, with a confidence. It is the form the constitution requires.</text>
+
+  <!-- 底部注记 -->
+  <g font-size="12">
+    <rect x="100" y="465" width="330" height="56" rx="8" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
+    <text x="265" y="488" text-anchor="middle" font-size="7.1" font-weight="700" fill="#2E8B6E">Statistics is not vagueness</text>
+    <text x="265" y="508" text-anchor="middle" fill="#566573" font-size="5.4">Fluctuations go as one over the square root of N: macroscopic determinism is given by statistics</text>
+    <rect x="470" y="465" width="330" height="56" rx="8" fill="#FDF0E7" stroke="#B0754A" stroke-width="2"/>
+    <text x="635" y="488" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B0754A">The small-N frontier</text>
+    <text x="635" y="508" text-anchor="middle" fill="#566573" font-size="5.5">Microreactions and single particles: the mean misleads, so the twin has to carry distributions</text>
+  </g>
+
+  <defs>
+    <marker id="b" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#5D6D7E"/></marker>
+  </defs>
+</svg>

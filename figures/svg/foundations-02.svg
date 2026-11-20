@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="480" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="7.8" font-weight="700" fill="#22313F">Where time comes from: thermodynamics as the asymptote of kinetics</text>
+
+  <!-- 坐标 -->
+  <line x1="80" y1="400" x2="840" y2="400" stroke="#5D6D7E" stroke-width="2"/>
+  <line x1="80" y1="400" x2="80" y2="90" stroke="#5D6D7E" stroke-width="2"/>
+  <text x="835" y="425" text-anchor="end" font-size="13.0" fill="#5D6D7E">Time t -></text>
+  <text x="70" y="100" font-size="7.2" fill="#5D6D7E" text-anchor="middle">Rate</text>
+  <text x="70" y="116" font-size="13.0" fill="#5D6D7E" text-anchor="middle"></text>
+
+  <!-- 正逆速率曲线 -->
+  <path d="M 100 340 C 300 300 500 240 800 205" stroke="#34618E" stroke-width="3" fill="none"/>
+  <text x="700" y="225" font-size="12.0" fill="#34618E" font-weight="700">Forward rate</text>
+  <path d="M 100 380 C 300 330 500 250 800 208" stroke="#D35400" stroke-width="3" fill="none" stroke-dasharray="7,5"/>
+  <text x="700" y="260" font-size="12.0" fill="#D35400" font-weight="700">Reverse rate</text>
+
+  <!-- 平衡点 -->
+  <circle cx="800" cy="205" r="9" fill="#2E8B6E"/>
+  <text x="800" y="180" text-anchor="middle" font-size="13.0" font-weight="700" fill="#2E8B6E">Detailed balance</text>
+  <line x1="800" y1="205" x2="800" y2="400" stroke="#2E8B6E" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- 两个世界 -->
+  <rect x="100" y="100" width="340" height="90" rx="10" fill="#EAEDF0" stroke="#5D6D7E" stroke-width="2"/>
+  <text x="270" y="128" text-anchor="middle" font-size="10.3" font-weight="700" fill="#5D6D7E">The thermodynamic world (no time)</text>
+  <text x="270" y="152" text-anchor="middle" font-size="6.9" fill="#566573">Asks only where it goes and where it stops</text>
+  <text x="270" y="172" text-anchor="middle" font-size="11.4" fill="#566573">= the home of steady-state simulation</text>
+
+  <rect x="470" y="100" width="340" height="90" rx="10" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
+  <text x="640" y="128" text-anchor="middle" font-size="11.7" font-weight="700" fill="#D35400">The kinetic world (with time)</text>
+  <text x="640" y="152" text-anchor="middle" font-size="8.8" fill="#566573">Answers how fast, and by which route</text>
+  <text x="640" y="172" text-anchor="middle" font-size="6.6" fill="#566573">= the real-time axis of dynamic simulation and twins</text>
+
+  <!-- TST 分号 -->
+  <rect x="330" y="290" width="240" height="56" rx="10" fill="#22313F"/>
+  <text x="450" y="312" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">TST = the semicolon between them</text>
+  <text x="450" y="332" text-anchor="middle" font-size="8.4" fill="#D5DBDB">Prices the barrier, then counts crossings per unit time</text>
+
+  <text x="450" y="450" text-anchor="middle" font-size="5.0" fill="#566573">Steady-state simulation lives in a world without time; a twin is locked to the kinetic time axis. This is the physical root of real time against accuracy.</text>
+</svg>

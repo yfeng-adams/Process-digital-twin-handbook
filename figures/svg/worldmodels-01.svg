@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="'Inter','Helvetica Neue',Helvetica,Arial,'DejaVu Sans',sans-serif">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="14.0" font-weight="700" fill="#22313F">The two bloodlines of world models</text>
+
+  <!-- 左：RL 系 -->
+  <rect x="40" y="80" width="390" height="330" rx="12" fill="#F1ECF7" stroke="#7A5C99" stroke-width="2"/>
+  <text x="235" y="112" text-anchor="middle" font-size="7.1" font-weight="700" fill="#7A5C99">Bloodline one: reinforcement learning, learning dynamics from interaction</text>
+  <g font-size="12">
+    <rect x="80" y="140" width="310" height="62" rx="8" fill="#ffffff" stroke="#7A5C99" stroke-width="2"/>
+    <text x="235" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#22313F">World Models（Ha &amp; Schmidhuber, 2018）</text>
+    <text x="235" y="188" text-anchor="middle" fill="#566573" font-size="7.7">A VAE compresses the observation, an RNN learns the latent dynamics</text>
+    <line x1="235" y1="202" x2="235" y2="222" stroke="#7A5C99" stroke-width="2" marker-end="url(#w1)"/>
+    <rect x="80" y="224" width="310" height="62" rx="8" fill="#ffffff" stroke="#7A5C99" stroke-width="2"/>
+    <text x="235" y="250" text-anchor="middle" font-size="13" font-weight="700" fill="#22313F">Dreamer（Hafner, 2019 / ICLR 2020）</text>
+    <text x="235" y="272" text-anchor="middle" fill="#566573" font-size="8.1">Dream to Control: all the trial and error happens inside a dream</text>
+    <line x1="235" y1="286" x2="235" y2="306" stroke="#7A5C99" stroke-width="2" marker-end="url(#w1)"/>
+    <rect x="80" y="308" width="310" height="62" rx="8" fill="#ffffff" stroke="#7A5C99" stroke-width="2"/>
+    <text x="235" y="334" text-anchor="middle" font-size="13" font-weight="700" fill="#22313F">DreamerV3（2023）</text>
+    <text x="235" y="356" text-anchor="middle" fill="#566573" font-size="7.2">One algorithm across domains: a milestone in generality</text>
+  </g>
+  <text x="235" y="395" text-anchor="middle" font-size="6.6" fill="#7A5C99" font-weight="700">Strong at: controllable rollout conditioned on actions</text>
+
+  <!-- 右：生成系 -->
+  <rect x="470" y="80" width="390" height="330" rx="12" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
+  <text x="665" y="112" text-anchor="middle" font-size="7.4" font-weight="700" fill="#34618E">Bloodline two: the generative school, learning priors from observation</text>
+  <g font-size="12">
+    <rect x="510" y="140" width="310" height="62" rx="8" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
+    <text x="665" y="166" text-anchor="middle" font-size="10.0" font-weight="700" fill="#22313F">LLMs, the third pole: prior knowledge</text>
+    <text x="665" y="188" text-anchor="middle" fill="#566573" font-size="7.4">The dynamics of the human textual world, which supplies common sense</text>
+    <line x1="665" y1="202" x2="665" y2="222" stroke="#34618E" stroke-width="2" marker-end="url(#w2)"/>
+    <rect x="510" y="224" width="310" height="62" rx="8" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
+    <text x="665" y="250" text-anchor="middle" font-size="10.3" font-weight="700" fill="#22313F">Video generation models (the Sora narrative, 2024)</text>
+    <text x="665" y="272" text-anchor="middle" fill="#566573" font-size="6.6">Learning physical intuition from vast amounts of video</text>
+    <line x1="665" y1="286" x2="665" y2="306" stroke="#34618E" stroke-width="2" marker-end="url(#w2)"/>
+    <rect x="510" y="308" width="310" height="62" rx="8" fill="#ffffff" stroke="#34618E" stroke-width="2"/>
+    <text x="665" y="334" text-anchor="middle" font-size="13" font-weight="700" fill="#22313F">NVIDIA Cosmos（2025-01）</text>
+    <text x="665" y="356" text-anchor="middle" fill="#566573" font-size="9.1">A world foundation model platform, pointed at physical AI</text>
+  </g>
+  <text x="665" y="395" text-anchor="middle" font-size="8.0" fill="#34618E" font-weight="700">Strong at: visual plausibility, general priors</text>
+
+  <!-- 合流 -->
+  <line x1="235" y1="410" x2="400" y2="455" stroke="#909497" stroke-width="2" stroke-dasharray="6,5"/>
+  <line x1="665" y1="410" x2="500" y2="455" stroke="#909497" stroke-width="2" stroke-dasharray="6,5"/>
+  <rect x="330" y="445" width="240" height="46" rx="23" fill="#22313F"/>
+  <text x="450" y="474" text-anchor="middle" font-size="8.1" font-weight="700" fill="#ffffff">The confluence: an imagination engine for physical AI</text>
+
+  <defs>
+    <marker id="w1" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7A5C99"/></marker>
+    <marker id="w2" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34618E"/></marker>
+  </defs>
+</svg>
