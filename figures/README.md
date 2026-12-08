@@ -60,3 +60,8 @@ the cairo version and the fonts installed on the rendering machine, so a
 re-render elsewhere will not match byte-for-byte. CI does not compare
 PNG bytes; it runs `python3 build/check_figures.py`, which verifies that
 every SVG has a PNG of the size its viewBox implies, and vice versa.
+
+The drawings ask for Inter first. Install it (`fonts-inter` on Debian
+and Ubuntu) before rendering: with Inter present the figures are
+reproduced exactly, and without it the labels fall back to Arial, whose
+metrics differ, so every label shifts.
