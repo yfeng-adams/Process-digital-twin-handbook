@@ -28,7 +28,7 @@
 
     <rect x="600" y="170" width="220" height="110" rx="10" fill="#E7F3EF" stroke="#2E8B6E" stroke-width="2"/>
     <text x="710" y="200" text-anchor="middle" font-size="7.7" font-weight="700" fill="#2E8B6E">Fluid mechanics</text>
-    <text x="710" y="224" text-anchor="middle" fill="#566573" font-size="6.6">Molecular collisions to the Navier-Stokes equations</text>
+    <text x="710" y="224" text-anchor="middle" fill="#566573" font-size="6.6">Molecular collisions to the Navier–Stokes equations</text>
     <text x="710" y="244" text-anchor="middle" fill="#566573">(Boltzmann 1872 → Chapman-Enskog)</text>
     <text x="710" y="264" text-anchor="middle" fill="#909497" font-size="6.6">Bridge 3: the microscopic expression for viscosity</text>
   </g>

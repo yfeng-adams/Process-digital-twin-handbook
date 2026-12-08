@@ -20,8 +20,8 @@
   <path d="M 334 194 Q 334 235 110 235 Q 110 200 108 196" stroke="#B0754A" stroke-width="2" fill="none" stroke-dasharray="6,4" marker-end="url(#m2)"/>
   <text x="222" y="228" text-anchor="middle" font-size="6.1" fill="#B0754A">Recycle loop: tear the stream, iterate to convergence</text>
 
-  <text x="240" y="280" text-anchor="middle" font-size="7.5" font-weight="700" fill="#22313F">✓ Easy to pick up . errors locate to a unit, robust</text>
-  <text x="240" y="306" text-anchor="middle" font-size="7.2" font-weight="700" fill="#D35400">× Slow with recycles . weak on dynamics, poor for optimisation</text>
+  <text x="240" y="280" text-anchor="middle" font-size="7.5" font-weight="700" fill="#22313F">✓ Easy to pick up — errors locate to a unit, robust</text>
+  <text x="240" y="306" text-anchor="middle" font-size="7.2" font-weight="700" fill="#D35400">× Slow with recycles — weak on dynamics, poor for optimisation</text>
   <text x="240" y="345" text-anchor="middle" font-size="10.1" fill="#566573">Examples: PRO/II, Aspen Plus</text>
   <text x="240" y="370" text-anchor="middle" font-size="6.6" fill="#566573">Home ground: steady-state design studies</text>
   <rect x="80" y="392" width="320" height="40" rx="8" fill="#34618E"/>
@@ -38,7 +38,7 @@
   <text x="670" y="222" text-anchor="middle" font-size="6.1" fill="#566573">Newton-type methods, one convergence</text>
 
   <text x="670" y="280" text-anchor="middle" font-size="7.2" font-weight="700" fill="#22313F">✓ Dynamics, optimisation and parameter estimation in one framework</text>
-  <text x="670" y="306" text-anchor="middle" font-size="7.2" font-weight="700" fill="#D35400">× Hard initial values . hard to debug a failure to converge</text>
+  <text x="670" y="306" text-anchor="middle" font-size="7.2" font-weight="700" fill="#D35400">× Hard initial values — hard to debug a failure to converge</text>
   <text x="670" y="345" text-anchor="middle" font-size="9.5" fill="#566573">Examples: SPEEDUP->gPROMS, Supcon APEX</text>
   <text x="670" y="370" text-anchor="middle" font-size="6.6" fill="#566573">Home ground: running-phase dynamics, optimisation, online</text>
   <rect x="510" y="392" width="320" height="40" rx="8" fill="#7A5C99"/>

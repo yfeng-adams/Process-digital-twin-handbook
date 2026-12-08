@@ -1,10 +1,10 @@
-# Chapter 15 — Special: If Navier-Stokes Were Solved
+# Chapter 15 — Special: If Navier–Stokes Were Solved
 
 > A 157-page document signed "OPENAI", titled *Finite Time Blowup for
 > Navier-Stokes*, sits on the desk. It is a claimed proof. Before asking
 > whether it is real, this chapter does something more interesting:
 > **assume that the existence and smoothness problem for the
-> Navier-Stokes equations is solved, and work out what happens to the
+> Navier–Stokes equations is solved, and work out what happens to the
 > world.** Using the scenario method of Chapter 14, it runs four branches,
 > including the special one where the proof comes from an AI.
 
@@ -19,7 +19,7 @@ end. But **rehearsing the world after the answer is revealed, and judging
 the truth of the document in front of you, are two things equally worth
 doing.** The first is a contingency plan, the second is an appraisal.
 The futures chapter said that the future does not necessarily have only
-one direction, and the resolution of the Navier-Stokes problem has four
+one direction, and the resolution of the Navier–Stokes problem has four
 branches worth rehearsing.
 
 One baseline fact first, because it decides the engineering meaning of

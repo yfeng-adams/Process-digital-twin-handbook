@@ -5,7 +5,7 @@
 > chemistry reducible to physics? What is the relation between the
 > ensemble, the count of states and entropy on one side, and kinetics on
 > the other? How much of the world does statistics occupy? What lies
-> underneath fluid mechanics, and did AI really "crack" the Navier-Stokes
+> underneath fluid mechanics, and did AI really "crack" the Navier–Stokes
 > equations? Five questions, one constitution, and every clause of it
 > lands on process digital twins.
 
@@ -155,13 +155,13 @@ layer that cannot be avoided.
 
 Feynman called fluid mechanics the last unsolved problem of classical
 physics, but the difficulty is not that the equations are unknown. The
-Navier-Stokes equations were written down in the middle of the nineteenth
+Navier–Stokes equations were written down in the middle of the nineteenth
 century. The difficulty is **non-linearity, multi-scale coupling and
 sensitivity to initial conditions**, in other words turbulence. And
 underneath it all is statistics again. The lower half of that bridge was
 drawn in §2.3: the **Boltzmann equation of 1872** starts from the
 statistical distribution of molecular collisions, and through the
-Chapman-Enskog expansion it yields the Navier-Stokes equations and the
+Chapman-Enskog expansion it yields the Navier–Stokes equations and the
 microscopic expression for the viscosity. The molecular chaos assumption
 leads to the Boltzmann equation, which leads to fluid mechanics. And there
 is the same bridge for the third time: quantum chemistry (electronic
@@ -170,7 +170,7 @@ structure), kinetics (TST) and fluid mechanics (Boltzmann to N-S).
 count of microstates to a macroscopic law.**
 
 Then the story that has to be cleared up: the claim that **Claude cracked
-the Navier-Stokes equations** is a misreport. If "cracking" means
+the Navier–Stokes equations** is a misreport. If "cracking" means
 **proving existence and smoothness for N-S**, the Clay Millennium
 problem, which is listed and still open as of the September 2026 check,
 then it did not happen. The problem is still open, and no AI system has

@@ -433,7 +433,7 @@ upgraded, and the gate has to be passed again.
 
 This is not an abstract argument. While this book was being written, a
 157-page document signed "OPENAI", claiming a finite-time blowup proof for
-the Navier-Stokes equations, arrived on the desk. It has no author, no
+the Navier–Stokes equations, arrived on the desk. It has no author, no
 arXiv identifier and no formal verification attachment, so it stops at
 being a claimed proof. Whether it can be accepted is precisely a question
 for this gate to decide. Verification is becoming, from an engineering

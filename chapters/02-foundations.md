@@ -67,9 +67,9 @@ Time is hard currency in a twin. In a simulation it is not currency at all.
 ## 2.3 Fluid mechanics as the two-way bridge: molecules below, turbulence above
 
 The lower half of the bridge is ready-made. Starting from the Boltzmann
-equation, the Chapman-Enskog expansion gives the Navier-Stokes equations and
+equation, the Chapman-Enskog expansion gives the Navier–Stokes equations and
 the microscopic expressions for the transport coefficients. The audit of the
-map has to add the upper half: the Navier-Stokes equations are themselves
+map has to add the upper half: the Navier–Stokes equations are themselves
 lumped a second time. Turbulence statistics (RANS, the Kolmogorov 1941
 spectrum, LES with its subgrid models) is a lumping of the small eddies. A
 turbulence model is the reduced-order model of the fluid. Structurally it

@@ -42,7 +42,7 @@
 
   <!-- legend -->
   <rect x="560" y="380" width="290" height="80" rx="8" fill="#FDF6F0" stroke="#D35400" stroke-width="1.5"/>
-  <text x="575" y="402" font-size="6.6" fill="#566573">● Archive points (orange) . ○ Discarded points (white)</text>
+  <text x="575" y="402" font-size="6.6" fill="#566573">● Archive points (orange) — ○ Discarded points (white)</text>
   <text x="575" y="422" font-size="6.6" fill="#566573">Effect: slow signals are thinned hard, and no turning point is lost</text>
   <text x="575" y="442" font-size="6.8" fill="#B0754A">Warning: a large deadband filters out slow drift</text>
 

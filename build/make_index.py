@@ -11,6 +11,10 @@ section number the term appears in, in the form used in the text.
 import glob
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ghslug import github_anchor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHAP = os.path.join(ROOT, "chapters")
@@ -95,13 +99,8 @@ TERMS = {
 
 
 def anchor(text):
-    """GitHub's heading anchor rule: lowercase, drop punctuation, spaces to dashes."""
-    text = text.lower()
-    out = []
-    for ch in text:
-        if ch.isalnum() or ch in " -_":
-            out.append(ch)
-    return re.sub(r"\s+", "-", "".join(out).strip())
+    """GitHub's heading anchor rule; see ghslug.py for the details."""
+    return github_anchor(text)
 
 
 def load():

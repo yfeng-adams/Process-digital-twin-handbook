@@ -7,8 +7,8 @@ abstract: >-
   from twenty years in the chemical industry. Originally serialised in
   Chinese on WeChat; this repository is the continuous English edition.
 type: book
-version: 0.1.0
-date-released: "2026-01-01"
+version: 0.2.0
+date-released: "2026-12-08"
 license: CC-BY-NC-ND-4.0
 repository-code: "https://github.com/OWNER/REPO"
 url: "https://github.com/OWNER/REPO"

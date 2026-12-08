@@ -4,36 +4,36 @@ guide-01||数据建模||Modelling
 guide-01||量子化学||Quantum Chem.
 guide-01||动力学三传||Kinetics
 guide-01||微观孪生||Micro-Twins
-guide-01||真实与生态||Truth & Ecology
+guide-01||真实与生态||A Worldview for Twins
 guide-01||涌现与有机性||Emergence
 guide-01||统计的宪法||The Constitution
 guide-01||未来篇||Three Futures
 guide-01||特别篇||If N-S Solved
 core-01||三条技术脉络的合流||Three technical strands converge
-core-01||过程控制 · 过程仿真 · 实时数据 → 21 世纪初交汇成“活体”孪生||Process control . Process simulation . Live data, converging into a living twin
-core-01||地层一 · 过程控制（闭环的胚）||Stratum 1 . Process control (the control germ)
-core-01||地层二 · 过程仿真（会算的脑）||Stratum 2 . Process simulation (the computing brain)
-core-01||地层三 · 实时数据（会感知的神经）||Stratum 3 . Live data (the sensing nerves)
+core-01||过程控制 · 过程仿真 · 实时数据 → 21 世纪初交汇成“活体”孪生||Process control → Process simulation → Live data, converging into a living twin
+core-01||地层一 · 过程控制（闭环的胚）||Stratum 1 — Process control (the control layer in embryo)
+core-01||地层二 · 过程仿真（会算的脑）||Stratum 2 — Process simulation (the computing brain)
+core-01||地层三 · 实时数据（会感知的神经）||Stratum 3 — Live data (the sensing nerves)
 core-01||“活着的”虚拟镜像||A living virtual mirror
-core-01||数据够密 · 算力够强||Data dense enough . compute strong enough
+core-01||数据够密 · 算力够强||Data dense enough — compute strong enough
 core-01||模型够准且够快||Model accurate enough, and fast enough
 core-02||仿真 vs 孪生：耦合方向之辨||Simulation vs twin: the direction of coupling
 core-02||虚拟仿真（“影子”）||Virtual simulation (a shadow)
 core-02||装置 / 图纸||Plant / drawings
 core-02||虚拟模型||Virtual model
 core-02||设计 / 推演||Design / what-if
-core-02||只读 · 单向||Read-only . one-way
-core-02||事前 · 离线 · 设计期||Beforehand . offline . design phase
+core-02||只读 · 单向||Read-only — one-way
+core-02||事前 · 离线 · 设计期||Beforehand, offline, design phase
 core-02||装置变了，模型不自动跟||If the plant changes, the model does not follow
 core-02||精度优先，可重、可理想化||Accuracy first; heavy and idealised are fine
 core-02||工艺数字孪生（“活体”）||Process digital twin (alive)
 core-02||运行中的装置||The running plant
 core-02||虚拟镜像||Virtual mirror
-core-02||实时 · 在线可算||Real time . computable online
-core-02||感知 · 同步||Sense . synchronise
-core-02||反控 · 优化||Control back . optimise
-core-02||事中 · 实时 · 运行期||During operation . real time . running phase
-core-02||读写 · 双向闭环||Read/write . bidirectional loop
+core-02||实时 · 在线可算||Real time — computable online
+core-02||感知 · 同步||Sense — synchronise
+core-02||反控 · 优化||Control back — optimise
+core-02||事中 · 实时 · 运行期||During operation, real time, running phase
+core-02||读写 · 双向闭环||Read/write — bidirectional loop
 core-02||精度与实时性兼顾||Accuracy and real time, both
 core-02||一句话：仿真是“设计期的沙盘推演”，孪生是“运行期的活体镜像”||In one line: simulation is the sandbox of design time; a twin is the living mirror of running time
 core-02||孪生 = 仿真模型内核 + 实时数据血脉 + 双向闭环 + 在线可计算||Twin = simulation model core + live-data bloodline + bidirectional loop + online computability
@@ -41,17 +41,17 @@ core-03||工艺数字孪生的四层软件架构||The four-layer software archit
 core-03||数据 ↑||Data up
 core-03||指令 ↓||Commands down
 core-03||可视化与交互层（脸面）||Visualisation and interaction (the face)
-core-03||Unity / Unreal · 3D 场景 · 仪表盘 · 报告||Unity / Unreal . 3D scenes . dashboards . reports
+core-03||Unity / Unreal · 3D 场景 · 仪表盘 · 报告||Unity / Unreal → 3D scenes → dashboards → reports
 core-03||把模型状态与决策结果转译成人可读的界面||Turns model state and decisions into an interface a person can read
-core-03||核心计算与模型层（大脑）· 价值核心，须在线可计算||Core compute and model layer (the brain) . where the value is . must be computable online
-core-03||仿真/机理平台（Aspen Plus · gPROMS）· 离散事件仿真（Simio · AnyLogic）||Simulation and mechanistic platforms (Aspen Plus . gPROMS) . discrete-event (Simio . AnyLogic)
-core-03||AI 框架（XGBoost · LSTM）· 多物理场语言（Modelica）· 机理-数据融合引擎||AI frameworks (XGBoost . LSTM) . multiphysics languages (Modelica) . mechanism-data fusion engine
+core-03||核心计算与模型层（大脑）· 价值核心，须在线可计算||Core compute and model layer (the brain) — where the value is — must be computable online
+core-03||仿真/机理平台（Aspen Plus · gPROMS）· 离散事件仿真（Simio · AnyLogic）||Simulation and mechanistic platforms (Aspen Plus, gPROMS) — discrete-event (Simio, AnyLogic)
+core-03||AI 框架（XGBoost · LSTM）· 多物理场语言（Modelica）· 机理-数据融合引擎||AI frameworks (XGBoost, LSTM), multiphysics languages (Modelica), mechanism-data fusion engine
 core-03||数据交互与集成层（神经）||Data interaction and integration (the nerves)
-core-03||协议：OPC UA · MQTT ｜ 中间件：InfluxDB · Kafka · Redis ｜ 打通 ERP / MES||Protocols: OPC UA . MQTT | Middleware: InfluxDB . Kafka . Redis | ERP and MES integration
-core-03||采集 · 传输 · 清洗 · 存储 · 系统集成||Acquire . transmit . clean . store . integrate
+core-03||协议：OPC UA · MQTT ｜ 中间件：InfluxDB · Kafka · Redis ｜ 打通 ERP / MES||Protocols: OPC UA, MQTT | Middleware: InfluxDB, Kafka, Redis | ERP and MES integration
+core-03||采集 · 传输 · 清洗 · 存储 · 系统集成||Acquire → transmit → clean → store → integrate
 core-03||物理设备层（身体）||Physical equipment layer (the body)
-core-03||传感器 · PLC · DCS · 执行器||Sensors . PLC . DCS . actuators
-core-03||与物理世界唯一的物理接口：采集数据 · 执行指令||The only physical interface to the plant: acquire data . execute commands
+core-03||传感器 · PLC · DCS · 执行器||Sensors → PLC → DCS → actuators
+core-03||与物理世界唯一的物理接口：采集数据 · 执行指令||The only physical interface to the plant: acquire data, execute commands
 core-04||多尺度金字塔：微观机理 → 工业尺度（离线固化 / 在线求解）||The multi-scale pyramid: microscopic mechanism to industrial scale (frozen offline / solved online)
 core-04||工艺孪生（应用层）||Process twin (application layer)
 core-04||“装置运行得如何？如何优化？”||How is the plant running, and how should it be optimised?
@@ -64,16 +64,16 @@ core-04||降维放大 → 工业尺度||Reduce dimension, then upscale to indust
 core-04||① 离线固化||1. Freeze offline
 core-04||集总 → 参数化动力学||Lump into parametric kinetics
 core-04||② 在线紧凑求解||2. Solve the compact model online
-core-04||集总 ODE · 毫秒级||Lumped ODE . millisecond scale
+core-04||集总 ODE · 毫秒级||Lumped ODE — millisecond scale
 core-04||③ 在线参数辨识||3. Identify parameters online
-core-04||实测校准 · 贴住现实||Calibrate against measurements . stay on reality
+core-04||实测校准 · 贴住现实||Calibrate against measurements — stay on reality
 core-05||让孪生更准：五位一体的持续咬合||Making a twin more accurate: five parts, continuously meshed
 core-05||虚实一致性||Twin fidelity
-core-05||持续咬合 · 长期监测||Continuously meshed . monitored over time
+core-05||持续咬合 · 长期监测||Continuously meshed — monitored over time
 core-05||机理+数据+多物理场||Mechanism + data + multiphysics
-core-05||传感·软测量·治理||Sensing . soft sensors . governance
-core-05||在线辨识·状态估计||Online identification . state estimation
-core-05||边缘-云·实时求解||Edge and cloud . real-time solvers
+core-05||传感·软测量·治理||Sensing, soft sensors, governance
+core-05||在线辨识·状态估计||Online identification — state estimation
+core-05||边缘-云·实时求解||Edge and cloud — real-time solvers
 core-06||工艺数字孪生的未来：五个方向||The future of process digital twins: five directions
 core-06||“今生”之后||After the present
 core-06||单装置→全厂→供应链||Unit -> plant -> supply chain
@@ -87,26 +87,26 @@ core-07||运行中的装置||The running plant
 core-07||在线核心（毫秒~秒级）||Online core (millisecond to second)
 core-07||紧凑快模型||Compact fast model
 core-07||代理 / 降阶 / 集总 ODE||Surrogate / ROM / lumped ODE
-core-07||传感器 · 毫秒级||Sensors . millisecond
-core-07||状态估计 · 数据同化||State estimation . data assimilation
+core-07||传感器 · 毫秒级||Sensors — millisecond
+core-07||状态估计 · 数据同化||State estimation — data assimilation
 core-07||卡尔曼 / 粒子滤波 / 软测量||Kalman / particle filter / soft sensor
-core-07||离线 · 后台环（分钟~小时级）||Offline . background loop (minute to hour)
+core-07||离线 · 后台环（分钟~小时级）||Offline — background loop (minute to hour)
 core-07||高保真模型||High-fidelity model
 core-07||详细机理 / CFD / 全物理||Detailed mechanism / CFD / full physics
-core-07||参数辨识 · 校准||Parameter identification . calibration
+core-07||参数辨识 · 校准||Parameter identification — calibration
 core-07||夜间 / 云端精算||Nightly / cloud refinement
-core-07||感知 · 同步||Sense . synchronise
-core-07||决策 · 反控（秒级）||Decide . control back (seconds)
-core-07||校正 · 拉回||Correct . pull back
+core-07||感知 · 同步||Sense — synchronise
+core-07||决策 · 反控（秒级）||Decide — control back (seconds)
+core-07||校正 · 拉回||Correct — pull back
 core-07||定期喂回 / 校准||Fed back and calibrated periodically
 core-07||实时性 = 在线快模型 ｜ 准确性 = 模型 + 实时数据校正 + 后台精算兜底 ｜ 输出 = 决策级精度（带可信度）||Real time = the fast online model | Accuracy = model + live-data correction + background refinement | Output = decision-grade accuracy, with a confidence
 core-02||只读 · 单向||Read-only, one-way
-core-02||实时 · 在线可算||Real time . online
-core-02||感知 · 同步||Sense . sync
-core-03||核心计算与模型层（大脑）· 价值核心，须在线可计算||Core compute and model layer (the brain) . must be computable online
-core-07||决策 · 反控（秒级）||Decide . control back (s)
-core-07||定期喂回 / 校准||Fed back . calibrated
-core-07||状态估计 · 数据同化||State estimation . data fusion
+core-02||实时 · 在线可算||Real time — online
+core-02||感知 · 同步||Sense — sync
+core-03||核心计算与模型层（大脑）· 价值核心，须在线可计算||Core compute and model layer (the brain) — must be computable online
+core-07||决策 · 反控（秒级）||Decide — control back (s)
+core-07||定期喂回 / 校准||Fed back — calibrated
+core-07||状态估计 · 数据同化||State estimation — data fusion
 core-05||机理+数据+多物理场||Mechanism+data
 core-05||传感·软测量·治理||Sensing+soft
 core-05||在线辨识·状态估计||ID+state est.
@@ -124,11 +124,11 @@ foundations-01||有物有模无数据＝标本||Object and model, no data = spec
 foundations-01||有数据无同步＝录像||Data, no sync = recording
 foundations-01||AAS 资产管理壳||AAS, the Asset Administration Shell
 foundations-01||设备级基本单元的标准化容器||A standardised container for the equipment-level basic unit
-foundations-01||测点·漂移||Point . drift
-foundations-01||部件/设备·模型||Part or equipment . model
-foundations-01||装置·耦合||Unit . coupling
-foundations-01||工厂·边界||Plant . boundary
-foundations-01||供应链·主权||Supply chain . sovereignty
+foundations-01||测点·漂移||Point — drift
+foundations-01||部件/设备·模型||Part or equipment — model
+foundations-01||装置·耦合||Unit — coupling
+foundations-01||工厂·边界||Plant — boundary
+foundations-01||供应链·主权||Supply chain — sovereignty
 foundations-01||粒度谱：测点 → 部件 → 设备 → 单元/装置 → 工厂 → 供应链（每层失效模式不同）||Granularity: point -> part -> equipment -> unit -> plant -> supply chain. Each level fails differently.
 foundations-02||时间从哪来：热力学是动力学的渐近态||Where time comes from: thermodynamics as the asymptote of kinetics
 foundations-02||时间 t →||Time t ->
@@ -180,15 +180,15 @@ foundations-02||用平衡态货币给过垒定价，按时间计数穿越||Price
 foundations-02||正向速率（趋近平衡衰减）||Forward rate (decays to equilibrium)
 foundations-02||逆向速率（相向上升）||Reverse rate (rises the other way)
 foundations-01||设备级基本单元的标准化容器||A standard container for the equipment-level unit
-foundations-01||部件/设备·模型||Part or equip . model
-foundations-01||供应链·主权||Chain . sovereignty
-foundations-01||工厂·边界||Plant . bounds
+foundations-01||部件/设备·模型||Part or equip — model
+foundations-01||供应链·主权||Chain — sovereignty
+foundations-01||工厂·边界||Plant — bounds
 foundations-03||能源·材料·生物·装备·资源||Energy, materials, bio, equipment, resources
 industry-01||海外主要厂商 × 主要产品层||Overseas vendors x major product layers
 industry-01||厂商||Vendor
 industry-01||控制||Control
-industry-01||仿真 · 模型||Simulation . model
-industry-01||AI · 自主化||AI . autonomy
+industry-01||仿真 · 模型||Simulation — model
+industry-01||AI · 自主化||AI — autonomy
 industry-01||UniSim 动态仿真||UniSim dynamic simulation
 industry-01||AspenTech（控股）||AspenTech (controlled)
 industry-01||K-Spice 动态模拟||K-Spice dynamic simulation
@@ -222,8 +222,8 @@ industry-02||钢蓝＝海外 · 橙＝中国　·　"今属"以浅色底强调�
 industry-03||中国主要厂商 × 主要产品层||Chinese vendors x major product layers
 industry-03||厂商||Vendor
 industry-03||控制||Control
-industry-03||仿真 · 模型||Simulation . model
-industry-03||AI · 自主化||AI . autonomy
+industry-03||仿真 · 模型||Simulation — model
+industry-03||AI · 自主化||AI — autonomy
 industry-03||中控 SUPCON||Supcon
 industry-03||APEX 流程模拟||APEX process simulation
 industry-03||圣泰 SimTech||SimTech
@@ -476,7 +476,7 @@ foundations-02||细致平衡点（正=逆，t→∞）||Detailed balance
 foundations-02||正向速率（趋近平衡衰减）||Forward rate
 foundations-02||逆向速率（相向上升）||Reverse rate
 core-07||实时性 = 在线快模型 ｜ 准确性 = 模型 + 实时数据校正 + 后台精算兜底 ｜ 输出 = 决策级精度（带可信度）||Real time = the fast online model | Accuracy = model + data correction + background refinement
-core-07||离线 · 后台环（分钟~小时级）||Offline . background loop
+core-07||离线 · 后台环（分钟~小时级）||Offline — background loop
 twins-06||压缩比可达十倍至数十倍（随死区与工况波动）——压缩参数是业务决策，不是技术默认值||Compression ratios of ten to several hundred times, depending on the deadband and the process. The parameters are a business decision, not a technical default
 industry-03||中国厂商统一以橙色标注　·　格内产品名据各企业官网 / 公开报道　·　“康吉森 SIS”指母公司康吉森股份的安全控制系统||Chinese vendors in orange. Product names from vendor sites and public reporting. "Kangjisen SIS" is the parent's safety control system.
 twins-10||参数长征：从电子到全厂孪生||The parameter long march: from electrons to the plant twin
@@ -1247,14 +1247,14 @@ worldview2-02||△ 情景 C 引信||△ A fuse lit by scenario C
 worldview2-02||△ 权重可拷贝||△ Weights can be copied
 worldview2-02||✓ 繁殖遗传||✓ Reproduction and inheritance
 worldview2-02||△ 图案可复制||△ Pattern can be copied
-twins-03||✓ 好上手 · 误差定位到单元 · 稳健||✓ Easy to pick up . errors locate to a unit, robust
-twins-03||✗ 回路慢 · 动态弱 · 优化低效||✗ Slow with recycles . weak on dynamics, poor for optimisation
+twins-03||✓ 好上手 · 误差定位到单元 · 稳健||✓ Easy to pick up — errors locate to a unit, robust
+twins-03||✗ 回路慢 · 动态弱 · 优化低效||✗ Slow with recycles — weak on dynamics, poor for optimisation
 twins-03||✓ 动态/优化/参数估计同框架||✓ Dynamics, optimisation and parameter estimation in one framework
-twins-03||✗ 初值门槛高 · 不收敛难排查||✗ Hard initial values . hard to debug a failure to converge
+twins-03||✗ 初值门槛高 · 不收敛难排查||✗ Hard initial values — hard to debug a failure to converge
 twins-13||× 传递（三传物理）||Transport (the physics of the three transports)
 twins-13||× 设备几何（约束）||Equipment geometry (the constraints)
 twins-13||× 实时数据（锚定）||Live data (the anchoring)
-twins-06||● 存档点（橙）　○ 丢弃点（白）||● Archive points (orange) . ○ Discarded points (white)
+twins-06||● 存档点（橙）　○ 丢弃点（白）||● Archive points (orange) — ○ Discarded points (white)
 futures-02||责任：人机共担||Accountability: person and machine
 futures-03||模型坎||Model gap
 futures-03||闭环坎||Loop gap

@@ -1,4 +1,7 @@
-import glob, os, re
+import glob, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ghslug import github_anchor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "BOOK.md")
@@ -38,8 +41,7 @@ def main():
     out = list(FRONT)
     for f in files:
         t = slug_title(f)
-        anchor = re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
-        out.append("- [" + t + "](#" + anchor + ")")
+        out.append("- [" + t + "](#" + github_anchor(t) + ")")
     out += ["", "---", ""]
     for f in files:
         text = open(f, encoding="utf-8").read()

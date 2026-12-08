@@ -138,7 +138,7 @@ is exactly this.** Discipline is not a matter of opinion; it is the
 boundary condition of the thermal coupling.
 
 **Layer four, momentum and flow pattern.** This is the fluid-mechanics
-half of the three transports. Its conceptual core (the Navier-Stokes
+half of the three transports. Its conceptual core (the Navier–Stokes
 equations, turbulence as the fluid's version of a reduced-order model) was
 drawn in §2.3; here only its engineering form is handled. The same
 chemistry behaves quite differently in plug flow (PFR, first in first out,

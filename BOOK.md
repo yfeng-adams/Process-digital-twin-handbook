@@ -15,22 +15,22 @@ A glossary of the terms used in this book, with the Chinese original against the
 
 ## Contents
 
-- [Preface — How to Read This Book](#preface-how-to-read-this-book)
-- [Chapter 1 — Before the Twin: Three Strata That Converged into a Living Model](#chapter-1-before-the-twin-three-strata-that-converged-into-a-living-model)
-- [Chapter 2 — The Lay of the Land: Basic Unit, Time, the Two-Way Bridge, and the Territory We Have Not Touched](#chapter-2-the-lay-of-the-land-basic-unit-time-the-two-way-bridge-and-the-territory-we-have-not-touched)
-- [Chapter 3 — The Industry Map: Product Portfolios and the Acquisition Lineage of the Major Vendors (as of 2026-09)](#chapter-3-the-industry-map-product-portfolios-and-the-acquisition-lineage-of-the-major-vendors-as-of-2026-09)
-- [Chapter 4 — Mechanistic Technology](#chapter-4-mechanistic-technology)
-- [Chapter 5 — Data Technology](#chapter-5-data-technology)
-- [Chapter 6 — Supplement I: Data-Driven Modelling](#chapter-6-supplement-i-data-driven-modelling)
-- [Chapter 7 — Supplement II: Quantum Chemistry, the Deepest Foundation](#chapter-7-supplement-ii-quantum-chemistry-the-deepest-foundation)
-- [Chapter 8 — Supplement III: Reaction Kinetics and the Three Transports](#chapter-8-supplement-iii-reaction-kinetics-and-the-three-transports)
-- [Chapter 9 — Micro-Twins: From Ensemble Observation to Nested Evolution](#chapter-9-micro-twins-from-ensemble-observation-to-nested-evolution)
-- [Chapter 10 — World Models: The Twin That Can Imagine](#chapter-10-world-models-the-twin-that-can-imagine)
-- [Chapter 11 — A Worldview for Twins: Individual, Emergence, Truth, Ecology](#chapter-11-a-worldview-for-twins-individual-emergence-truth-ecology)
-- [Chapter 12 — Emergence and Organicity: LLMs Hold Up a Mirror to the Twin](#chapter-12-emergence-and-organicity-llms-hold-up-a-mirror-to-the-twin)
-- [Chapter 13 — The Constitution of Statistics: One Language, Three Bridges](#chapter-13-the-constitution-of-statistics-one-language-three-bridges)
-- [Chapter 14 — Three Futures for Process Digital Twins](#chapter-14-three-futures-for-process-digital-twins)
-- [Chapter 15 — Special: If Navier-Stokes Were Solved](#chapter-15-special-if-navier-stokes-were-solved)
+- [Preface — How to Read This Book](#preface--how-to-read-this-book)
+- [Chapter 1 — Before the Twin: Three Strata That Converged into a Living Model](#chapter-1--before-the-twin-three-strata-that-converged-into-a-living-model)
+- [Chapter 2 — The Lay of the Land: Basic Unit, Time, the Two-Way Bridge, and the Territory We Have Not Touched](#chapter-2--the-lay-of-the-land-basic-unit-time-the-two-way-bridge-and-the-territory-we-have-not-touched)
+- [Chapter 3 — The Industry Map: Product Portfolios and the Acquisition Lineage of the Major Vendors (as of 2026-09)](#chapter-3--the-industry-map-product-portfolios-and-the-acquisition-lineage-of-the-major-vendors-as-of-2026-09)
+- [Chapter 4 — Mechanistic Technology](#chapter-4--mechanistic-technology)
+- [Chapter 5 — Data Technology](#chapter-5--data-technology)
+- [Chapter 6 — Supplement I: Data-Driven Modelling](#chapter-6--supplement-i-data-driven-modelling)
+- [Chapter 7 — Supplement II: Quantum Chemistry, the Deepest Foundation](#chapter-7--supplement-ii-quantum-chemistry-the-deepest-foundation)
+- [Chapter 8 — Supplement III: Reaction Kinetics and the Three Transports](#chapter-8--supplement-iii-reaction-kinetics-and-the-three-transports)
+- [Chapter 9 — Micro-Twins: From Ensemble Observation to Nested Evolution](#chapter-9--micro-twins-from-ensemble-observation-to-nested-evolution)
+- [Chapter 10 — World Models: The Twin That Can Imagine](#chapter-10--world-models-the-twin-that-can-imagine)
+- [Chapter 11 — A Worldview for Twins: Individual, Emergence, Truth, Ecology](#chapter-11--a-worldview-for-twins-individual-emergence-truth-ecology)
+- [Chapter 12 — Emergence and Organicity: LLMs Hold Up a Mirror to the Twin](#chapter-12--emergence-and-organicity-llms-hold-up-a-mirror-to-the-twin)
+- [Chapter 13 — The Constitution of Statistics: One Language, Three Bridges](#chapter-13--the-constitution-of-statistics-one-language-three-bridges)
+- [Chapter 14 — Three Futures for Process Digital Twins](#chapter-14--three-futures-for-process-digital-twins)
+- [Chapter 15 — Special: If Navier–Stokes Were Solved](#chapter-15--special-if-navierstokes-were-solved)
 
 ---
 
@@ -110,7 +110,7 @@ keep up with the plant and stay visible.
 
 **Worldview (Ch. 11–13)**
 
-- **Ch. 11 — Truth and Ecology.** Accuracy does not add up across units;
+- **Ch. 11 — A Worldview for Twins.** Accuracy does not add up across units;
   emergence and reflexivity; mechanism errors carry an identity while
   statistical errors stay anonymous; Pearl's ladder of causation maps onto
   data-driven modelling, mechanistic models and world models; and the
@@ -810,9 +810,9 @@ Time is hard currency in a twin. In a simulation it is not currency at all.
 ## 2.3 Fluid mechanics as the two-way bridge: molecules below, turbulence above
 
 The lower half of the bridge is ready-made. Starting from the Boltzmann
-equation, the Chapman-Enskog expansion gives the Navier-Stokes equations and
+equation, the Chapman-Enskog expansion gives the Navier–Stokes equations and
 the microscopic expressions for the transport coefficients. The audit of the
-map has to add the upper half: the Navier-Stokes equations are themselves
+map has to add the upper half: the Navier–Stokes equations are themselves
 lumped a second time. Turbulence statistics (RANS, the Kolmogorov 1941
 spectrum, LES with its subgrid models) is a lumping of the small eddies. A
 turbulence model is the reduced-order model of the fluid. Structurally it
@@ -1283,7 +1283,7 @@ what process means. The parts that mechanism cannot produce, such as the
 engineering trade-offs, start-up and shutdown sequencing, and interlock
 discipline, belong to the data technology of the next chapter and to the
 chapters on data modelling and the codification of experience. Within that
-scientific core, the fluid mechanics part, the Navier-Stokes equations and
+scientific core, the fluid mechanics part, the Navier–Stokes equations and
 turbulence, is carried by §2.3; here CFD appears only as a high-fidelity
 tool inside the four pieces of kit that go online.)
 
@@ -2484,7 +2484,7 @@ is exactly this.** Discipline is not a matter of opinion; it is the
 boundary condition of the thermal coupling.
 
 **Layer four, momentum and flow pattern.** This is the fluid-mechanics
-half of the three transports. Its conceptual core (the Navier-Stokes
+half of the three transports. Its conceptual core (the Navier–Stokes
 equations, turbulence as the fluid's version of a reduced-order model) was
 drawn in §2.3; here only its engineering form is handled. The same
 chemistry behaves quite differently in plug flow (PFR, first in first out,
@@ -3502,7 +3502,7 @@ the author's own synthesis, marked as such in the text.*
 > chemistry reducible to physics? What is the relation between the
 > ensemble, the count of states and entropy on one side, and kinetics on
 > the other? How much of the world does statistics occupy? What lies
-> underneath fluid mechanics, and did AI really "crack" the Navier-Stokes
+> underneath fluid mechanics, and did AI really "crack" the Navier–Stokes
 > equations? Five questions, one constitution, and every clause of it
 > lands on process digital twins.
 
@@ -3652,13 +3652,13 @@ layer that cannot be avoided.
 
 Feynman called fluid mechanics the last unsolved problem of classical
 physics, but the difficulty is not that the equations are unknown. The
-Navier-Stokes equations were written down in the middle of the nineteenth
+Navier–Stokes equations were written down in the middle of the nineteenth
 century. The difficulty is **non-linearity, multi-scale coupling and
 sensitivity to initial conditions**, in other words turbulence. And
 underneath it all is statistics again. The lower half of that bridge was
 drawn in §2.3: the **Boltzmann equation of 1872** starts from the
 statistical distribution of molecular collisions, and through the
-Chapman-Enskog expansion it yields the Navier-Stokes equations and the
+Chapman-Enskog expansion it yields the Navier–Stokes equations and the
 microscopic expression for the viscosity. The molecular chaos assumption
 leads to the Boltzmann equation, which leads to fluid mechanics. And there
 is the same bridge for the third time: quantum chemistry (electronic
@@ -3667,7 +3667,7 @@ structure), kinetics (TST) and fluid mechanics (Boltzmann to N-S).
 count of microstates to a macroscopic law.**
 
 Then the story that has to be cleared up: the claim that **Claude cracked
-the Navier-Stokes equations** is a misreport. If "cracking" means
+the Navier–Stokes equations** is a misreport. If "cracking" means
 **proving existence and smoothness for N-S**, the Clay Millennium
 problem, which is listed and still open as of the September 2026 check,
 then it did not happen. The problem is still open, and no AI system has
@@ -4178,7 +4178,7 @@ upgraded, and the gate has to be passed again.
 
 This is not an abstract argument. While this book was being written, a
 157-page document signed "OPENAI", claiming a finite-time blowup proof for
-the Navier-Stokes equations, arrived on the desk. It has no author, no
+the Navier–Stokes equations, arrived on the desk. It has no author, no
 arXiv identifier and no formal verification attachment, so it stops at
 being a claimed proof. Whether it can be accepted is precisely a question
 for this gate to decide. Verification is becoming, from an engineering
@@ -4570,13 +4570,13 @@ as such in the text.*
 
 ---
 
-# Chapter 15 — Special: If Navier-Stokes Were Solved
+# Chapter 15 — Special: If Navier–Stokes Were Solved
 
 > A 157-page document signed "OPENAI", titled *Finite Time Blowup for
 > Navier-Stokes*, sits on the desk. It is a claimed proof. Before asking
 > whether it is real, this chapter does something more interesting:
 > **assume that the existence and smoothness problem for the
-> Navier-Stokes equations is solved, and work out what happens to the
+> Navier–Stokes equations is solved, and work out what happens to the
 > world.** Using the scenario method of Chapter 14, it runs four branches,
 > including the special one where the proof comes from an AI.
 
@@ -4591,7 +4591,7 @@ end. But **rehearsing the world after the answer is revealed, and judging
 the truth of the document in front of you, are two things equally worth
 doing.** The first is a contingency plan, the second is an appraisal.
 The futures chapter said that the future does not necessarily have only
-one direction, and the resolution of the Navier-Stokes problem has four
+one direction, and the resolution of the Navier–Stokes problem has four
 branches worth rehearsing.
 
 One baseline fact first, because it decides the engineering meaning of

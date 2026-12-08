@@ -22,10 +22,10 @@ framing rather than a citation.
 | 机理技术 | mechanistic technology | The book's name for the half of a twin that writes the equations down. **[synthesis]** |
 | 数据技术 | data technology | The book's name for the half that keeps up with the plant. **[synthesis]** |
 | 数据建模 | data-driven modelling | Modelling by learning the mapping from data, without writing the equations. |
-| 世界模型 | world model | |
+| 世界模型 | world model | Three senses in this book; industry has added a fourth. Chapter 10 |
 | 智能体孪生 | agent twin | A twin that carries an agent runtime. **[synthesis]** |
 | 微观孪生 | micro twin | A twin at the molecular scale, where the basic unit dissolves into a distribution. **[synthesis]** |
-| 带分布的孪生 | stochastic twin | A twin whose outputs carry distributions rather than point values. **[synthesis]** |
+| 带分布的孪生 | stochastic twin | A twin whose outputs carry distributions rather than point values. Chapter 9. **[synthesis]** |
 
 ## The basic unit and its parts
 
@@ -39,7 +39,7 @@ framing rather than a citation.
 | 同步机制 | synchronisation mechanism | |
 | 时间轴 | time axis | |
 | 实时锚定 | real-time anchoring | Live data is what binds a twin to a plant; anchoring is what makes it a twin rather than a model. **[synthesis]** |
-| 虚实一致性 | twin fidelity | The agreement between twin state and plant state. |
+| 虚实一致性 | twin fidelity | The agreement between twin state and plant state. **[synthesis]** |
 | 健康体征 | health sign | Twin fidelity watched over years rather than accepted once. **[synthesis]** |
 
 ## Scales and the multi-scale chain
@@ -54,7 +54,7 @@ framing rather than a citation.
 | 降维放大 | reduced in dimension and scaled up | The step that carries microscopic mechanism to industrial size. **[synthesis]** |
 | 降阶模型 | reduced-order model (ROM) | |
 | 代理模型 / 降阶代理 | surrogate model | A cheap model trained on a high-fidelity one. |
-| 系综 | ensemble | |
+| 系综 | ensemble | The collection of all possible microstates of a system. |
 
 ## Thermodynamics and kinetics
 
@@ -64,7 +64,7 @@ framing rather than a citation.
 | 活度系数法 | activity coefficient method | |
 | 热力学地基 | the thermodynamic floor | Below it every number is wrong; the method has to be right first. **[synthesis]** |
 | 渐近态 | asymptote | Thermodynamics as the t→∞ limit of kinetics. **[synthesis]** |
-| 细致平衡 | detailed balance | |
+| 细致平衡 | detailed balance | Forward and reverse rates are equal at equilibrium. |
 | 过渡态理论 | transition state theory (TST) | |
 | 本征动力学 | intrinsic kinetics | Kinetics free of transport limitation. |
 | 表观动力学 | apparent kinetics | |
@@ -115,7 +115,7 @@ framing rather than a citation.
 | 特征工程 | feature engineering | |
 | 树模型 | tree models | |
 | 离线强化学习 | offline reinforcement learning | |
-| 护栏 / 安全屏蔽 | shielding | |
+| 护栏 / 安全屏蔽 | shielding | A formal safety check between policy and actuator. |
 | 迁移学习 | transfer learning | |
 | 分布外 | out-of-distribution | |
 | 插值 | interpolation | |
@@ -129,8 +129,8 @@ framing rather than a citation.
 | 反身性 | reflexivity | The twin changes the system it models, and is changed by it. |
 | 自创生 | autopoiesis | |
 | 有机性 | organicity | A property of organisation, not of matter. **[synthesis]** |
-| 生命体征 | vital signs | |
-| 因果阶梯 | ladder of causation | After Pearl. |
+| 生命体征 | vital signs | The five KPIs for running a twin. **[synthesis]** |
+| 因果阶梯 | ladder of causation | Seeing, doing, imagining, after Pearl. |
 | 概率性观测 | probabilistic observation | Deterministic evolution underneath, probabilistic observation on top. **[synthesis]** |
 | 大数定律 | law of large numbers | |
 | 瓶颈迁移律 | law of bottleneck migration | The bottleneck moves; whoever holds it sets the pace. **[synthesis]** |
@@ -165,40 +165,23 @@ ABB, AspenTech, Siemens, AVEVA, Cognite, Seeq, Falkor, COSMOPlat, Rootcloud.
 
 | Chinese | English | Note |
 |---|---|---|
-| 带分布的孪生 | stochastic twin | A twin whose outputs carry distributions rather than point values. Chapter 9. **[synthesis]** |
-| 系综 | ensemble | The collection of all possible microstates of a system. |
-| 细致平衡 | detailed balance | Forward and reverse rates are equal at equilibrium. |
 | 熵产率 | entropy production rate | The common currency of the unit models, in Onsager's framework. |
 | 㶲 / 火用 | exergy | |
-| 过渡态理论 | transition state theory (TST) | |
-| 机器学习势函数 | machine-learning potential (MLIP) | |
 | 操作态表征 / 原位表征 | operando characterisation | In-situ characterisation under working conditions. The molecular-level DCS. |
 | 嵌套式多尺度孪生 | nested multi-scale twin | Parameters alive, structure alive, mirror alive. Chapter 9. **[synthesis]** |
 | 统计海关 | the customs house | Where a distribution from one layer is valued and turned into the parameters of the next. Chapter 9. **[synthesis]** |
 | 分布式孪生群 | a distributed swarm of twins | The long-term form: many particle twins aggregating bottom-up. **[synthesis]** |
-| 世界模型 | world model | Three senses in this book; industry has added a fourth. Chapter 10 |
 | 世界模型专篇 | Chapter 10, World Models | The title this chapter carries in the English edition. |
 | 锚定 / 解缰 | anchored / untethered | The continuum between a digital twin and a world model. **[synthesis]** |
-| 因果阶梯 | ladder of causation | Seeing, doing, imagining, after Pearl. |
 | 相关 / 干预 / 反事实 | seeing / doing / imagining | The three rungs. |
 | 带身份证的错误 | errors that carry an identity | Explicit assumptions, inspectable and falsifiable. **[synthesis]** |
 | 匿名的错误 | anonymous errors | Biases hidden in the training distribution. **[synthesis]** |
 | 牛鞭效应 | the bullwhip effect | |
-| 反身性 | reflexivity | The twin becomes part of the system it models. |
 | 古德哈特定律 | Goodhart's law | Once a measure becomes a target it ceases to be a good measure. |
-| 涌现 | emergence | |
-| 自创生 | autopoiesis | |
-| 有机性 | organicity | A property of organisation, not of matter. **[synthesis]** |
-| 生命体征 | vital signs | The five KPIs for running a twin. **[synthesis]** |
-| 护栏 / 安全屏蔽 | shielding | A formal safety check between policy and actuator. |
-| 离线强化学习 | offline reinforcement learning | |
 | 因果阶梯三级 | the three rungs of the ladder | |
-| 瓶颈迁移律 | law of bottleneck migration | The bottleneck moves house instead of disappearing. **[synthesis]** |
 | 不可约性 / 不可还原性 | irreducibility | One of the two tests for emergence. |
 | 自治分级 L1–L5 | autonomy grading L1 to L5 | The scale of §6.5.4: assist, advise, human in the loop, controlled autonomy, autonomous operation. **[synthesis]** |
 | 奇异性哨兵 | singularity sentinel | The BKM variable, promoted into the twin's vital signs. **[synthesis]** |
-| 声称的证明 | claimed proof | A proof that has been asserted but not accepted. **[synthesis]** |
-| 形式化验证 | formal verification | |
 
 ---
 
@@ -209,11 +192,10 @@ ABB, AspenTech, Siemens, AVEVA, Cognite, Seeq, Falkor, COSMOPlat, Rootcloud.
 | AAS | Asset Administration Shell | §2.1 |
 | AGI | artificial general intelligence | §12.1 |
 | APC | advanced process control | §4.4 |
-| BKM | Beale-Kato-Majda (criterion) | §15.3 |
+| BKM | Beale-Kato-Majda (criterion) | §15.6 |
 | CFD | computational fluid dynamics | §1.3 |
 | CQL | Conservative Q-Learning | §6.5.3 |
-| DCS | distributed control system | §1.2.1 |
-| DT | Decision Transformer | §6.5.3 |
+| DCS | distributed control system | §1.1 |
 | IIoT | industrial internet of things | §1.2.4 |
 | IR | infrared | §7.3 |
 | LLM | large language model | §5.4 |
@@ -224,11 +206,11 @@ ABB, AspenTech, Siemens, AVEVA, Cognite, Seeq, Falkor, COSMOPlat, Rootcloud.
 | NRTL | non-random two-liquid | §4.3 |
 | PINN | physics-informed neural network | §14.2 |
 | RAG | retrieval-augmented generation | §10.4 |
-| RL | reinforcement learning | §6.1 |
+| RL | reinforcement learning | §6.5 |
 | RTO | real-time optimisation | §4.4 |
 | SCADA | supervisory control and data acquisition | §1.2.1 |
 | SHAP | SHapley Additive exPlanations | §6.3 |
-| SIS | safety instrumented system | §3.2 |
+| SIS | safety instrumented system | §3.2.11 |
 | SRK | Soave-Redlich-Kwong (equation of state) | §4.3 |
 | TST | transition state theory | §2.2 |
 | UNIFAC | UNiversal Functional group Activity Coefficient | §4.3 |

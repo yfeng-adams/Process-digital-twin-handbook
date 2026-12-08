@@ -14,7 +14,7 @@
   <circle cx="400" cy="270" r="92" fill="#FDF0E7" stroke="#D35400" stroke-width="2.5"/>
   <text x="400" y="256" text-anchor="middle" font-size="11.7" font-weight="700" fill="#D35400">Twin fidelity</text>
   <text x="400" y="278" text-anchor="middle" font-size="7.2" fill="#566573">how closely it tracks the plant</text>
-  <text x="400" y="298" text-anchor="middle" font-size="7.2" fill="#566573">Continuously meshed . monitored over time</text>
+  <text x="400" y="298" text-anchor="middle" font-size="7.2" fill="#566573">Continuously meshed — monitored over time</text>
 
   <circle cx="400" cy="95" r="52" fill="#EAF1F8" stroke="#34618E" stroke-width="3"/>
   <text x="400" y="92" text-anchor="middle" font-size="12.9" font-weight="700" fill="#34618E">Model</text>

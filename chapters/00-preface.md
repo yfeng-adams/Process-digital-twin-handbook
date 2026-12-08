@@ -74,7 +74,7 @@ keep up with the plant and stay visible.
 
 **Worldview (Ch. 11–13)**
 
-- **Ch. 11 — Truth and Ecology.** Accuracy does not add up across units;
+- **Ch. 11 — A Worldview for Twins.** Accuracy does not add up across units;
   emergence and reflexivity; mechanism errors carry an identity while
   statistical errors stay anonymous; Pearl's ladder of causation maps onto
   data-driven modelling, mechanistic models and world models; and the

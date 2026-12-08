@@ -418,7 +418,7 @@ were checked against OpenAlex or DataCite.*
    senses (the RL internal model, the video-generation simulator, and
    metaphor), and every use should say which one is meant.
 
-## Ch. 11 — Truth and Ecology
+## Ch. 11 — A Worldview for Twins
 
 *The factual content of this chapter comes from the following public
 literature (retrieved 2026-09-10). DOIs were checked against Crossref or
@@ -617,7 +617,7 @@ as such in the text.*
     of capability is concentrated, with version drift, model withdrawal
     and supply interruption
 
-## Ch. 15 — If Navier-Stokes Were Solved
+## Ch. 15 — If Navier–Stokes Were Solved
 
 *The factual content of this chapter comes from the following public
 literature (retrieved 2026-09-10). DOIs were checked against Crossref; the

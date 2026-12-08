@@ -20,9 +20,10 @@ was changed and why.
 
 ## What was adapted
 
+*The first column quotes the Chinese serial verbatim, which is why it is in
+Chinese.*
+
 | Chinese | English | Reason |
-|---|---|---|
-| *The first column quotes the Chinese serial verbatim, which is why it is in Chinese.* | | |
 |---|---|---|
 | 第 N 篇 / 第 N/15 篇 | Chapter N | The serial framing is meaningless in a book. |
 | 欢迎在评论区交流 | *(removed)* | A call to action for a feed, not for a book. Where the question itself carried content, the question was kept and the call to comment was dropped. |
@@ -124,7 +125,7 @@ Four English-specific adjustments were needed on top of the label swap:
 |---|---|
 | Preface | Translated |
 | Ch. 1 to 15 | Translated in full, with every figure re-labelled in English |
-| Glossary | 152 terms, Chinese original against the fixed English rendering |
+| Glossary | 114 terms and 7 company-name renderings, Chinese original against the fixed English rendering, plus an abbreviation table |
 | Figures | All 54 rendered as English-labelled SVG and PNG, no Chinese left, every label inside the panel it belongs to |
 | References | Consolidated from the chapter lists into `references.md`, fully in English |
 

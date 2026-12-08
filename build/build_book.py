@@ -14,6 +14,7 @@ import html
 import os
 import re
 import shutil
+import sys
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -49,11 +50,12 @@ def inline(s):
         if g["imgalt"] is not None:
             out.append("\x00IMG\x01" + g["imgalt"] + "\x01" + g["imgsrc"] + "\x02")
         elif g["atext"] is not None:
-            out.append('<a href="' + g["aurl"] + '">' + g["atext"] + "</a>")
+            out.append('<a href="' + html.escape(g["aurl"]) + '">'
+                       + html.escape(g["atext"]) + "</a>")
         elif g["btext"] is not None:
-            out.append("<strong>" + g["btext"] + "</strong>")
+            out.append("<strong>" + html.escape(g["btext"]) + "</strong>")
         elif g["itext"] is not None:
-            out.append("<em>" + g["itext"] + "</em>")
+            out.append("<em>" + html.escape(g["itext"]) + "</em>")
         elif g["ctext"] is not None:
             out.append("<code>" + html.escape(g["ctext"]) + "</code>")
         else:
@@ -211,33 +213,48 @@ a { color: #1d5fa8; }
 """
 
 
+# Reading order. The display title of each chapter is taken from the
+# chapter file's own H1 ("# Chapter N — Title"), so the HTML and EPUB
+# headings cannot drift away from the Markdown.
 ORDER = [
-    ("00-preface", "Preface", "How to Read This Book"),
-    ("01-strata", "Chapter 1", "Before the Twin"),
-    ("02-foundations", "Chapter 2", "The Lay of the Land"),
-    ("03-industry-map", "Chapter 3", "The Industry Map"),
-    ("04-mechanistic-technology", "Chapter 4", "Mechanistic Technology"),
-    ("05-data-technology", "Chapter 5", "Data Technology"),
-    ("06-data-driven-modelling", "Chapter 6", "Data-Driven Modelling"),
-    ("07-quantum-chemistry", "Chapter 7", "Quantum Chemistry"),
-    ("08-reaction-kinetics", "Chapter 8", "Reaction Kinetics"),
-    ("09-micro-twins", "Chapter 9", "Micro-Twins"),
-    ("10-world-models", "Chapter 10", "World Models"),
-    ("11-worldview", "Chapter 11", "Truth and Ecology"),
-    ("12-emergence-and-organicity", "Chapter 12", "Emergence and Organicity"),
-    ("13-constitution-of-statistics", "Chapter 13", "The Constitution of Statistics"),
-    ("14-three-futures", "Chapter 14", "Three Futures"),
-    ("15-if-ns-were-solved", "Chapter 15", "If Navier-Stokes Were Solved"),
+    "00-preface",
+    "01-strata",
+    "02-foundations",
+    "03-industry-map",
+    "04-mechanistic-technology",
+    "05-data-technology",
+    "06-data-driven-modelling",
+    "07-quantum-chemistry",
+    "08-reaction-kinetics",
+    "09-micro-twins",
+    "10-world-models",
+    "11-worldview",
+    "12-emergence-and-organicity",
+    "13-constitution-of-statistics",
+    "14-three-futures",
+    "15-if-ns-were-solved",
 ]
+
+
+def split_h1(md, slug):
+    """Split "# Chapter N — Title" into ("Chapter N", "Title")."""
+    first = md.split("\n", 1)[0]
+    m = re.match(r"^#\s+(.+?)\s+—\s+(.+)$", first)
+    if m:
+        return m.group(1), m.group(2)
+    return "Chapter", slug
 
 
 def load_chapters():
     chaps = []
-    for slug, kind, name in ORDER:
+    for slug in ORDER:
         path = os.path.join(CHAP, slug + ".md")
         if not os.path.exists(path):
+            print("warning: missing chapter " + slug + ".md, skipped",
+                  file=sys.stderr)
             continue
         md = open(path, encoding="utf-8").read()
+        kind, name = split_h1(md, slug)
         md = re.sub(r"^# .*\n", "", md, count=1)
         chaps.append({"slug": slug, "kind": kind, "name": name, "md": md.strip()})
     return chaps
@@ -290,12 +307,12 @@ def build_html(chaps):
                 '<figcaption>' + html.escape(alt) + "</figcaption></figure>")
 
     for c in chaps:
-        toc.append('<li><a href="#' + c["slug"] + '">' + c["kind"] + " "
-                   + c["name"] + "</a></li>")
+        title = c["kind"] + " — " + c["name"]
+        toc.append('<li><a href="#' + c["slug"] + '">'
+                   + html.escape(title) + "</a></li>")
         h = md_to_html(c["md"], figure)
         body.append('<section class="chap" id="' + c["slug"] + '"><h1>'
-                    + html.escape(c["kind"]) + " " + html.escape(c["name"])
-                    + "</h1>" + h + "</section>")
+                    + html.escape(title) + "</h1>" + h + "</section>")
     return HTML_TMPL % {
         "title": html.escape(TITLE),
         "subtitle": html.escape(SUBTITLE),
@@ -390,17 +407,20 @@ def build_epub(chaps, out_path):
     files = {}
     for c in chaps:
         h = md_to_html(c["md"], figure)
+        title = c["kind"] + " — " + c["name"]
         files["text/" + c["slug"] + ".xhtml"] = XHTML_TMPL % {
-            "title": sx.escape(c["kind"] + " " + c["name"]),
+            "title": sx.escape(title),
             "css": CSS,
             "body": h,
         }
-        items.append((c["slug"], c["kind"] + " " + c["name"]))
+        items.append((c["slug"], title))
         spine.append(c["slug"])
 
+    # nav.xhtml and toc.ncx live in OEBPS/text/ together with the chapter
+    # files, so their links are plain filenames relative to that directory.
     files["text/nav.xhtml"] = NAV_TMPL % {
         "title": sx.escape(TITLE),
-        "items": "\n".join('<li><a href="text/' + slug + '.xhtml">'
+        "items": "\n".join('<li><a href="' + slug + '.xhtml">'
                             + sx.escape(name) + "</a></li>" for slug, name in items),
     }
     files["text/toc.ncx"] = NCX_TMPL % {
@@ -408,11 +428,11 @@ def build_epub(chaps, out_path):
         "items": "\n".join(
             '<navPoint id="' + slug + '" playOrder="' + str(i + 1) + '">'
             "<navLabel><text>" + sx.escape(name) + "</text></navLabel>"
-            '<content src="text/' + slug + '.xhtml"/></navPoint>'
+            '<content src="' + slug + '.xhtml"/></navPoint>'
             for i, (slug, name) in enumerate(items)),
     }
 
-    manifest = ['<item id="nav" href="text/nav.xhtml" media-type="application/xhtml+xml"/>',
+    manifest = ['<item id="nav" href="text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',
                 '<item id="ncx" href="text/toc.ncx" media-type="application/x-dtbncx+xml"/>',
                 '<item id="css" href="style.css" media-type="text/css"/>']
     for slug, name in items:

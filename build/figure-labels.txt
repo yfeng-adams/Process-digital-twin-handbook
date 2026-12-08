@@ -1,10 +1,10 @@
 工艺数字孪生系列：五线十五篇||Process Digital Twins: five lines, fifteen chapters
 按序阅读：引用全部回看，无预告式引用||Read in order. All cross-references point backwards; nothing is pre-announced
-入门线 · 概念与地基||Foundations . concept and foundations
-技术线 · 从电子到全厂||Technology . from the electron to the plant
-想象线 · 可想象的孪生||Imagination . the twin that can imagine
-思辨线 · 世界观||Worldview . how to think about it
-未来线 · 推演与预案||Futures . rehearsal and contingency
+入门线 · 概念与地基||Foundations — concept and foundations
+技术线 · 从电子到全厂||Technology — from the electron to the plant
+想象线 · 可想象的孪生||Imagination — the twin that can imagine
+思辨线 · 世界观||Worldview — how to think about it
+未来线 · 推演与预案||Futures — rehearsal and contingency
 前世今生||Before the Twin
 基础版图||The Lay of the Land
 产业图谱||The Industry Map
@@ -15,7 +15,7 @@
 动力学三传||Kinetics and Transports
 微观孪生||Micro-Twins
 世界模型专篇||World Models
-真实与生态||Truth and Ecology
+真实与生态||A Worldview for Twins
 涌现与有机性||Emergence and Organicity
 统计的宪法||The Statistical Constitution
 未来篇||Three Futures
@@ -32,5 +32,5 @@
 范式||Paradigm
 能力||Capability
 实时数据||Live data
-在线 · 实时求解||Online . real-time solve
-离线 · 设计期固化||Offline . frozen at design time
+在线 · 实时求解||Online — real-time solve
+离线 · 设计期固化||Offline — frozen at design time

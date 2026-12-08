@@ -3,13 +3,12 @@
 The 54 figures in this book were drawn once, in Chinese, as editable SVG.
 Each is reproduced here with English labels.
 
-- `*.png` — the version the book links to. PNG is used rather than SVG
-  because an SVG rendered inline does not carry its own fonts: a reader
-  without a CJK font installed would see empty boxes where the Chinese
-  labels are. The PNG is already rasterised, so it renders identically
-  everywhere.
+- `*.png` — the version the book links to. A PNG is already rasterised,
+  so it renders identically everywhere; an SVG rendered inline would
+  depend on the fonts installed on the reader's machine.
 - `svg/*.svg` — the editable sources, with English labels applied and the
-  font stack changed to a Latin one.
+  font stack changed to a Latin one. These are the sources of truth:
+  edit the SVG, then re-render the PNG.
 
 ## Naming
 
@@ -33,25 +32,31 @@ number in that part:
 
 ## Labels
 
-Every label in the English figures is listed in
-[`../build/figure-labels.txt`](../build/figure-labels.txt) as
-`Chinese label||English label`, with per-figure overrides in
-[`../build/figure-label-overrides.txt`](../build/figure-label-overrides.txt)
-as `figure||Chinese label||English label`. The overrides exist because
-English is roughly twice as wide as Chinese for the same content, so a label
-that fits in one figure may not fit in another.
+The label translations are kept as provenance in two maps:
+
+- [`../build/figure-labels.txt`](../build/figure-labels.txt) —
+  `Chinese label||English label` for the terms that recur across figures.
+- [`../build/figure-label-overrides.txt`](../build/figure-label-overrides.txt) —
+  `figure||Chinese label||English label` for the per-figure labels, which
+  are the bulk of the text in the drawings. The overrides exist because
+  English is roughly twice as wide as Chinese for the same content, so a
+  label that fits in one figure may not fit in another.
+- [`../build/figure-label-positions.txt`](../build/figure-label-positions.txt) —
+  the labels that were moved or resized to fit their panels.
+
+The Chinese SVG sources are not part of this repository; the maps record
+what each English label was translated from.
 
 ## Regenerating
 
+The SVG files are the sources. After editing one, re-render its PNG:
+
 ```
-python3 build/make_figures.py
+python3 build/render_figures.py   # figures/svg/*.svg -> figures/*.png (needs cairosvg)
 ```
 
-The script reads the Chinese SVG sources, replaces every label found in
-`build/fig_map.txt` with its English rendering, applies any per-figure
-overrides from `build/fig_map_ovr.txt`, and re-renders the PNG.
-
-`TRANSLATION-WORKLIST.md` lists every label that still needs an English
-rendering, grouped by figure. Adding a line to the map and re-running the
-script resolves it. The labels that are still Chinese in the PNGs are visible
-as such; they are not silently dropped.
+Re-render in your own environment before committing: PNG bytes depend on
+the cairo version and the fonts installed on the rendering machine, so a
+re-render elsewhere will not match byte-for-byte. CI does not compare
+PNG bytes; it runs `python3 build/check_figures.py`, which verifies that
+every SVG has a PNG of the size its viewBox implies, and vice versa.

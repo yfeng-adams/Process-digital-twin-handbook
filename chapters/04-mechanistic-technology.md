@@ -29,7 +29,7 @@ what process means. The parts that mechanism cannot produce, such as the
 engineering trade-offs, start-up and shutdown sequencing, and interlock
 discipline, belong to the data technology of the next chapter and to the
 chapters on data modelling and the codification of experience. Within that
-scientific core, the fluid mechanics part, the Navier-Stokes equations and
+scientific core, the fluid mechanics part, the Navier–Stokes equations and
 turbulence, is carried by §2.3; here CFD appears only as a high-fidelity
 tool inside the four pieces of kit that go online.)
 

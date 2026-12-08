@@ -33,15 +33,15 @@
   <text x="740" y="352" font-size="8.2" font-weight="700" fill="#34618E">1. Freeze offline</text>
   <text x="740" y="372" font-size="7.2" fill="#566573">Lump into parametric kinetics</text>
   <text x="740" y="248" font-size="8.2" font-weight="700" fill="#D35400">2. Solve the compact model online</text>
-  <text x="740" y="268" font-size="6.6" fill="#566573">Lumped ODE . millisecond scale</text>
+  <text x="740" y="268" font-size="6.6" fill="#566573">Lumped ODE — millisecond scale</text>
   <text x="740" y="148" font-size="8.2" font-weight="700" fill="#D35400">3. Identify parameters online</text>
-  <text x="740" y="168" font-size="6.6" fill="#566573">Calibrate against measurements . stay on reality</text>
+  <text x="740" y="168" font-size="6.6" fill="#566573">Calibrate against measurements — stay on reality</text>
   <line x1="760" y1="338" x2="760" y2="288" stroke="#34618E" stroke-width="2.5" marker-end="url(#upB)"/>
   <line x1="760" y1="232" x2="760" y2="182" stroke="#D35400" stroke-width="2.5" marker-end="url(#upO)"/>
 
   <!-- legend -->
   <rect x="250" y="450" width="16" height="16" fill="#FDF0E7" stroke="#D35400" stroke-width="2"/>
-  <text x="274" y="463" font-size="7.4" fill="#566573">Online . real-time solve</text>
+  <text x="274" y="463" font-size="7.4" fill="#566573">Online — real-time solve</text>
   <rect x="430" y="450" width="16" height="16" fill="#EAF1F8" stroke="#34618E" stroke-width="2"/>
-  <text x="454" y="463" font-size="7.2" fill="#566573">Offline . frozen at design time</text>
+  <text x="454" y="463" font-size="7.2" fill="#566573">Offline — frozen at design time</text>
 </svg>
