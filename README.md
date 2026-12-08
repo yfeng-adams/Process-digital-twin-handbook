@@ -201,7 +201,7 @@ The full legal code is in [`LICENSE`](LICENSE).
 
 ```
 Adams, Z. Process Digital Twins: What They Are, How They Break, and What
-It Costs to Build One. Version 0.2.0, 2026. https://github.com/OWNER/REPO
+It Costs to Build One. Version 0.2.0, 2026. https://github.com/yfeng-adams/Process-digital-twin-handbook
 ```
 
 A machine-readable `CITATION.cff` is included. Individual chapters are
